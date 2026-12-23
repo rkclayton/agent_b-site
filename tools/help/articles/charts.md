@@ -17,7 +17,11 @@ Ask for the picture you want and say where the data is.
 - A calculator with sliders for paint or a budget
 - A checklist with a cost chart
 
-Visual answers can have tabs, sliders and hover details. They cannot load anything from the internet or reach other parts of the app. Links open only when you select them.
+Visual answers can have tabs, sliders and hover details. 
+
+!shot viz-calculator
+
+Visual answers cannot load anything from the internet or reach other parts of the app. Links open only when you select them.
 
 ## Change it
 

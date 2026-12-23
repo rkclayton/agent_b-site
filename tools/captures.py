@@ -128,17 +128,65 @@ def insert(path, key, content):
     path.write_text(before + start + content + end + after, encoding='utf8')
 
 
-def picture(row, kind, platform='Windows'):
+def focus(folder, name):
+    """Crop a desktop capture to the chat or dialog in it, so it stays readable at page size."""
+    try:
+        with Image.open(folder / 'assets/captures' / name) as source:
+            img = source.convert('RGB')
+    except (OSError, ValueError):
+        return None
+    w, h = img.size
+    # Leave out the sidebar, title bar and message box. The threshold skips the faint background etching.
+    x, y, right, bottom = (.128, .035, .985, .855) if w > h else (.02, .046, .985, .8)
+    left, top = int(w * x), int(h * y)
+    area = img.crop((left, top, int(w * right), int(h * bottom))).convert('L').point(lambda v: 255 if v > 60 else 0)
+    box = area.getbbox()
+    if not box or box[2] - box[0] < w * .15 or box[3] - box[1] < h * .05:
+        return None
+    pad = int(w * (.012 if w > h else .028))
+    img = img.crop((max(0, left + box[0] - pad), max(int(h * (y - .002)), top + box[1] - pad),
+                    min(w, left + box[2] + pad), min(h, top + box[3] + pad)))
+    return store(folder, img, 'windows')
+
+
+def store(folder, img, platform):
+    buf = io.BytesIO()
+    img.save(buf, 'WEBP', quality=92, method=5)
+    crop = platform + '-' + digest(buf.getvalue())[:20] + '.webp'
+    (folder / 'assets/captures' / crop).write_bytes(buf.getvalue())
+    return crop, img.width, img.height
+
+
+def top_part(folder, name, part):
+    try:
+        with Image.open(folder / 'assets/captures' / name) as source:
+            return store(folder, source.convert('RGB').crop((0, 0, source.width, int(source.height * part))), name.split('-')[0])
+    except (OSError, ValueError):
+        return None
+
+
+def picture(row, kind, platform='Windows', folder=None, narrow=None, part=1):
     if not row:
         return ''
     name, desc, width, height = row
     desc = re.sub(r'^\[?[\w-]+\]\s*', '', desc)
-    url = '/assets/' + (name if name.startswith('windows-') and name.endswith('.png') else 'captures/' + name)
-    w = 180 if kind == 'phone-shot' else 528
+    desc = re.sub(r'^Visualization: (.)', lambda m: m[1].upper(), desc)
+    url = src = name if name.startswith('/') else '/assets/' + (
+        name if name.startswith('windows-') and name.endswith('.png') else 'captures/' + name)
+    crop = None
+    if folder and '/captures/' in url:
+        crop = top_part(folder, name, part) if kind == 'phone-shot' else focus(folder, name)
+    if crop:
+        src, width, height = '/assets/captures/' + crop[0], crop[1], crop[2]
+    w = 240 if kind == 'phone-shot' else 528
     h = round(w*height/width)
     label = html.escape(f'{platform} — {desc}')
-    return (f'<a class="{kind}" href="{url}"><img src="{url}" width="{w}" '
-            f'height="{h}" alt="{label}"></a>')
+    image = f'<img src="{src}" width="{w}" height="{h}" alt="{label}">'
+    small = focus(folder, narrow[0]) if folder and narrow else None
+    if small:
+        image = (f'<picture><source media="(max-width:620px)" srcset="/assets/captures/{small[0]}" '
+                 f'width="{small[1]}" height="{small[2]}">{image}</picture>')
+    return f'<a class="{kind}" href="{url}">{image}</a>'
 
 
 def shown(folder):
@@ -159,6 +207,26 @@ def merge(folder, galleries, platform, fresh):
     return merged
 
 
+# Visualizations by capture tag. Each page shows different ones.
+VIEWS = {
+    'home views': (('viz-calculator', 'Change the numbers and see the answer move.'),
+                   ('viz-chart', 'Turn a week of sales into a chart and a table.')),
+    'everyday views': (('viz-compare', 'Compare products side by side.'),
+                       ('viz-steps', 'See what is done and what it costs.'),
+                       ('viz-diagram', 'Draw how things connect.'),
+                       ('viz-wave', 'Explore an idea with sliders.')),
+}
+
+
+# These do not fit one phone-width screen, so phones get the wide picture.
+WIDE_ONLY = ('viz-calculator', 'viz-compare')
+
+
+def views(folder, tagged, key, narrow):
+    return ''.join(f'<figure>{picture(tagged[tag], "desktop-image", folder=folder, narrow=narrow(tagged[tag]))}<figcaption>{caption}</figcaption></figure>'
+                   for tag, caption in VIEWS[key] if tag in tagged)
+
+
 def render(folder, galleries):
     # Choose one relevant screenshot per feature. Keep index descriptions in alt text.
     home = folder / 'index.html'
@@ -166,8 +234,28 @@ def render(folder, galleries):
     coding = folder / 'coding/index.html'
     everyday = folder / 'everyday/index.html'
     mobile = folder / 'mobile/index.html'
-    slots = {}
-    for name, desc, w, h in galleries.get('Windows', []):
+    slots, tagged = {}, {}
+    rows = galleries.get('Windows', [])
+    # The same screen can come in several sizes. Crop from the largest.
+    largest = {}
+    for row in rows:
+        if row[2] > row[3] and row[2] > largest.get(row[1], (0, 0, 0))[2]:
+            largest[row[1]] = row
+    tall = {}
+    for row in rows:
+        if row[2] < row[3] and not any(tag in row[1] for tag in WIDE_ONLY):
+            tall.setdefault(re.sub(r'^\[?[\w-]+\]\s*', '', row[1]), row)
+    rows = [largest[row[1]] if row[2] > row[3] else row for row in rows]
+
+    def narrow(row):
+        return tall.get(re.sub(r'^\[?[\w-]+\]\s*', '', row[1]))
+
+    def desktop(row):
+        return picture(row, 'desktop-image', folder=folder, narrow=narrow(row))
+    for name, desc, w, h in rows:
+        view = re.match(r'^\[?(viz-[\w-]+)\]', desc)
+        if view and w > h:
+            tagged.setdefault(view[1].lower(), (name, desc, w, h))
         tag = re.match(r'^\[?(guide-(?:model|check|ready|chat|tools)|hero)\]\s*(.*)', desc, re.I)
         if tag:
             key = tag[1].lower()
@@ -179,20 +267,24 @@ def render(folder, galleries):
             slots.setdefault('daily', (name, desc, w, h))
     for step in ('model', 'check', 'ready', 'chat'):
         key = 'guide-' + step
-        insert(guide, key, picture(slots.get(key), 'setup-shot'))
+        help_setup = ('/help/img/setup.webp', 'Choose a model on this computer or connect to a server', 1072, 692)
+        fallback = help_setup if step == 'model' and (folder / 'help/img/setup.webp').is_file() else None
+        insert(guide, key, picture(slots.get(key, fallback), 'setup-shot', folder=folder))
     code = ('windows-code.png', 'Sample release checklist in chat with recent conversations in the sidebar', 1056, 624)
     trip = ('windows-trip.png', 'Sample weekend budget and packing list in chat', 1056, 624)
-    insert(home, 'desktop-code', picture(slots.get('hero', code), 'desktop-image'))
-    insert(coding, 'release preview', picture(slots.get('release', code), 'desktop-image'))
-    insert(everyday, 'daily preview', picture(slots.get('daily', trip), 'desktop-image'))
+    insert(home, 'desktop-code', desktop(slots.get('hero', tagged.get('viz-orbit', code))))
+    insert(home, 'home views', views(folder, tagged, 'home views', narrow))
+    insert(everyday, 'everyday views', views(folder, tagged, 'everyday views', narrow))
+    insert(coding, 'release preview', desktop(slots.get('release', code)))
+    insert(everyday, 'daily preview', desktop(slots.get('daily', trip)))
 
     used_phones = set()
-    def phone(page, key, pattern, preferred='Android'):
+    def phone(page, key, pattern, preferred='Android', part=1):
         selected = ''
         for device in dict.fromkeys([preferred, 'Android', 'iPhone']):
             for row in galleries.get(device, []):
                 if row[0] not in used_phones and re.search(pattern, row[1], re.I):
-                    selected = picture(row, 'phone-shot', device)
+                    selected = picture(row, 'phone-shot', device, folder if part < 1 else None, part=part)
                     used_phones.add(row[0])
                     break
             if selected:
@@ -201,9 +293,9 @@ def render(folder, galleries):
 
     phone(mobile, 'featured capture', r'home with|chat list|recent chats|conversation list')
     phone(mobile, 'receipt preview', r'receipt|expense tracker|scan document', 'iPhone')
-    phone(everyday, 'alert preview', r'notification shade|push notification|notification banner')
+    phone(everyday, 'alert preview', r'notification shade|push notification|notification banner', part=.46)
     phone(coding, 'approval preview', r'awaiting approval|approval request|approve command', 'iPhone')
-    used = {row[0] for rows in galleries.values() for row in rows}
+    used = {row[0] for rows in galleries.values() for row in rows} | shown(folder)
     for p in (folder / 'assets/captures').glob('*.webp'):
         if p.name not in used and re.fullmatch(r'(windows|android|iphone)-[a-f0-9]{20}\.webp', p.name):
             p.unlink()

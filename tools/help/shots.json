@@ -138,8 +138,28 @@
     "file": "notification-1080x2400.png",
     "phone": true,
     "alt": "An Android notification saying a sales summary has finished",
-    "width": 405,
-    "height": 900,
-    "taken": "2026-12-15"
+    "width": 540,
+    "height": 552,
+    "taken": "2026-12-15",
+    "crop": [
+      0,
+      0,
+      1080,
+      1104
+    ]
+  },
+  "viz-calculator": {
+    "from": "pc",
+    "file": "viz-calculator-1920-2x.png",
+    "crop": [
+      1040,
+      68,
+      2830,
+      1210
+    ],
+    "alt": "A paint calculator in a chat, with sliders for length, width, height and coats, a drawing of the room and the litres needed",
+    "width": 720,
+    "height": 459,
+    "taken": "2026-12-22"
   }
 }

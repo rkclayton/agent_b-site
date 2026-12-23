@@ -78,6 +78,22 @@ with tempfile.TemporaryDirectory() as tmp:
     assert new in coding and old not in coding and 'Windows — A finished coding chat' in coding
     assert [r[0] for r in after['Windows']]==[new,hero]
     assert not (c.PUBLIC/'assets/captures'/old).exists()
+    # A desktop capture is cropped to its content and links to the full window. The largest size is used.
+    from PIL import Image, ImageDraw
+    for n,scale in (('d',1),('e',2)):
+        shot=Image.new('RGB',(960*scale,540*scale),(8,10,12)); ImageDraw.Draw(shot).rectangle([400*scale,150*scale,700*scale,300*scale],fill=(200,200,200))
+        shot.save(c.PUBLIC/'assets/captures'/f'windows-{n*20}.webp')
+    small,big='windows-'+'d'*20+'.webp','windows-'+'e'*20+'.webp'
+    c.render(c.PUBLIC,{'Windows':[[small,'viz-chart] Visualization: a line chart',960,540],[big,'viz-chart] Visualization: a line chart',1920,1080]]})
+    home=(c.PUBLIC/'index.html').read_text(encoding='utf8').split('<!-- home views -->')[1].split('<!-- end home views -->')[0]
+    assert f'href="/assets/captures/{big}"' in home and f'src="/assets/captures/{big}"' not in home and 'Windows — A line chart' in home
+    with Image.open(c.PUBLIC/home.split('src="/')[1].split('"')[0]) as crop: assert 600<crop.width<660 and 300<crop.height<360, crop.size
+    assert '<source' not in home
+    with Image.new('RGB',(400,900),(8,10,12)) as shot:
+        ImageDraw.Draw(shot).rectangle([40,100,360,500],fill=(200,200,200)); shot.save(c.PUBLIC/'assets/captures'/f'windows-{"f"*20}.webp')
+    c.render(c.PUBLIC,{'Windows':[[big,'viz-chart] Visualization: a line chart',1920,1080],['windows-'+'f'*20+'.webp','viz-chart] Visualization: a line chart',400,900]]})
+    assert '<source media="(max-width:620px)"' in (c.PUBLIC/'index.html').read_text(encoding='utf8')
+    print('Passed cropping to content')
     print('Passed keeping pictures a new batch does not replace')
     print('Passed Windows setup screenshot placement')
     print('Passed ingestion, sensitive path, escaping, retry, deduplication')

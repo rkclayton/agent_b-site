@@ -44,6 +44,12 @@ p {color:var(--soft);margin:10px 0 0}
 .primary:hover {background:white;color:black;text-decoration:none}
 small {color:var(--soft);font-size:13px}
 figure {margin:0;min-width:0}
+.visuals {padding-block:72px;border-bottom:1px solid var(--line)}
+.visuals>p {font-size:18px;max-width:60ch}
+.views {display:grid;grid-template-columns:1fr 1fr;gap:36px 32px;align-items:start;margin:32px 0}
+.views .desktop-image img {max-height:none}
+.views figcaption {margin-top:12px;color:var(--soft);font-size:16px}
+@media(max-width:760px) {.visuals {padding-block:54px}.views {grid-template-columns:1fr}}
 nav a[aria-current] {color:var(--ink);text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:9px}
 dl div {display:flex;justify-content:space-between;padding:10px 0;gap:12px}
 dl div+div {border-top:1px solid var(--line)}
@@ -221,7 +227,7 @@ footer nav {flex-wrap:wrap}
 .desktop-hero .workspace-art {width:min(300px,86%);margin:0}
 .desktop-view {min-width:0;width:100%;text-align:center}
 .desktop-image {display:block;cursor:zoom-in}
-.desktop-image img {display:block;width:100%;max-height:min(45svh,380px);object-fit:contain;height:auto;margin:auto}
+.desktop-image img {display:block;width:100%;max-height:min(64svh,460px);object-fit:contain;height:auto;margin:auto}
 @media(max-width:940px) {
   .desktop-hero {grid-template-columns:1fr;gap:32px}
   .desktop-hero h1 {font-size:clamp(36px,9vw,54px)}
@@ -229,7 +235,7 @@ footer nav {flex-wrap:wrap}
 
 .phone-shot,.setup-shot {display:block;width:fit-content;max-width:100%;margin:24px auto 0;cursor:zoom-in}
 .mobile-intro .phone-shot {margin-top:0}
-.phone-shot img {display:block;width:auto;max-width:100%;height:auto;max-height:min(44svh,370px);border:1px solid var(--line);border-radius:14px}
+.phone-shot img {display:block;width:auto;max-width:100%;height:auto;max-height:min(74svh,520px);border:1px solid var(--line);border-radius:14px}
 .desktop-image {border-radius:5px;overflow:hidden;outline:1px solid var(--line)}
 .desktop-image:focus-visible {outline:2px solid var(--green)}
 .questions details {border-bottom:1px solid var(--line)}
@@ -237,3 +243,4 @@ footer nav {flex-wrap:wrap}
 .questions details:first-child summary {padding-top:0}
 .questions details[open] summary::marker {color:var(--green)}
 .questions p {font-size:16px;margin:0 0 20px}
+@media(max-width:620px) {.desktop-image img {max-height:none}}

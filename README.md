@@ -72,3 +72,25 @@ python tools/help/build.py check    # fail on stale pages or broken links
 Add an article by creating its file, listing it in `GROUPS` in `build.py` and in the map. Place a picture with `!shot name` and describe its source file, crop and alt text in `shots.json`. A name with no picture yet is left out of the page and printed by the build. Search runs in the page from `/help/search.json` and sends nothing anywhere. When `help.css` or `help.js` changes, raise its `?v=` number in `page.html`.
 
 A build changes `public`, so pause the capture watcher first, deploy, then refresh its baseline as described above.
+
+## Account page (not published)
+
+`tools/account/` holds the page for `https://agentb.app/account/` and its help article. They stay out of `public/` until the account server accepts browsers.
+
+```sh
+node tools/account/standin.mjs                          # try the page; it prints the address and code
+node tools/account/check.mjs <path to playwright> [folder for screenshots]
+```
+
+The page talks only to `https://broker.agentb.app`. Apple and Google open in their own tab and return to that server, so no provider script or token reaches this site. The page keeps its keys and session in memory, and sets no cookie or browser storage. A reload signs the person out.
+
+To publish: copy `index.html`, `account.css` and `account.js` to `public/account/`, move `create-an-account.md` to `tools/help/articles/` and add it to the order in `tools/help/build.py`, then add this to `public/_headers`. The `!` line removes the site-wide policy, because two policies would block the server. This one also leaves out web analytics.
+
+```
+/account/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://broker.agentb.app; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  ! Referrer-Policy
+  Referrer-Policy: no-referrer
+  Cache-Control: no-store
+```

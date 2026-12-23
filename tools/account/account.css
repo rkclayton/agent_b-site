@@ -1,0 +1,30 @@
+.account {max-width:640px;padding-block:clamp(40px,6vw,72px)}
+.account h1 {font-size:clamp(36px,5vw,54px);margin-top:0}
+.account h2 {font-size:26px;letter-spacing:-.02em;margin-top:36px;max-width:none}
+.account #code h2,.account #pending h2,.account #deleted h2 {margin-top:0}
+.account p {font-size:18px}
+.account .fine {font-size:15px}
+.account .notice {border-left:3px solid #f2b233;background:#15181c;padding:12px 16px;color:var(--ink);margin-bottom:24px}
+.account [hidden] {display:none}
+.account button {font:inherit;cursor:pointer;border:0;min-height:44px}
+.account button:disabled {opacity:.55;cursor:default}
+.ways {display:grid;gap:12px;margin:32px 0}
+.account .provider {display:flex;align-items:center;justify-content:center;gap:12px;width:100%;height:48px;border-radius:5px;background:#fff;color:#1f1f1f;border:1px solid #747775;font-weight:500;font-size:16px}
+.account .provider:hover {background:#f2f2f2}
+.account label {display:block;margin:24px 0 8px;color:var(--soft)}
+.field {display:flex;gap:12px}
+.account input {position:static;clip-path:none;width:100%;min-width:0;height:48px;padding:0 14px;overflow:visible;font:inherit;color:var(--ink);background:var(--well);border:1px solid #707d8b;border-radius:5px}
+.account #digits {font-family:var(--mono);letter-spacing:.3em;max-width:220px}
+.account .field .primary {flex:none;height:48px;align-items:center;padding-block:0}
+.account .plain {background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px;padding:0}
+.account .plain.red {color:#ee7b69}
+.account .danger {background:#e4624f;color:#0d1014;border-radius:5px;padding:0 21px;font-weight:500}
+.account dl {margin:0;border-block:1px solid var(--line)}
+.account dt {color:var(--soft)}
+.account dd {text-align:right;overflow-wrap:anywhere}
+#devices {list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+#devices li {display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+#devices span:first-child {overflow-wrap:anywhere}
+#devices span:last-child {color:var(--soft);text-align:right;flex:none}
+#confirm {border:1px solid #e4624f;border-radius:5px;padding:4px 20px 12px;margin-top:24px}
+#confirm h2 {margin-top:16px}

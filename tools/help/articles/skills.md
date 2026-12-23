@@ -1,10 +1,10 @@
 title: Use skills
-desc: Turn on ready-made instructions for repeat jobs, or have Agent_b write one for you.
+desc: Turn on ready-made instructions for repeat jobs, or have AgentB write one for you.
 on: Windows, Linux
 keys: skill.md automation recipe instructions ledger price watch research summarize capture flow
 related: schedules, memory, use-your-phone
 
-A skill is a set of saved instructions for one kind of job. Agent_b reads it when your request matches, so you do not have to explain the job each time.
+A skill is a set of saved instructions for one kind of job. AgentB reads it when your request matches, so you do not have to explain the job each time.
 
 ## Included skills
 
@@ -38,11 +38,11 @@ You can name one: "Use price-watch for this."
 2. Say "Turn this into a skill" and describe when to use it.
 3. Review the **Add skill** card and approve it.
 
-Try the skill in a new chat with a request that does not name it. If Agent_b misses it, ask for a clearer description.
+Try the skill in a new chat with a request that does not name it. If AgentB misses it, ask for a clearer description.
 
 A skill is a folder with a `SKILL.md` file. The [skill format](https://github.com/rkclayton/agent_b/blob/main/docs/SKILLS.md) is documented for people who like to write them by hand.
 
-> Only add skills you trust. A skill's instructions guide what Agent_b does. Commands it runs still follow your permissions.
+> Only add skills you trust. A skill's instructions guide what AgentB does. Commands it runs still follow your permissions.
 
 ## Process scans and dropped files
 

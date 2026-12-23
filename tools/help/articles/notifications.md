@@ -22,7 +22,7 @@ Select **Send test** to check it.
 
 [Pair the phone](/help/pair-a-phone/) first. **State** should read **on · ready**. Select **Send test**.
 
-Your phone stays quiet about a chat you are already looking at on the PC.
+Your phone is alerted only when a chat has been left for five minutes. The alert has one line that says what it needs.
 
 !shot android-notification
 
@@ -37,5 +37,5 @@ The address is stored encrypted. **Remove** deletes it. Discord notices can incl
 ## If nothing arrives
 
 - Use **Send test** and read the message on the page.
-- Check that Windows or your phone allows notifications from Agent_b.
+- Check that Windows or your phone allows notifications from AgentB.
 - If the phone's state is **off**, see [Fix phone problems](/help/phone-problems/).

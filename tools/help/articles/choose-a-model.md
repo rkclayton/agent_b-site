@@ -4,7 +4,7 @@ on: Windows, Linux
 keys: setup wizard local llm llama.cpp ollama openai compatible api key endpoint context size
 related: add-a-model, model-problems, first-chat
 
-A model is the part that reads your messages and writes the answers. Agent_b works with a model on your own computer or one on a server.
+A model is the part that reads your messages and writes the answers. AgentB works with a model on your own computer or one on a server.
 
 !shot setup
 

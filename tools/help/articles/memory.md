@@ -1,4 +1,4 @@
-title: See what Agent_b remembers
+title: See what AgentB remembers
 desc: Save a preference, check what an agent has noted and remove what is wrong.
 on: Windows, Linux
 keys: remember forget notes facts preferences private learning personal
@@ -32,4 +32,4 @@ Turn on **Private** in the agent's row to keep its notes to itself.
 
 **Settings → Activity** shows the notes and skills an agent saved on its own, with its last 50 changes. Your own notes are counted apart.
 
-> Do not ask Agent_b to remember passwords or keys. Use [Credentials](/help/keys-and-sign-ins/).
+> Do not ask AgentB to remember passwords or keys. Use [Keys and sign-ins](/help/keys-and-sign-ins/).

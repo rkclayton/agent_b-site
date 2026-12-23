@@ -1,10 +1,10 @@
 title: Answer approval cards and set permissions
-desc: Decide what Agent_b may do, once, for a chat or always, and take it back later.
+desc: Decide what AgentB may do, once, for a chat or always, and take it back later.
 on: Windows, Linux
 keys: allow deny approve skip ask contained safety folder access command trust revoke
 related: files-and-folders, keys-and-sign-ins, use-your-phone
 
-Agent_b can run commands and change files with your own access to the PC. Approval cards let you check first.
+AgentB can run commands and change files with your own access to the PC. Approval cards let you check first.
 
 ## Answer a card
 
@@ -19,7 +19,7 @@ Read what it wants to do. **Details** shows more.
 | Always | The exact folder, command or credential named on the button |
 | Deny | Not this time. It may ask again. |
 
-After Agent_b reads a web page or an outside file, cards say so and leave out **Always**. Look closely at those, because outside text can try to steer the model.
+After AgentB reads a web page or an outside file, cards say so and leave out **Always**. Look closely at those, because outside text can try to steer the model.
 
 ## Change one chat
 
@@ -43,7 +43,7 @@ Open **File → Settings → Permissions**.
 - **File changes and commands** asks before every edit and command.
 - **Every tool** asks every time.
 
-You can also turn **Ask after reading web pages or files from outside** on or off, and add folders Agent_b may always use. Folder access includes subfolders.
+You can also turn **Ask after reading web pages or files from outside** on or off, and add folders AgentB may always use. Folder access includes subfolders.
 
 ## Take back an approval
 

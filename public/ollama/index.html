@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Use Ollama as an AI agent on Windows — AgentB</title>
+  <meta name="description" content="Connect an Ollama model to AgentB on Windows. It can then edit files, run commands and search the web, with approvals you control.">
+  <meta property="og:site_name" content="AgentB">
+  <meta property="og:title" content="Use Ollama as an AI agent on Windows — AgentB">
+  <meta property="og:description" content="Connect an Ollama model to AgentB on Windows. It can then edit files, run commands and search the web, with approvals you control.">
+  <meta property="og:image" content="https://agentb.app/assets/windows-code.png">
+  <meta property="og:image:alt" content="AgentB on Windows showing a sample release checklist">
+  <meta property="og:image:width" content="1056">
+  <meta property="og:image:height" content="624">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/ollama/">
+  <link rel="canonical" href="https://agentb.app/ollama/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=visuals2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://agentb.app/ollama/#page",
+      "url": "https://agentb.app/ollama/",
+      "name": "Use Ollama as an AI agent on Windows — AgentB",
+      "description": "Connect an Ollama model to AgentB on Windows. It can then edit files, run commands and search the web, with approvals you control.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentb.app/#website"
+      },
+      "about": {
+        "@id": "https://agentb.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="/ollama/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">AgentB</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  </header>
+  <main id="main">
+    <section class="wrap hero local-intro">
+      <div>
+        <h1>Use Ollama as an AI agent on Windows</h1>
+        <p>Ollama runs the model. AgentB lets it edit files, run commands and look things up. It asks before it works outside the chat’s folder. Both run on your Windows PC, with no cloud AI account.</p>
+        <div class="actions"><a class="primary" href="/download/windows">Download for Windows</a><a href="/ollama/#connect">How to connect</a></div>
+      </div>
+      <svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#local"/></svg>
+    </section>
+    <section class="wrap split" id="connect">
+      <div>
+        <h2>Connect it in three steps.</h2>
+        <p>AgentB also finds models served on this PC at ports 1234 and 8080, which LM Studio and llama.cpp usually use.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Start Ollama</h3><p>Check that it is running and has at least one model. Choose one that supports tools, because an agent works by calling them.</p></li>
+        <li><h3>Pick the model in Setup</h3><p>Install AgentB. Setup looks for Ollama on your PC and lists its models under <strong>Use an installed model</strong>. Pick one and select <strong>Use</strong>.</p></li>
+        <li><h3>Try a small job</h3><p>Start a chat in a folder and ask: “List the largest files here and tell me which ones I could delete.” AgentB shows each step.</p></li>
+      </ol>
+    </section>
+    <section class="wrap split" id="coding">
+      <div>
+        <h2>Use it on a real project.</h2>
+        <p>Open a chat in your repository and ask for a change. AgentB edits the files, runs your tests and shows the result.</p>
+        <div class="links"><a href="/coding/">Coding with AgentB</a></div>
+      </div>
+      <div><a class="desktop-image" href="/help/img/coding.webp"><img src="/help/img/coding.webp" width="675" height="251" alt="A finished answer in a chat, with a line that opens the steps, a code block and two files listed" loading="lazy"></a></div>
+    </section>
+    <section class="wrap split" id="help">
+      <div>
+        <h2>Good to know</h2>
+      </div>
+      <div>
+        <article><h3>Replies ignore earlier messages</h3><p>The context size may be too small. Ollama can cut off long input without saying so. Raise the model’s context length in Ollama, as far as your memory allows.</p></article>
+        <article><h3>Ollama on another computer</h3><p>Set Ollama to accept connections from your network, then paste its address under <strong>Connect to a server</strong> in Setup. Prompts go to that computer.</p></article>
+        <article><h3>It is slow or makes mistakes</h3><p>Small models are faster but lose track of long jobs. Give them one clear step at a time, or try a larger model. See <a href="/help/model-problems/">Fix model problems</a>.</p></article>
+        <article><h3>What still uses the network</h3><p>Web searches, update checks and optional diagnostics do. The model itself stays on your PC. See <a href="/local/#privacy">what stays on your PC</a>.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">AgentB</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+    <small>© 2026 Cutlass LLC</small>
+  </footer>
+</body>
+</html>

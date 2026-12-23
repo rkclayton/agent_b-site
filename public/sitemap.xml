@@ -13,4 +13,7 @@
   <url><loc>https://agentb.app/releases/</loc></url>
   <url><loc>https://agentb.app/reference/</loc></url>
   <url><loc>https://agentb.app/linux/</loc></url>
+  <url><loc>https://agentb.app/ollama/</loc></url>
+  <url><loc>https://agentb.app/documents/</loc></url>
+  <url><loc>https://agentb.app/windows-on-arm/</loc></url>
 </urlset>

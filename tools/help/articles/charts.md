@@ -37,4 +37,4 @@ The same visual appears in the chat on your phone.
 
 ## Generated pictures
 
-Agent_b can draw simple SVG illustrations. For photo-style images, it needs an image server that you set up. That is separate from your chat model.
+AgentB can draw simple SVG illustrations. For photo-style images, it needs an image server that you set up. That is separate from your chat model.

@@ -210,7 +210,7 @@ def merge(folder, galleries, platform, fresh):
 # Visualizations by capture tag. Each page shows different ones.
 VIEWS = {
     'home views': (('viz-calculator', 'Change the numbers and see the answer move.'),
-                   ('viz-chart', 'Turn a week of sales into a chart and a table.')),
+                   ('viz-table', 'Filter a table to find what needs attention.')),
     'everyday views': (('viz-compare', 'Compare products side by side.'),
                        ('viz-steps', 'See what is done and what it costs.'),
                        ('viz-diagram', 'Draw how things connect.'),

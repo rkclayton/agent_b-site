@@ -4,7 +4,7 @@ on: Windows, Linux, Android, iPhone
 keys: qr code scan link mobile app fingerprint unpair devices relay direct
 related: use-your-phone, phone-problems, notifications
 
-The phone app talks to Agent_b on your computer. The computer does the work, so it has to be on with Agent_b running.
+The phone app talks to AgentB on your computer. The computer does the work, so it has to be on with AgentB running.
 
 > The phone apps are still in development. **Settings → Devices** links to the Android test page on Google Play. See [Mobile](/mobile/) for what they do.
 
@@ -26,15 +26,18 @@ The pairing survives restarts and updates.
 
 ## Check that it works
 
-The **Connection** line on the computer should say the phone is connected. It adds `direct` or `relay`.
+The **Connection** line on the computer should say the phone is connected. It adds `lan`, `direct` or `relay`.
 
-- **Direct** means the two devices reached each other.
-- **Relay** means messages pass through Agent_b's server. They are encrypted and the server cannot read them. File transfers wait for a direct connection.
+- **Lan** means both are on the same network. If **Local network** says **Blocked by Windows**, select **Allow** once.
+- **Direct** means the two devices reached each other over the internet.
+- **Relay** means messages pass through AgentB's server. They are encrypted and the server cannot read them. File transfers wait for a direct connection. The relay needs AgentB Pro.
 
 ## Optional account
 
 **Devices → Account** can sign you in with an emailed code. You can then approve devices and see relay use. You do not need an account to pair with a QR code.
 
-## Unpair
+## Unpair or replace a phone
+
+On the Free plan, pairing a new phone replaces the paired one. The pairing page says so first.
 
 Select **Unpair** beside the phone in **Settings → Devices**.

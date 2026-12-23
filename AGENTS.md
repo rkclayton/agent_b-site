@@ -1,13 +1,13 @@
 # Agent B website
 
-This repository is the public, forward-facing website for Agent_b. Production is `https://agentb.app`, hosted on Cloudflare Pages.
+This repository is the public, forward-facing website for AgentB. Production is `https://agentb.app`, hosted on Cloudflare Pages.
 
 ## Source of truth
 
 - Treat `../AgentB` as the canonical product repository. Verify product copy against its `README.md`, `SECURITY.md`, `docs/`, and current GitHub release.
 - Link downloads to the public `rkclayton/agent_b` GitHub releases. Do not publish binaries in this repository.
 - Do not derive public claims from private sibling repositories, plans, notes, telemetry, credentials, host details, or operator-specific data.
-- Preserve the product spelling `Agent_b`; use “Agent B” only in reader-friendly prose.
+- Write the product name as `AgentB`. Keep `Agent_b` only where a file, folder, link, installed-app name or window still shows it.
 
 ## Site rules
 

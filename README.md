@@ -1,6 +1,6 @@
 # Agent B site
 
-Public site for [Agent_b](https://github.com/rkclayton/agent_b), served at `https://agentb.app`.
+Public site for [AgentB](https://github.com/rkclayton/agent_b), served at `https://agentb.app`.
 
 ## Local preview
 

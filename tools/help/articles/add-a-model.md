@@ -41,4 +41,4 @@ Enter the new key in the model's **Key** field and save.
 
 ## Remove a model
 
-Select **Remove** beside its name. If it is an agent's default, Agent_b asks which model that agent should use.
+Select **Remove** beside its name. If it is an agent's default, AgentB asks which model that agent should use.

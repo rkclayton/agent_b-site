@@ -39,7 +39,7 @@
     "alt": "The Agents and models page in Settings, with a table of agents above a table of models",
     "width": 720,
     "height": 343,
-    "taken": "2026-12-22"
+    "taken": "2026-12-23"
   },
   "permissions": {
     "from": "pc",
@@ -161,5 +161,217 @@
     "width": 720,
     "height": 459,
     "taken": "2026-12-22"
+  },
+  "connectors": {
+    "from": "pc",
+    "file": "help-connectors-1920-2x.png",
+    "crop": [
+      930,
+      1150,
+      2130,
+      1900
+    ],
+    "alt": "The connector form filled in for Gmail, with GET as the only allowed method",
+    "width": 600,
+    "height": 375,
+    "taken": "2026-12-23"
+  },
+  "credential-key": {
+    "from": "pc",
+    "file": "help-credential-key-1920-2x.png",
+    "crop": [
+      930,
+      440,
+      2130,
+      1290
+    ],
+    "alt": "The form for a key from a website, with a name, an address and a hidden key",
+    "width": 600,
+    "height": 425,
+    "taken": "2026-12-23"
+  },
+  "diagnostics": {
+    "from": "pc",
+    "file": "help-diagnostics-1920-2x.png",
+    "crop": [
+      930,
+      980,
+      2430,
+      1260
+    ],
+    "alt": "The Diagnostics section in About, with Anonymous diagnostics turned off",
+    "width": 720,
+    "height": 134,
+    "taken": "2026-12-23"
+  },
+  "export": {
+    "from": "pc",
+    "file": "help-export-1920-2x.png",
+    "crop": [
+      1050,
+      180,
+      3270,
+      1150
+    ],
+    "alt": "A table of delivery stops in a chat, with PDF and CSV buttons above it",
+    "width": 720,
+    "height": 314,
+    "taken": "2026-12-23"
+  },
+  "google-form": {
+    "from": "pc",
+    "file": "help-google-form-1920-2x.png",
+    "crop": [
+      930,
+      440,
+      2130,
+      1560
+    ],
+    "alt": "The Google sign-in form: Gmail is Read only, Calendar is Full and Drive is Off",
+    "width": 600,
+    "height": 560,
+    "taken": "2026-12-23"
+  },
+  "google-signed-in": {
+    "from": "pc",
+    "file": "help-google-signed-in-1920-2x.png",
+    "crop": [
+      930,
+      440,
+      3170,
+      1240
+    ],
+    "alt": "A list of saved keys and sign-ins, with a Google calendar sign-in marked Signed in",
+    "width": 720,
+    "height": 257,
+    "taken": "2026-12-23"
+  },
+  "memory": {
+    "from": "pc",
+    "file": "help-memory-1920-2x.png",
+    "crop": [
+      930,
+      600,
+      2730,
+      1500
+    ],
+    "alt": "An agent’s five memory notes, each with its date and a Remove button",
+    "width": 720,
+    "height": 360,
+    "taken": "2026-12-23"
+  },
+  "microsoft-form": {
+    "from": "pc",
+    "file": "help-microsoft-form-1920-2x.png",
+    "crop": [
+      930,
+      960,
+      2130,
+      1720
+    ],
+    "alt": "The Microsoft sign-in form with the suggested name and address",
+    "width": 600,
+    "height": 380,
+    "taken": "2026-12-23"
+  },
+  "notifications": {
+    "from": "pc",
+    "file": "help-notifications-1920-2x.png",
+    "crop": [
+      930,
+      440,
+      2930,
+      1250
+    ],
+    "alt": "Notification settings for this PC, a phone and Discord, each with a Send test button",
+    "width": 720,
+    "height": 291,
+    "taken": "2026-12-23"
+  },
+  "pair-pc": {
+    "from": "pc",
+    "file": "help-pair-pc-1920-2x.png",
+    "crop": [
+      930,
+      440,
+      2930,
+      1340
+    ],
+    "alt": "The Devices page with a QR code, a fingerprint and the They match button",
+    "width": 720,
+    "height": 324,
+    "taken": "2026-12-23"
+  },
+  "schedules": {
+    "from": "pc",
+    "file": "help-schedules-1920-2x.png",
+    "crop": [
+      0,
+      110,
+      1010,
+      730
+    ],
+    "alt": "The Schedules panel for a chat, with buttons to edit, run now, pause and delete",
+    "width": 505,
+    "height": 310,
+    "taken": "2026-12-23"
+  },
+  "chat-menu": {
+    "from": "pc",
+    "file": "help-chat-menu-1920-2x.png",
+    "crop": [
+      0,
+      110,
+      880,
+      870
+    ],
+    "alt": "A chat’s menu with Rename, Pin, Add to category, Open file location, Archive and Delete",
+    "width": 440,
+    "height": 380,
+    "taken": "2026-12-23"
+  },
+  "skills": {
+    "from": "pc",
+    "file": "help-skills-1920-2x.png",
+    "crop": [
+      930,
+      600,
+      2730,
+      1850
+    ],
+    "alt": "An agent’s Skills menu with a switch for each of its 11 skills",
+    "width": 720,
+    "height": 500,
+    "taken": "2026-12-23"
+  },
+  "start-failed": {
+    "from": "pc",
+    "file": "help-start-failed.png",
+    "alt": "A window that says the settings file cannot be read, with Try again and Details buttons",
+    "width": 616,
+    "height": 168,
+    "taken": "2026-12-23"
+  },
+  "uninstall": {
+    "from": "pc",
+    "file": "help-uninstall.png",
+    "alt": "The uninstall window, with an unchecked box to also delete chats, memory, settings and logs",
+    "width": 432,
+    "height": 189,
+    "taken": "2026-12-23"
+  },
+  "voice": {
+    "from": "pc",
+    "file": "help-voice-1920-2x.png",
+    "crop": [
+      930,
+      440,
+      3170,
+      930
+    ],
+    "alt": "Look and voice settings, with the read-aloud voice set to Windows default",
+    "width": 720,
+    "height": 157,
+    "taken": "2026-12-23"
   }
 }

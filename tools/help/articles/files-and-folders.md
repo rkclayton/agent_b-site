@@ -6,7 +6,7 @@ related: permissions, charts, use-your-phone
 
 ## Give it a file
 
-Drag files onto the chat, or paste them into the message box. Agent_b can read text, PDF, Word and Excel files. Scanned pages are read with Windows text recognition when the model cannot take the PDF itself.
+Drag files onto the chat, or paste them into the message box. AgentB can read text, PDF, Word and Excel files. Scanned pages are read with Windows text recognition when the model cannot take the PDF itself.
 
 ## Give it a folder
 
@@ -27,7 +27,7 @@ If a task needs files elsewhere, a card asks for access. Choose **Allow once**, 
 ## Get results out
 
 - Ask for the format you want: "Save this as an Excel file."
-- Files Agent_b delivers appear with the answer. Select one to open it.
+- Files AgentB delivers appear with the answer. Select one to open it.
 - To open the chat's folder, use **Open file location** in the chat's ⋮ menu.
 - Visual answers have **PDF** and **CSV** buttons.
 
@@ -39,5 +39,5 @@ If a task needs files elsewhere, a card asks for access. Choose **Allow once**, 
 
 ## If a file is refused
 
-- **Changed since you read it.** The file changed while Agent_b was working. Ask it to read the file again.
+- **Changed since you read it.** The file changed while AgentB was working. Ask it to read the file again.
 - **The folder can't be used.** The chat's folder was moved or deleted. Put it back, or start a chat in the new place.

@@ -161,7 +161,7 @@ def render():
       <nav class="near" aria-label="More articles">{near}</nav>
     </article>
   </div>'''
-        files[f'{slug}/index.html'] = page(f'/help/{slug}/', a['title'] + ' — Agent_b help', a['desc'], main)
+        files[f'{slug}/index.html'] = page(f'/help/{slug}/', a['title'] + ' — AgentB help', a['desc'], main)
         parts = re.split(r'^#{2,3} (.+)$', re.sub(r'^(?:!shot .*|```)$', '', a['body'], flags=re.M), flags=re.M)
         index.append({'t': a['title'], 'u': f'/help/{slug}/', 'k': a['keys'] + ' ' + a['on'], 'x': a['desc'] + ' ' + plain(parts[0])})
         for heading, text in zip(parts[1::2], parts[2::2]):
@@ -169,8 +169,8 @@ def render():
     groups = ''.join('<section><h2>' + name + '</h2><ul>' + ''.join(
         f'<li><a href="/help/{s}/">{esc(articles[s]["title"])}</a><p>{esc(articles[s]["desc"])}</p></li>' for s in slugs.split())
         + '</ul></section>' for name, slugs in GROUPS)
-    desc = 'Set up Agent_b, connect models and accounts, do everyday tasks and fix problems on Windows, Linux, Android and iPhone.'
-    files['index.html'] = page('/help/', 'Agent_b help', desc,
+    desc = 'Set up AgentB, connect models and accounts, do everyday tasks and fix problems on Windows, Linux, Android and iPhone.'
+    files['index.html'] = page('/help/', 'AgentB help', desc,
                                f'<div class="help-home"><h1>How can we help?</h1>{SEARCH}<div class="help-groups">{groups}</div></div>')
     files['search.json'] = json.dumps(index, ensure_ascii=False, separators=(',', ':'))
     urls = ''.join(f'  <url><loc>{SITE}/help/{s + "/" if s else ""}</loc></url>\n' for s in ['', *ORDER])
@@ -197,7 +197,7 @@ def check(files):
             if route in ids:
                 if anchor and anchor not in ids[route]:
                     problems.append(f'{name}: no section {url}')
-            elif route not in ('/download/windows', '/pair') and not (PUBLIC / route.lstrip('/')).exists():
+            elif route not in ('/download/windows', '/download/windows-arm', '/pair') and not (PUBLIC / route.lstrip('/')).exists():
                 problems.append(f'{name}: missing {url}')
     for entry in json.loads(files['search.json']):
         route, _, anchor = entry['u'].partition('#')

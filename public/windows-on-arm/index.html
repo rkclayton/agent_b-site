@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>AI agent for Windows on ARM PCs — AgentB</title>
+  <meta name="description" content="AgentB has a native installer for Windows on ARM. Run a local AI model on an ARM laptop, or connect to a model on another computer.">
+  <meta property="og:site_name" content="AgentB">
+  <meta property="og:title" content="AI agent for Windows on ARM PCs — AgentB">
+  <meta property="og:description" content="AgentB has a native installer for Windows on ARM. Run a local AI model on an ARM laptop, or connect to a model on another computer.">
+  <meta property="og:image" content="https://agentb.app/assets/windows-code.png">
+  <meta property="og:image:alt" content="AgentB on Windows showing a sample release checklist">
+  <meta property="og:image:width" content="1056">
+  <meta property="og:image:height" content="624">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/windows-on-arm/">
+  <link rel="canonical" href="https://agentb.app/windows-on-arm/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=visuals2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://agentb.app/windows-on-arm/#page",
+      "url": "https://agentb.app/windows-on-arm/",
+      "name": "AI agent for Windows on ARM PCs — AgentB",
+      "description": "AgentB has a native installer for Windows on ARM. Run a local AI model on an ARM laptop, or connect to a model on another computer.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentb.app/#website"
+      },
+      "about": {
+        "@id": "https://agentb.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="/windows-on-arm/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">AgentB</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  </header>
+  <main id="main">
+    <section class="wrap hero local-intro">
+      <div>
+        <h1>An AI agent made for Windows on ARM</h1>
+        <p>AgentB runs natively on ARM64 PCs. It edits files, runs commands and works with local or remote models.</p>
+        <div class="actions"><a class="primary" href="/download/windows-arm">Download for Windows on ARM</a><a href="/windows-on-arm/#models">Models</a></div>
+      </div>
+      <svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#local"/></svg>
+    </section>
+    <section class="wrap split" id="install">
+      <div>
+        <h2>Get the right installer.</h2>
+        <p>Not sure what you have? Open Windows <strong>Settings → System → About</strong> and read <strong>System type</strong>.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Download</h3><p>The ARM file is <code>Agent_b-setup-arm64.exe</code>. If <strong>System type</strong> says x64-based, use the <a href="/download/windows">standard installer</a>.</p></li>
+        <li><h3>Run it</h3><p>Double-click the file. The normal install needs no administrator prompt.</p></li>
+        <li><h3>Choose a model</h3><p>Setup can install a small local model or connect to a server.</p></li>
+      </ol>
+    </section>
+    <section class="wrap split" id="models">
+      <div>
+        <h2>Pick where the model runs.</h2>
+      </div>
+      <div>
+        <article><h3>On the laptop</h3><p>The built-in install runs llama.cpp on the processor, or on an NVIDIA GPU if the PC has one. It does not use other graphics chips or the NPU. Start with a small model.</p></article>
+        <article><h3>On another computer</h3><p>Connect to a desktop PC or server that runs the model. The laptop does the work on your files, and the other computer answers.</p></article>
+      </div>
+    </section>
+    <section class="wrap split" id="questions">
+      <div>
+        <h2>Good to know</h2>
+      </div>
+      <div>
+        <article><h3>Already using the x64 version?</h3><p>Its next update switches to the ARM version by itself. Your chats and settings stay.</p></article>
+        <article><h3>What is missing on ARM?</h3><p>The Kokoro voice. You can still have replies read aloud in a Windows voice.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">AgentB</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+    <small>© 2026 Cutlass LLC</small>
+  </footer>
+</body>
+</html>

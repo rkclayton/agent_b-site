@@ -1,6 +1,6 @@
 title: Have replies read aloud
-desc: Listen to an answer with a Windows voice or the more natural Kokoro voice.
-on: Windows
+desc: Listen to an answer with a system voice or the more natural Kokoro voice.
+on: Windows, Linux
 keys: speech voice speak audio listen kokoro text to speech tts accessibility font size dyslexic
 related: first-chat, use-your-phone
 

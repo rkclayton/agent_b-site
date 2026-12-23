@@ -10,11 +10,11 @@ A model is the part that reads your messages and writes the answers. Agent_b wor
 
 ## Install a model on this PC
 
-Windows only. Setup suggests a model based on your computer's memory.
+This works on Windows and in the Linux desktop app. Setup suggests a model based on your computer's memory.
 
 1. Under **Install on this computer**, select **Install**.
 2. Wait for the download. You can cancel it.
-3. If a Microsoft component is missing, select **Install it**. Windows asks for permission.
+3. On Windows, if a Microsoft component is missing, select **Install it**. Windows asks for permission.
 
 Prompts then go to the model on your PC. Read [Local AI](/local/) for what still uses the network.
 
@@ -31,8 +31,6 @@ Use this for a provider's API or a model on another computer. The server must be
 3. Select **Connect**.
 
 The server receives your prompts and whatever the chat adds to them, such as attachments.
-
-On Linux, install the model on the Linux computer yourself, then connect to its server here.
 
 ## Let Setup check it
 

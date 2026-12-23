@@ -20,6 +20,9 @@ sudo apt install ./agentb-desktop-amd64.deb
 ```
 
 3. Open it from the application menu.
+4. In Setup, install a model on this computer or connect to a server. An installed model runs on the processor, not the graphics card.
+
+To open Agent_b when you sign in to Linux, turn that on in **Settings → About**.
 
 If you also run the headless version with the same data, stop that first.
 
@@ -61,8 +64,7 @@ Install Chromium, Chrome or Edge on the Linux computer. It does not need a scree
 
 ## What is different from Windows
 
-- The headless version has no built-in model install. Install a model yourself, then connect to its server.
-- There is no Kokoro voice.
+- The permission choices are **Ask** and **Skip permissions**. Contained mode is not available.
 - Saved keys are protected by file permissions, not encryption.
 
 ## Update

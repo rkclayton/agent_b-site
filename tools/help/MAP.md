@@ -1,6 +1,6 @@
 # Help center article map
 
-Served at https://agentb.app/help/. Facts come from the released `../AgentB` tree (docs, README, release notes, interface wording at the release tag). Checked against v1.86.0.
+Served at https://agentb.app/help/. Facts come from the released `../AgentB` tree (docs, README, release notes, interface wording at the release tag). Checked against v1.88.2, and v1.88.3 for its release notes.
 
 ## Structure
 

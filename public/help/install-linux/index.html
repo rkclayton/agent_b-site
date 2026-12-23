@@ -46,7 +46,8 @@
 <p>It is made for Ubuntu 24.04 and compatible Debian-based systems.</p>
 <ol><li>Download the package for your processor: <a href="https://github.com/rkclayton/agent_b/releases/latest/download/agentb-desktop-amd64.deb">amd64</a> or <a href="https://github.com/rkclayton/agent_b/releases/latest/download/agentb-desktop-arm64.deb">arm64</a>. You can check it against the <a href="https://github.com/rkclayton/agent_b/releases/latest/download/agentb-desktop-SHA256SUMS">checksums</a>.</li><li>In the download folder, run this. For ARM, change <code>amd64</code> to <code>arm64</code>.</li></ol>
 <pre tabindex="0"><code>sudo apt install ./agentb-desktop-amd64.deb</code></pre>
-<ol start="3"><li>Open it from the application menu.</li></ol>
+<ol start="3"><li>Open it from the application menu.</li><li>In Setup, install a model on this computer or connect to a server. An installed model runs on the processor, not the graphics card.</li></ol>
+<p>To open Agent_b when you sign in to Linux, turn that on in <strong>Settings → About</strong>.</p>
 <p>If you also run the headless version with the same data, stop that first.</p>
 <h2 id="server-or-headless">Server or headless</h2>
 <p>Get the archive for your processor and the checksum file, and keep them in the same folder.</p>
@@ -65,7 +66,7 @@ grep &quot;  $archive\$&quot; agentb-linux-SHA256SUMS | sha256sum --check --stri
 <h3 id="use-the-browser-tools">Use the browser tools</h3>
 <p>Install Chromium, Chrome or Edge on the Linux computer. It does not need a screen.</p>
 <h2 id="what-is-different-from-windows">What is different from Windows</h2>
-<ul><li>The headless version has no built-in model install. Install a model yourself, then connect to its server.</li><li>There is no Kokoro voice.</li><li>Saved keys are protected by file permissions, not encryption.</li></ul>
+<ul><li>The permission choices are <strong>Ask</strong> and <strong>Skip permissions</strong>. Contained mode is not available.</li><li>Saved keys are protected by file permissions, not encryption.</li></ul>
 <h2 id="update">Update</h2>
 <p>For the desktop app, download and install the new package. For the headless version, press <strong>Ctrl+C</strong> to stop it, then download the new archive and run the same steps.</p>
       <section class="related"><h2>Related</h2><ul><li><a href="/help/choose-a-model/">Choose a model in Setup</a></li><li><a href="/help/pair-a-phone/">Pair your phone with your PC</a></li><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li></ul></section>

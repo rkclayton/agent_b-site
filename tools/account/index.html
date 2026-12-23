@@ -12,7 +12,7 @@
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css?v=visuals2">
   <link rel="stylesheet" href="/account/account.css?v=1">
-  <script src="/account/account.js?v=1" defer></script>
+  <script src="/account/account.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="/account/#main">Skip to content</a>
@@ -36,24 +36,17 @@
         <label for="email">Or use your email</label>
         <div class="field"><input id="email" type="email" autocomplete="email" maxlength="254" required><button type="submit" class="primary">Send code</button></div>
       </form>
-      <p class="fine">New here? The same buttons create your account. We store your email, or an ID from Apple or Google. We do not ask for your name or picture.</p>
+      <p class="fine">New here? The same buttons create your account. We store your email, or an ID from Apple or Google. We do not ask for your name or picture. Signing in sets one cookie, which ends after an hour.</p>
     </section>
 
     <section id="code" hidden>
       <h2>Enter your code</h2>
       <p id="code-text"></p>
-      <p id="open-again" hidden><a target="_blank" rel="noopener noreferrer"></a></p>
       <form id="code-form" novalidate>
         <label for="digits">Six-digit code</label>
         <div class="field"><input id="digits" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required><button type="submit" class="primary">Continue</button></div>
       </form>
       <button type="button" class="plain" data-action="restart">Start again</button>
-    </section>
-
-    <section id="pending" hidden>
-      <h2>Approve this browser</h2>
-      <p>Open AgentB on a device that is already signed in and allow <strong>Web browser</strong>. This page continues by itself.</p>
-      <button type="button" class="plain" data-action="sign-out">Cancel</button>
     </section>
 
     <section id="account" hidden>
@@ -64,6 +57,7 @@
       </dl>
       <h2>Devices</h2>
       <ul id="devices"></ul>
+      <p id="no-devices" hidden>No devices are signed in to this account.</p>
       <p class="fine">To add, rename or remove a device, use the AgentB app.</p>
       <div class="actions"><button type="button" class="plain" data-action="sign-out">Sign out</button><button type="button" class="plain red" data-action="ask-delete">Delete account</button></div>
       <div id="confirm" hidden>

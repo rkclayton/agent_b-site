@@ -2,14 +2,19 @@
 import {createRequire} from 'node:module';
 import assert from 'node:assert/strict';
 import path from 'node:path';
-import {start, CODE} from './standin.mjs';
+import {start, CODE, RETURN_CODE} from './standin.mjs';
 const {chromium} = createRequire(import.meta.url)(path.resolve(process.argv[2])), shots = process.argv[3];
 const browser = await chromium.launch({channel: 'msedge'});
 
 async function visit(options, width, work) {
   const server = await start(options), context = await browser.newContext({viewport: {width, height: 900}, locale: 'en-US'}), page = await context.newPage(), problems = [];
-  await context.route(/accounts\.google\.com|appleid\.apple\.com/, (route) => route.fulfill({contentType: 'text/html', body: '<title>provider</title>'}));
-  page.on('console', (m) => { if (m.type() === 'error' && !/status of (401|503)/.test(m.text())) problems.push(m.text()); });
+  // The provider's page sends the browser back with the outcome after the #, as the server does.
+  await context.route(/accounts\.google\.com|appleid\.apple\.com/, (route) => {
+    const id = new URL(route.request().url()).searchParams.get('state');
+    const end = options.mailed ? `challenge_id=${id}&mailed=1` : options.declined ? 'error=declined' : `challenge_id=${id}&code=${RETURN_CODE}`;
+    return route.fulfill({status: 302, headers: {Location: `${server.url}#${end}`}});
+  });
+  page.on('console', (m) => { if (m.type() === 'error' && !/status of (401|403|503)/.test(m.text())) problems.push(m.text()); });
   page.on('pageerror', (e) => problems.push(String(e)));
   await page.goto(server.url);
   const shot = async (name) => {
@@ -20,38 +25,47 @@ async function visit(options, width, work) {
 }
 const code = async (page, value) => { await page.fill('#digits', value); await page.click('#code-form button'); };
 const flows = {
-  'email, wrong code, sign out': [{}, 1280, async (page, server, shot) => {
-    await shot('start');
+  'email, wrong code, reload, sign out': [{}, 1280, async (page, server, shot) => {
+    await page.locator('#start').waitFor(); await shot('start');
     await page.click('#email-form button'); await page.getByText('Enter your full email address.').waitFor();
     await page.fill('#email', 'Someone@Example.org'); await page.press('#email', 'Enter');
     await page.getByText('We sent a code to someone@example.org').waitFor(); await shot('code');
     await code(page, '111111'); await page.getByText('That code is wrong').waitFor();
     await code(page, CODE); await page.locator('#account').waitFor(); await shot('signed-in');
     assert.equal(await page.textContent('#methods'), 'Email code');
-    assert.equal(await page.locator('#devices li').count(), 3); assert.equal(await page.locator('#devices b').count(), 0);
+    assert.equal(await page.locator('#devices li').count(), 2); assert.equal(await page.locator('#devices b').count(), 0);
     assert.deepEqual(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie]), [0, 0, '']);
+    await page.reload(); await page.locator('#account').waitFor();
     await page.click('[data-action=sign-out]:visible'); await page.locator('#start').waitFor();
-    assert.deepEqual(server.seen.refused, ['invalid_code']);
+    await page.reload(); await page.locator('#start').waitFor();
+    assert.deepEqual(server.seen.refused, ['invalid_session', 'invalid_code', 'invalid_session']);
   }],
-  'Apple, then delete': [{}, 390, async (page, server, shot, context) => {
-    await shot('start');
-    const tab = context.waitForEvent('page'); await page.click('[data-provider=apple]');
-    await (await tab).waitForURL(/appleid\.apple\.com/); await shot('code-provider');
-    await code(page, CODE); await page.locator('#account').waitFor(); await shot('signed-in');
+  'Apple, then delete': [{}, 390, async (page, server, shot) => {
+    await page.locator('#start').waitFor(); await shot('start');
+    await page.click('[data-provider=apple]'); await page.locator('#account').waitFor(); await shot('signed-in');
+    assert.ok(!page.url().includes('code='));
     await page.click('[data-action=ask-delete]'); assert.equal(server.seen.deleted, false); await shot('delete');
     await page.click('[data-action=delete]'); await page.locator('#deleted').waitFor(); await shot('deleted');
     assert.ok(server.seen.deleted && await page.isVisible('#apple-left'));
   }],
-  'Google, waiting for approval': [{pending: true}, 1280, async (page, server, shot, context) => {
-    const tab = context.waitForEvent('page'); await page.click('[data-provider=google]');
-    await (await tab).waitForURL(/accounts\.google\.com/);
-    await code(page, CODE); await page.locator('#pending').waitFor(); await shot('pending');
-    await page.locator('#account').waitFor({timeout: 9000});
+  'Google, address already has an account': [{mailed: true}, 390, async (page, server, shot) => {
+    await page.click('[data-provider=google]'); await page.getByText('we emailed you a code').waitFor(); await shot('code-provider');
+    await code(page, CODE); await page.locator('#account').waitFor();
+    assert.ok(!page.url().includes('#'));
   }],
-  'provider not set up': [{unset: ['google']}, 390, async (page, server, shot, context) => {
+  'Google, declined': [{declined: true}, 1280, async (page) => {
+    await page.click('[data-provider=google]'); await page.getByText('That sign-in did not work').waitFor();
+    assert.ok(await page.isVisible('#start'));
+  }],
+  'delete after ten minutes': [{stale: true}, 390, async (page, server) => {
+    await page.fill('#email', 'someone@example.org'); await page.press('#email', 'Enter'); await page.locator('#code').waitFor();
+    await code(page, CODE); await page.locator('#account').waitFor();
+    await page.click('[data-action=ask-delete]'); await page.click('[data-action=delete]');
+    await page.getByText('sign in again first').waitFor(); assert.equal(server.seen.deleted, false);
+  }],
+  'provider not set up': [{unset: ['google']}, 390, async (page, server, shot) => {
     await page.click('[data-provider=google]'); await page.getByText('not available yet').waitFor();
     assert.ok(await page.isVisible('#start')); await shot('unavailable');
-    await page.waitForTimeout(200); assert.equal(context.pages().length, 1);
   }],
 };
 const results = await Promise.allSettled(Object.values(flows).map((flow) => visit(...flow)));

@@ -75,14 +75,14 @@ A build changes `public`, so pause the capture watcher first, deploy, then refre
 
 ## Account page (not published)
 
-`tools/account/` holds the page for `https://agentb.app/account/` and its help article. They stay out of `public/` until the account server accepts browsers.
+`tools/account/` holds the page for `https://agentb.app/account/` and its help article. They stay out of `public/` until a sign-in, a visit and a delete have worked on the real server.
 
 ```sh
 node tools/account/standin.mjs                          # try the page; it prints the address and code
 node tools/account/check.mjs <path to playwright> [folder for screenshots]
 ```
 
-The page talks only to `https://broker.agentb.app`. Apple and Google open in their own tab and return to that server, so no provider script or token reaches this site. The page keeps its keys and session in memory, and sets no cookie or browser storage. A reload signs the person out.
+The page talks only to `https://broker.agentb.app`. Apple and Google open in the same tab and return through that server, so no provider script or token reaches this site. The server sets one cookie for its own host, for one hour, which the page cannot read. The page keeps a one-time value in `sessionStorage` until the sign-in is finished.
 
 To publish: copy `index.html`, `account.css` and `account.js` to `public/account/`, move `create-an-account.md` to `tools/help/articles/` and add it to the order in `tools/help/build.py`, then add this to `public/_headers`. The `!` line removes the site-wide policy, because two policies would block the server. This one also leaves out web analytics.
 

@@ -12,12 +12,14 @@ This is not the same as [connecting your Google account](/help/connect-google/),
 
 1. Open [your account page](/account/).
 2. Choose **Continue with Apple**, **Continue with Google**, or enter your email and select **Send code**.
-3. With Apple or Google, sign in in the new tab. It shows a code, or says that one was emailed.
-4. Enter the six-digit code and select **Continue**.
+3. With Apple or Google, sign in there. You come back to your account page by yourself.
+4. With email, enter the six-digit code and select **Continue**.
 
 The same steps create an account the first time and sign you in after that. There is no password.
 
-If you already have an account with the same email, we email a code before we join the two.
+If you already have an account with the same email, we email a code before we join the two. Enter it on the same page.
+
+The page signs you out after an hour. It uses one cookie, only to keep you signed in.
 
 ## Approve a new device
 
@@ -35,6 +37,8 @@ Your chats and files are not stored with the account. We do not ask for your nam
 
 1. On [your account page](/account/), select **Delete account**.
 2. Read what is removed, then select **Delete account** again.
+
+If you signed in more than 10 minutes ago, the page asks you to sign in again first.
 
 AgentB keeps working on your devices, and paired phones stay paired. If you have a subscription, cancel it in the App Store or Google Play.
 

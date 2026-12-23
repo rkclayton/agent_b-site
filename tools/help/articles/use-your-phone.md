@@ -1,10 +1,10 @@
-title: Use AgentB from your phone
+title: Use Agent_b from your phone
 desc: Follow chats, answer approvals, send scans and reach files on your PC.
 on: Android, iPhone
 keys: mobile app receipt scan camera capture ocr photo remote access away
 related: pair-a-phone, phone-problems, notifications, permissions
 
-[Pair the phone](/help/pair-a-phone/) first. The computer must be on with AgentB running. The pictures here are from the Android app.
+[Pair the phone](/help/pair-a-phone/) first. The computer must be on with Agent_b running. The pictures here are from the Android app.
 
 ## Follow your chats
 

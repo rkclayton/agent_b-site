@@ -1,12 +1,12 @@
 title: Add a connector
-desc: Give a service a name, an address and limits so AgentB can call it reliably.
+desc: Give a service a name, an address and limits so Agent_b can call it reliably.
 on: Windows, Linux
 keys: mcp server http api service integration tools allowed methods gmail read only
 related: keys-and-sign-ins, connect-google, permissions
 
-A connector names a service AgentB can use. It can also limit what AgentB may do there. You do not need one for every service. If you saved a key or sign-in for an address, AgentB can call that address directly.
+A connector names a service Agent_b can use. It can also limit what Agent_b may do there. You do not need one for every service. If you saved a key or sign-in for an address, Agent_b can call that address directly.
 
-## Ask AgentB to add it
+## Ask Agent_b to add it
 
 1. Save the key or sign-in first, if the service needs one. See [Save keys and sign-ins](/help/keys-and-sign-ins/).
 2. In a chat, describe the service and give its address.

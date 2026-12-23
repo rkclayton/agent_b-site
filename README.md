@@ -1,6 +1,6 @@
 # Agent B site
 
-Public site for [AgentB](https://github.com/rkclayton/agent_b), served at `https://agentb.app`.
+Public site for [Agent_b](https://github.com/rkclayton/agent_b), served at `https://agentb.app`.
 
 ## Local preview
 
@@ -73,9 +73,9 @@ Add an article by creating its file, listing it in `GROUPS` in `build.py` and in
 
 A build changes `public`, so pause the capture watcher first, deploy, then refresh its baseline as described above.
 
-## Account page (not published)
+## Account page (sign-in test, not launched)
 
-`tools/account/` holds the page for `https://agentb.app/account/` and its help article. They stay out of `public/` until a sign-in, a visit and a delete have worked on the real server.
+`tools/account/` holds the page for `https://agentb.app/account/` and its help article. The page is online for a sign-in test only: nothing links to it, it is not in the sitemap, and `_headers` marks it `noindex`. It launches when the server reports both Apple and Google as configured and one real sign-in with each has passed. Edit the files here, then copy them to `public/account/`.
 
 ```sh
 node tools/account/standin.mjs                          # try the page; it prints the address and code
@@ -84,7 +84,7 @@ node tools/account/check.mjs <path to playwright> [folder for screenshots]
 
 The page talks only to `https://broker.agentb.app`. Apple and Google open in the same tab and return through that server, so no provider script or token reaches this site. The server sets one cookie for its own host, for one hour, which the page cannot read. The page keeps a one-time value in `sessionStorage` until the sign-in is finished.
 
-To publish: copy `index.html`, `account.css` and `account.js` to `public/account/`, move `create-an-account.md` to `tools/help/articles/` and add it to the order in `tools/help/build.py`, then add this to `public/_headers`. The `!` line removes the site-wide policy, because two policies would block the server. This one also leaves out web analytics.
+To launch: move `create-an-account.md` to `tools/help/articles/`, add it to the order in `tools/help/build.py`, link the page, add it to `public/sitemap.xml`, and remove the `X-Robots-Tag` line from `public/_headers`. The rest of that block stays. Its `!` line removes the site-wide policy, because two policies would block the server. This one also leaves out web analytics.
 
 ```
 /account/*

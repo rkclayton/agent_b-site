@@ -9,14 +9,14 @@ Start on the PC at **File → Settings → Devices** and read the **Connection**
 | It says | What to do |
 | --- | --- |
 | Not paired | [Pair the phone](/help/pair-a-phone/) |
-| Paired, broker unreachable | The PC cannot reach AgentB's connection server. Check its internet connection, firewall or VPN. |
+| Paired, broker unreachable | The PC cannot reach Agent_b's connection server. Check its internet connection, firewall or VPN. |
 | Paired, holding, phone not connected | The PC is ready. Open the app on your phone and check its internet connection. |
 | Paired, phone connected | The link is working |
 
 ## The code will not pair
 
 1. Select **Cancel**, then **Pair a phone** for a new code.
-2. Scan with the AgentB phone app. The normal camera app only opens a [page that tells you to use the app](/pair).
+2. Scan with the Agent_b phone app. The normal camera app only opens a [page that tells you to use the app](/pair).
 
 ## The fingerprints do not match
 

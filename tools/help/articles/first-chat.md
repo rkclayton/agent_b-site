@@ -25,7 +25,7 @@ Drag files onto the chat, or paste them into the message box.
 
 ## Follow the work
 
-AgentB shows each step as it goes. Open a step to see the command or file behind it. You can send another message while it works.
+Agent_b shows each step as it goes. Open a step to see the command or file behind it. You can send another message while it works.
 
 If it needs a decision, a card appears above the message box. See [Answer approval cards](/help/permissions/).
 
@@ -44,7 +44,7 @@ The bar under the message box shows this chat's settings.
 | Item | What it changes |
 | --- | --- |
 | Folder | Where the chat works. Choose it before the first message. |
-| Permissions | Whether AgentB asks before acting in this chat |
+| Permissions | Whether Agent_b asks before acting in this chat |
 | Thinking | How long the model reasons, if the model supports it |
 | Agent and model | Who answers. A model picked here changes this chat only. |
 

@@ -1,18 +1,18 @@
-title: Install AgentB on Windows
-desc: Download the signed installer, run it and open AgentB for the first time.
+title: Install Agent_b on Windows
+desc: Download the signed installer, run it and open Agent_b for the first time.
 on: Windows
 keys: arm arm64 snapdragon download setup exe installer start menu administrator uac startup command line
 related: choose-a-model, first-chat, app-will-not-start
 
 ## Install
 
-1. [Download AgentB for Windows](/download/windows).
+1. [Download Agent_b for Windows](/download/windows).
 2. Double-click `Agent_b-setup.exe` in your Downloads folder. The normal install needs no administrator prompt.
-3. AgentB opens when the install finishes. Setup then helps you [choose a model](/help/choose-a-model/).
+3. Agent_b opens when the install finishes. Setup then helps you [choose a model](/help/choose-a-model/).
 
 ### PCs with an ARM processor
 
-[Download AgentB for Windows on ARM](/download/windows-arm) instead. The file is `Agent_b-setup-arm64.exe`. To check your processor, open Windows **Settings → System → About** and read **System type**.
+[Download Agent_b for Windows on ARM](/download/windows-arm) instead. The file is `Agent_b-setup-arm64.exe`. To check your processor, open Windows **Settings → System → About** and read **System type**.
 
 If you already installed the other version, its next update switches to the ARM one.
 
@@ -20,7 +20,7 @@ If you already installed the other version, its next update switches to the ARM 
 
 Search for **Agent_b** in Start. Opening it twice brings the same window forward.
 
-> Do not use **Run as administrator**. AgentB refuses to start with administrator rights.
+> Do not use **Run as administrator**. Agent_b refuses to start with administrator rights.
 
 ## Start it with Windows
 

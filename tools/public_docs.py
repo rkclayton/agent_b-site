@@ -23,7 +23,7 @@ def clean(text):
     text = re.sub(r'!?\[([^\]]+)\]\([^)]+\)', r'\1', text)
     text = re.sub(r'https?://\S+', '', text)
     text = text.replace('**', '').replace(chr(96), '').strip()
-    text = re.sub(r'(?<![\w/\\.-])[Aa]gent_b(?![\w\\/-]|\.\w)', 'AgentB', text)
+    text = re.sub(r'(?<![\w/\\.-])[Aa]gent_b(?![\w\\/-]|\.\w)', 'Agent_b', text)
     return html.escape(text)
 
 

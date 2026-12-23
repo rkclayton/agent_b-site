@@ -1,10 +1,10 @@
 title: Save keys and sign-ins
-desc: Store a web API key or account sign-in so AgentB can use it without the model seeing it.
+desc: Store a web API key or account sign-in so Agent_b can use it without the model seeing it.
 on: Windows, Linux
 keys: credentials password api key token bearer basic header secret vault login ssh
 related: connect-google, connect-microsoft, connectors, permissions
 
-Keep secrets in **Settings → Keys and sign-ins**, not in chats. AgentB uses each one by name and sends it only to the address you allow. The model never sees it.
+Keep secrets in **Settings → Keys and sign-ins**, not in chats. Agent_b uses each one by name and sends it only to the address you allow. The model never sees it.
 
 ## Save a web API key
 
@@ -36,7 +36,7 @@ Use **Edit** or **Remove** in its row. Saved values cannot be shown again, so en
 
 ## SSH
 
-AgentB lists the hosts in your SSH config and uses your key sign-in. It does not store SSH passwords.
+Agent_b lists the hosts in your SSH config and uses your key sign-in. It does not store SSH passwords.
 
 ## How they are protected
 

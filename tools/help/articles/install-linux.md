@@ -1,4 +1,4 @@
-title: Run AgentB on Linux
+title: Run Agent_b on Linux
 desc: Install the experimental desktop app, or run it on a server and open it over SSH.
 on: Linux
 keys: ubuntu debian deb desktop package apt server headless ssh tunnel amd64 arm64 tar checksum
@@ -48,7 +48,7 @@ grep "  $archive\$" agentb-linux-SHA256SUMS | sha256sum --check --strict - &&
 ssh -N -L 8790:127.0.0.1:8790 USER@HOST
 ```
 
-2. Copy the whole address AgentB printed on the Linux computer, including the part after `#`, into your browser. Keep that address private.
+2. Copy the whole address Agent_b printed on the Linux computer, including the part after `#`, into your browser. Keep that address private.
 3. Connect to a model in Setup.
 
 ### Sign in to an account

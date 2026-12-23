@@ -4,7 +4,7 @@ on: Windows, Linux, Android, iPhone
 keys: qr code scan link mobile app fingerprint unpair devices relay direct
 related: use-your-phone, phone-problems, notifications
 
-The phone app talks to AgentB on your computer. The computer does the work, so it has to be on with AgentB running.
+The phone app talks to Agent_b on your computer. The computer does the work, so it has to be on with Agent_b running.
 
 > The phone apps are still in development. **Settings → Devices** links to the Android test page on Google Play. See [Mobile](/mobile/) for what they do.
 
@@ -30,7 +30,7 @@ The **Connection** line on the computer should say the phone is connected. It ad
 
 - **Lan** means both are on the same network. If **Local network** says **Blocked by Windows**, select **Allow** once.
 - **Direct** means the two devices reached each other over the internet.
-- **Relay** means messages pass through AgentB's server. They are encrypted and the server cannot read them. File transfers wait for a direct connection. The relay needs AgentB Pro.
+- **Relay** means messages pass through Agent_b's server. They are encrypted and the server cannot read them. File transfers wait for a direct connection. The relay needs Agent_b Pro.
 
 ## Optional account
 

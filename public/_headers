@@ -10,3 +10,12 @@
   Content-Security-Policy: script-src 'none'; connect-src 'none'
   Referrer-Policy: no-referrer
   Cache-Control: no-store
+
+# Sign-in test: nothing links here yet and search engines are told to skip it.
+/account/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://broker.agentb.app; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  ! Referrer-Policy
+  Referrer-Policy: no-referrer
+  Cache-Control: no-store
+  X-Robots-Tag: noindex

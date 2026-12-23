@@ -4,9 +4,9 @@ on: Windows, Android, iPhone
 keys: account sign up register login apple google email code plan pro devices delete
 related: pair-a-phone, privacy-and-diagnostics, phone-problems
 
-You do not need an account. AgentB works without one, and so does [pairing a phone](/help/pair-a-phone/) with a QR code. An account lists your devices in one place and holds your plan.
+You do not need an account. Agent_b works without one, and so does [pairing a phone](/help/pair-a-phone/) with a QR code. An account lists your devices in one place and holds your plan.
 
-This is not the same as [connecting your Google account](/help/connect-google/), which lets AgentB read your mail or calendar.
+This is not the same as [connecting your Google account](/help/connect-google/), which lets Agent_b read your mail or calendar.
 
 ## Create it or sign in
 
@@ -40,9 +40,9 @@ Your chats and files are not stored with the account. We do not ask for your nam
 
 If you signed in more than 10 minutes ago, the page asks you to sign in again first.
 
-AgentB keeps working on your devices, and paired phones stay paired. If you have a subscription, cancel it in the App Store or Google Play.
+Agent_b keeps working on your devices, and paired phones stay paired. If you have a subscription, cancel it in the App Store or Google Play.
 
-If you used Apple, also open **Sign in with Apple** in your Apple account settings and remove AgentB.
+If you used Apple, also open **Sign in with Apple** in your Apple account settings and remove Agent_b.
 
 ## If the code does not work
 

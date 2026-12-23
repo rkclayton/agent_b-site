@@ -1,5 +1,5 @@
 title: Schedule a task
-desc: Have AgentB run something later or on a repeating schedule.
+desc: Have Agent_b run something later or on a repeating schedule.
 on: Windows, Linux
 keys: cron job recurring reminder daily weekly automatic alarm repeat timer
 related: notifications, skills, permissions
@@ -14,7 +14,7 @@ Say what to do and when:
 
 You can use times such as `in 30m`, `every 6h` or `weekdays at 9am`. If the task should use a [skill](/help/skills/), name it.
 
-AgentB has to be running when a schedule is due. To help with that, turn on **Start when I sign in** in **Settings → About**.
+Agent_b has to be running when a schedule is due. To help with that, turn on **Start when I sign in** in **Settings → About**.
 
 ## See and change schedules
 
@@ -43,5 +43,5 @@ Turn on **Scheduled results** in **Settings → Notifications**. A check that fi
 Open the schedule and read its last result.
 
 - **Skills are switched off for this agent.** Turn skills on for the agent in **Settings → Agents & models**.
-- **Retry pending.** The model's server did not answer. AgentB tries again later in the same period.
+- **Retry pending.** The model's server did not answer. Agent_b tries again later in the same period.
 - **Reached its time limit.** Make the task smaller, or split it in two.

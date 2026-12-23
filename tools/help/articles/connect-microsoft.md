@@ -1,5 +1,5 @@
 title: Connect a Microsoft account
-desc: Sign in once so AgentB can call Microsoft Graph and Azure for you.
+desc: Sign in once so Agent_b can call Microsoft Graph and Azure for you.
 on: Windows, Linux
 keys: office 365 outlook entra azure graph tenant device code work account
 related: keys-and-sign-ins, connectors, connect-google

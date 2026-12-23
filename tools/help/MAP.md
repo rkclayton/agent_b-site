@@ -23,7 +23,7 @@ Shots: `have` is in a delivered capture folder, `need` is requested in the plann
 
 | Article | Purpose | Shots |
 | --- | --- | --- |
-| install-windows | Install AgentB on a Windows PC and open it | none |
+| install-windows | Install Agent_b on a Windows PC and open it | none |
 | choose-a-model | Pick a local model or connect to a server in Setup | have: setup. need: help-setup-key |
 | first-chat | Send a message, attach a file, stop a run, use shortcuts | have: chat-coding. need: help-composer |
 | pair-a-phone | Link an Android phone or iPhone to the PC | have: android drawer. need: help-pair-pc, help-pair-phone |
@@ -43,7 +43,7 @@ Shots: `have` is in a delivered capture folder, `need` is requested in the plann
 
 | Article | Purpose | Shots |
 | --- | --- | --- |
-| permissions | Answer approval cards and choose what AgentB asks about | have: chat-approval, settings-permissions, chat-skip |
+| permissions | Answer approval cards and choose what Agent_b asks about | have: chat-approval, settings-permissions, chat-skip |
 | run-as-administrator | Run one command with administrator rights | none |
 | files-and-folders | Attach files, choose a folder and export results | need: help-export |
 | organize-chats | Find, name, group and archive chats | need: help-chat-menu |
@@ -62,5 +62,5 @@ Shots: `have` is in a delivered capture folder, `need` is requested in the plann
 | app-will-not-start | Read the start-up message and find the logs | need: help-start-failed |
 | model-problems | Fix a model that does not answer, refuses a key or runs out of room | none |
 | phone-problems | Fix pairing and connection trouble | none |
-| update-or-uninstall | Update, reinstall or remove AgentB and its data | need: help-uninstall |
+| update-or-uninstall | Update, reinstall or remove Agent_b and its data | need: help-uninstall |
 | privacy-and-diagnostics | What is stored, what is sent and how to turn diagnostics off | need: help-diagnostics |

@@ -37,5 +37,5 @@ The address is stored encrypted. **Remove** deletes it. Discord notices can incl
 ## If nothing arrives
 
 - Use **Send test** and read the message on the page.
-- Check that Windows or your phone allows notifications from AgentB.
+- Check that Windows or your phone allows notifications from Agent_b.
 - If the phone's state is **off**, see [Fix phone problems](/help/phone-problems/).

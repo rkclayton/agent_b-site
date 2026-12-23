@@ -31,7 +31,7 @@ Your provider refused the request because of a limit on your account. Check your
 
 ## The model server was busy
 
-Another chat is using it. AgentB waits up to ten minutes and tries again. Let the other chat finish, or stop it.
+Another chat is using it. Agent_b waits up to ten minutes and tries again. Let the other chat finish, or stop it.
 
 ## The reply was cut off
 
@@ -39,9 +39,9 @@ The model ran out of room for its answer. Ask it to continue, or ask for a short
 
 ## This chat is too long for the model
 
-AgentB shortens older messages by itself, but this chat no longer fits. Start a new chat and paste in what matters. A model with a larger context helps with long work.
+Agent_b shortens older messages by itself, but this chat no longer fits. Start a new chat and paste in what matters. A model with a larger context helps with long work.
 
-## AgentB repeated the same step
+## Agent_b repeated the same step
 
 It stopped because it was not getting anywhere. Say what is wrong, give it the missing detail, or try a stronger model.
 

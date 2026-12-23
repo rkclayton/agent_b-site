@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Answer approval cards and set permissions — Agent_b help</title>
+  <meta name="description" content="Decide what Agent_b may do, once, for a chat or always, and take it back later.">
+  <meta property="og:site_name" content="agent_b">
+  <meta property="og:title" content="Answer approval cards and set permissions — Agent_b help">
+  <meta property="og:description" content="Decide what Agent_b may do, once, for a chat or always, and take it back later.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/help/permissions/">
+  <link rel="canonical" href="https://agentb.app/help/permissions/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+  <link rel="stylesheet" href="/help/help.css?v=1">
+  <script src="/help/help.js?v=1" defer></script>
+</head>
+<body class="help">
+  <a class="skip" href="/help/permissions/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="/help/">Help</a>
+  </header>
+  <main class="wrap" id="main">
+  <div class="help-layout">
+    <div class="help-side"><form class="help-search" role="search" action="/help/">
+      <label for="help-q">Search help</label>
+      <input id="help-q" name="q" type="search" autocomplete="off" placeholder="Try Gmail, phone or API key" aria-controls="help-results">
+      <p id="help-count" role="status"></p>
+      <ol id="help-results" hidden></ol>
+    </form>
+      <details class="help-menu" open><summary>All articles</summary><nav aria-label="Help articles"><h2>Get started</h2><ul><li><a href="/help/install-windows/">Install Agent_b on Windows</a></li><li><a href="/help/choose-a-model/">Choose a model in Setup</a></li><li><a href="/help/first-chat/">Have your first chat</a></li><li><a href="/help/pair-a-phone/">Pair your phone with your PC</a></li><li><a href="/help/install-linux/">Run Agent_b on Linux</a></li></ul><h2>Models and accounts</h2><ul><li><a href="/help/connect-google/">Connect your Google account</a></li><li><a href="/help/connect-microsoft/">Connect a Microsoft account</a></li><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li><li><a href="/help/connectors/">Add a connector</a></li><li><a href="/help/add-a-model/">Add or change models</a></li></ul><h2>Everyday tasks</h2><ul><li><a href="/help/permissions/" aria-current=page>Answer approval cards and set permissions</a></li><li><a href="/help/files-and-folders/">Work with files and folders</a></li><li><a href="/help/organize-chats/">Find and organize chats</a></li><li><a href="/help/schedules/">Schedule a task</a></li><li><a href="/help/notifications/">Get notifications</a></li><li><a href="/help/skills/">Use skills</a></li><li><a href="/help/memory/">See what Agent_b remembers</a></li><li><a href="/help/charts/">Ask for charts and visual answers</a></li><li><a href="/help/read-aloud/">Have replies read aloud</a></li><li><a href="/help/use-your-phone/">Use Agent_b from your phone</a></li></ul><h2>Fix a problem</h2><ul><li><a href="/help/app-will-not-start/">Agent_b will not start</a></li><li><a href="/help/model-problems/">Fix model problems</a></li><li><a href="/help/phone-problems/">Fix phone problems</a></li><li><a href="/help/update-or-uninstall/">Update or uninstall Agent_b</a></li><li><a href="/help/privacy-and-diagnostics/">Privacy and diagnostics</a></li></ul></nav></details>
+    </div>
+    <article>
+      <p class="crumb"><a href="/help/">Help</a> / Everyday tasks</p>
+      <h1>Answer approval cards and set permissions</h1>
+      <p class="lead">Decide what Agent_b may do, once, for a chat or always, and take it back later.</p>
+      <p class="platforms">For Windows, Linux</p>
+      <nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="/help/permissions/#answer-a-card">Answer a card</a></li><li><a href="/help/permissions/#change-one-chat">Change one chat</a></li><li><a href="/help/permissions/#change-what-it-asks-about">Change what it asks about</a></li><li><a href="/help/permissions/#take-back-an-approval">Take back an approval</a></li><li><a href="/help/permissions/#when-nobody-is-there-to-answer">When nobody is there to answer</a></li></ul></nav>
+      <p>Agent_b can run commands and change files with your own access to the PC. Approval cards let you check first.</p>
+<h2 id="answer-a-card">Answer a card</h2>
+<figure><a href="/help/img/approval.webp"><img src="/help/img/approval.webp" width="720" height="136" loading="lazy" alt="An approval card asking for access to a folder, with Allow once, For this chat, Always: this folder and Deny"></a></figure>
+<p>Read what it wants to do. <strong>Details</strong> shows more.</p>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Choice</th><th scope="col">What it means</th></tr></thead><tbody><tr><td>Allow once</td><td>This one time</td></tr><tr><td>For this chat</td><td>Similar requests in this chat</td></tr><tr><td>Always</td><td>The exact folder, command or credential named on the button</td></tr><tr><td>Deny</td><td>Not this time. It may ask again.</td></tr></tbody></table></div>
+<p>After Agent_b reads a web page or an outside file, cards say so and leave out <strong>Always</strong>. Look closely at those, because outside text can try to steer the model.</p>
+<h2 id="change-one-chat">Change one chat</h2>
+<p>Select <strong>Permissions</strong> in the bottom bar to switch the chat.</p>
+<figure><a href="/help/img/skip.webp"><img src="/help/img/skip.webp" width="760" height="62" loading="lazy" alt="The bar under the message box with Permissions set to Skip"></a></figure>
+<ul><li><strong>Ask</strong> shows cards. This is the default.</li><li><strong>Skip</strong> answers permission cards for you in this chat. Use it only when you trust the task and the files involved. Questions still come to you.</li><li><strong>Contained</strong> appears if you turn on <strong>Contained mode</strong> in Settings. Commands then run through a separate Windows service account, with access to the chat's folder and folders you approve.</li></ul>
+<h2 id="change-what-it-asks-about">Change what it asks about</h2>
+<p>Open <strong>File → Settings → Permissions</strong>.</p>
+<figure><a href="/help/img/permissions.webp"><img src="/help/img/permissions.webp" width="720" height="228" loading="lazy" alt="The Permissions page in Settings, with Ask about set to Outside the chat&#x27;s folder"></a></figure>
+<p><strong>Ask about</strong> has three levels:</p>
+<ul><li><strong>Outside the chat's folder</strong> asks when work leaves the folder.</li><li><strong>File changes and commands</strong> asks before every edit and command.</li><li><strong>Every tool</strong> asks every time.</li></ul>
+<p>You can also turn <strong>Ask after reading web pages or files from outside</strong> on or off, and add folders Agent_b may always use. Folder access includes subfolders.</p>
+<h2 id="take-back-an-approval">Take back an approval</h2>
+<p>Everything you chose <strong>Always</strong> for is listed under <strong>Always allowed</strong>. Select × to remove one, or <strong>Revoke all</strong>.</p>
+<h2 id="when-nobody-is-there-to-answer">When nobody is there to answer</h2>
+<p>A scheduled run cannot ask. Anything that would need a card is refused. Give the folder access it needs beforehand.</p>
+<p>For the technical detail, see <a href="/reference/">Permissions and network activity</a>.</p>
+      <section class="related"><h2>Related</h2><ul><li><a href="/help/files-and-folders/">Work with files and folders</a></li><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li><li><a href="/help/use-your-phone/">Use Agent_b from your phone</a></li></ul></section>
+      <nav class="near" aria-label="More articles"><a href="/help/add-a-model/"><span>Previous</span>Add or change models</a><a href="/help/files-and-folders/"><span>Next</span>Work with files and folders</a></nav>
+    </article>
+  </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

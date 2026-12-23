@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://agentb.app/sitemap.xml
+Sitemap: https://agentb.app/help/sitemap.xml

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Privacy and diagnostics — Agent_b help</title>
+  <meta name="description" content="What stays on your computer, what is sent, and how to turn diagnostics off.">
+  <meta property="og:site_name" content="agent_b">
+  <meta property="og:title" content="Privacy and diagnostics — Agent_b help">
+  <meta property="og:description" content="What stays on your computer, what is sent, and how to turn diagnostics off.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/help/privacy-and-diagnostics/">
+  <link rel="canonical" href="https://agentb.app/help/privacy-and-diagnostics/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+  <link rel="stylesheet" href="/help/help.css?v=1">
+  <script src="/help/help.js?v=1" defer></script>
+</head>
+<body class="help">
+  <a class="skip" href="/help/privacy-and-diagnostics/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="/help/">Help</a>
+  </header>
+  <main class="wrap" id="main">
+  <div class="help-layout">
+    <div class="help-side"><form class="help-search" role="search" action="/help/">
+      <label for="help-q">Search help</label>
+      <input id="help-q" name="q" type="search" autocomplete="off" placeholder="Try Gmail, phone or API key" aria-controls="help-results">
+      <p id="help-count" role="status"></p>
+      <ol id="help-results" hidden></ol>
+    </form>
+      <details class="help-menu" open><summary>All articles</summary><nav aria-label="Help articles"><h2>Get started</h2><ul><li><a href="/help/install-windows/">Install Agent_b on Windows</a></li><li><a href="/help/choose-a-model/">Choose a model in Setup</a></li><li><a href="/help/first-chat/">Have your first chat</a></li><li><a href="/help/pair-a-phone/">Pair your phone with your PC</a></li><li><a href="/help/install-linux/">Run Agent_b on Linux</a></li></ul><h2>Models and accounts</h2><ul><li><a href="/help/connect-google/">Connect your Google account</a></li><li><a href="/help/connect-microsoft/">Connect a Microsoft account</a></li><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li><li><a href="/help/connectors/">Add a connector</a></li><li><a href="/help/add-a-model/">Add or change models</a></li></ul><h2>Everyday tasks</h2><ul><li><a href="/help/permissions/">Answer approval cards and set permissions</a></li><li><a href="/help/files-and-folders/">Work with files and folders</a></li><li><a href="/help/organize-chats/">Find and organize chats</a></li><li><a href="/help/schedules/">Schedule a task</a></li><li><a href="/help/notifications/">Get notifications</a></li><li><a href="/help/skills/">Use skills</a></li><li><a href="/help/memory/">See what Agent_b remembers</a></li><li><a href="/help/charts/">Ask for charts and visual answers</a></li><li><a href="/help/read-aloud/">Have replies read aloud</a></li><li><a href="/help/use-your-phone/">Use Agent_b from your phone</a></li></ul><h2>Fix a problem</h2><ul><li><a href="/help/app-will-not-start/">Agent_b will not start</a></li><li><a href="/help/model-problems/">Fix model problems</a></li><li><a href="/help/phone-problems/">Fix phone problems</a></li><li><a href="/help/update-or-uninstall/">Update or uninstall Agent_b</a></li><li><a href="/help/privacy-and-diagnostics/" aria-current=page>Privacy and diagnostics</a></li></ul></nav></details>
+    </div>
+    <article>
+      <p class="crumb"><a href="/help/">Help</a> / Fix a problem</p>
+      <h1>Privacy and diagnostics</h1>
+      <p class="lead">What stays on your computer, what is sent, and how to turn diagnostics off.</p>
+      <p class="platforms">For Windows, Linux</p>
+      <nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="/help/privacy-and-diagnostics/#what-stays-on-your-computer">What stays on your computer</a></li><li><a href="/help/privacy-and-diagnostics/#what-is-sent">What is sent</a></li><li><a href="/help/privacy-and-diagnostics/#anonymous-diagnostics">Anonymous diagnostics</a></li><li><a href="/help/privacy-and-diagnostics/#send-feedback">Send feedback</a></li><li><a href="/help/privacy-and-diagnostics/#delete-your-data">Delete your data</a></li></ul></nav>
+      <h2 id="what-stays-on-your-computer">What stays on your computer</h2>
+<p>Chats, memory, settings and logs are stored on your computer. On Windows, saved keys and sign-ins are encrypted for your Windows user.</p>
+<h2 id="what-is-sent">What is sent</h2>
+<ul><li><strong>To your model's server:</strong> your messages, earlier parts of the chat, attachments, notes and instructions the task needs. With a model on your own PC, this stays there.</li><li><strong>To websites and services:</strong> searches, pages and service calls that a task makes.</li><li><strong>To a paired phone:</strong> the chats you open there, encrypted.</li><li><strong>To check for updates:</strong> a request at start and each hour, unless you turn it off.</li></ul>
+<p><a href="/reference/#network">Network activity</a> has more detail.</p>
+<h2 id="anonymous-diagnostics">Anonymous diagnostics</h2>
+<p>Diagnostics send counts, times and error types. They never include messages, file contents, file names, paths, web addresses, chat titles, notes or credentials.</p>
+<p>To turn them off, open <strong>File → Settings → About</strong> and turn off <strong>Anonymous diagnostics</strong>. You can also turn them off on the last page of Setup. They are unavailable on Linux.</p>
+<h2 id="send-feedback">Send feedback</h2>
+<p>Use the thumbs up or down under an answer. Take out passwords and keys first. Additional diagnostics are a separate choice on that panel.</p>
+<h2 id="delete-your-data">Delete your data</h2>
+<ul><li>One chat: <strong>Delete</strong> in its ⋮ menu</li><li>All chats, attachments, browser data: <strong>Settings → Storage</strong></li><li>Notes: <a href="/help/memory/">memory</a></li><li>Everything: <a href="/help/update-or-uninstall/">uninstall</a> with <strong>Also delete all my data</strong></li></ul>
+      <section class="related"><h2>Related</h2><ul><li><a href="/help/memory/">See what Agent_b remembers</a></li><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li><li><a href="/help/update-or-uninstall/">Update or uninstall Agent_b</a></li></ul></section>
+      <nav class="near" aria-label="More articles"><a href="/help/update-or-uninstall/"><span>Previous</span>Update or uninstall Agent_b</a></nav>
+    </article>
+  </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

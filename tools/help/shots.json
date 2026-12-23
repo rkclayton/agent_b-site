@@ -1,0 +1,133 @@
+{
+  "setup": {
+    "from": "pc",
+    "file": "setup-1920-2x.png",
+    "crop": [
+      1384,
+      740,
+      2456,
+      1432
+    ],
+    "alt": "Setup on Windows with two choices: install a model on this computer, or connect to a server",
+    "width": 536,
+    "height": 346,
+    "taken": "2026-12-22"
+  },
+  "coding": {
+    "from": "pc",
+    "file": "chat-coding-1920-2x.png",
+    "alt": "A finished chat on Windows with the chat list on the left and the steps and answer in the middle",
+    "width": 720,
+    "height": 405,
+    "taken": "2026-12-22"
+  },
+  "models": {
+    "from": "pc",
+    "file": "settings-models-1920-2x.png",
+    "crop": [
+      960,
+      350,
+      3160,
+      1400
+    ],
+    "alt": "The Agents and models page in Settings, with a table of agents above a table of models",
+    "width": 720,
+    "height": 343,
+    "taken": "2026-12-22"
+  },
+  "permissions": {
+    "from": "pc",
+    "file": "settings-permissions-1920-2x.png",
+    "crop": [
+      960,
+      350,
+      3040,
+      1010
+    ],
+    "alt": "The Permissions page in Settings, with Ask about set to Outside the chat's folder",
+    "width": 720,
+    "height": 228,
+    "taken": "2026-12-22"
+  },
+  "approval": {
+    "from": "pc",
+    "file": "chat-approval-1920-2x.png",
+    "crop": [
+      1200,
+      1508,
+      3120,
+      1870
+    ],
+    "alt": "An approval card asking for access to a folder, with Allow once, For this chat, Always: this folder and Deny",
+    "width": 720,
+    "height": 136,
+    "taken": "2026-12-22"
+  },
+  "skip": {
+    "from": "pc",
+    "file": "chat-skip-1920-2x.png",
+    "crop": [
+      1190,
+      2096,
+      1950,
+      2158
+    ],
+    "alt": "The bar under the message box with Permissions set to Skip",
+    "width": 760,
+    "height": 62,
+    "taken": "2026-12-22"
+  },
+  "viz-chart": {
+    "from": "pc",
+    "file": "viz-chart-1920-2x.png",
+    "alt": "A chat answer with a line chart of a week of bakery sales and a table under it",
+    "width": 720,
+    "height": 405,
+    "taken": "2026-12-22"
+  },
+  "android-drawer": {
+    "from": "android",
+    "file": "drawer-1080x2400.png",
+    "phone": true,
+    "alt": "The Android app's menu with the paired Studio-PC and Pair a device",
+    "width": 405,
+    "height": 900,
+    "taken": "2026-12-15"
+  },
+  "android-chats": {
+    "from": "android",
+    "file": "chats-1080x2400.png",
+    "phone": true,
+    "alt": "The Android chat list with one chat working and one waiting for you",
+    "width": 405,
+    "height": 900,
+    "taken": "2026-12-15"
+  },
+  "android-approval": {
+    "from": "android",
+    "file": "approval-1080x2400.png",
+    "phone": true,
+    "alt": "An approval request on Android with Yes, for this chat, Just once and No",
+    "width": 405,
+    "height": 900,
+    "taken": "2026-12-15"
+  },
+  "android-capture": {
+    "from": "android",
+    "file": "capture-1080x2400.png",
+    "phone": true,
+    "alt": "A scanned receipt on Android with choices to send it to the PC, open it in a chat or start a flow",
+    "width": 405,
+    "height": 900,
+    "taken": "2026-12-15"
+  },
+  "android-notification": {
+    "from": "android",
+    "file": "notification-1080x2400.png",
+    "phone": true,
+    "alt": "An Android notification saying a sales summary has finished",
+    "width": 405,
+    "height": 900,
+    "taken": "2026-12-15"
+  }
+}

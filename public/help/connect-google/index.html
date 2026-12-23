@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Connect your Google account — Agent_b help</title>
+  <meta name="description" content="Make your own Google sign-in, paste it into Agent_b, and use Gmail, Calendar or Drive from a chat.">
+  <meta property="og:site_name" content="agent_b">
+  <meta property="og:title" content="Connect your Google account — Agent_b help">
+  <meta property="og:description" content="Make your own Google sign-in, paste it into Agent_b, and use Gmail, Calendar or Drive from a chat.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/help/connect-google/">
+  <link rel="canonical" href="https://agentb.app/help/connect-google/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+  <link rel="stylesheet" href="/help/help.css?v=1">
+  <script src="/help/help.js?v=1" defer></script>
+</head>
+<body class="help">
+  <a class="skip" href="/help/connect-google/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="/help/">Help</a>
+  </header>
+  <main class="wrap" id="main">
+  <div class="help-layout">
+    <div class="help-side"><form class="help-search" role="search" action="/help/">
+      <label for="help-q">Search help</label>
+      <input id="help-q" name="q" type="search" autocomplete="off" placeholder="Try Gmail, phone or API key" aria-controls="help-results">
+      <p id="help-count" role="status"></p>
+      <ol id="help-results" hidden></ol>
+    </form>
+      <details class="help-menu" open><summary>All articles</summary><nav aria-label="Help articles"><h2>Get started</h2><ul><li><a href="/help/install-windows/">Install Agent_b on Windows</a></li><li><a href="/help/choose-a-model/">Choose a model in Setup</a></li><li><a href="/help/first-chat/">Have your first chat</a></li><li><a href="/help/pair-a-phone/">Pair your phone with your PC</a></li><li><a href="/help/install-linux/">Run Agent_b on Linux</a></li></ul><h2>Models and accounts</h2><ul><li><a href="/help/connect-google/" aria-current=page>Connect your Google account</a></li><li><a href="/help/connect-microsoft/">Connect a Microsoft account</a></li><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li><li><a href="/help/connectors/">Add a connector</a></li><li><a href="/help/add-a-model/">Add or change models</a></li></ul><h2>Everyday tasks</h2><ul><li><a href="/help/permissions/">Answer approval cards and set permissions</a></li><li><a href="/help/files-and-folders/">Work with files and folders</a></li><li><a href="/help/organize-chats/">Find and organize chats</a></li><li><a href="/help/schedules/">Schedule a task</a></li><li><a href="/help/notifications/">Get notifications</a></li><li><a href="/help/skills/">Use skills</a></li><li><a href="/help/memory/">See what Agent_b remembers</a></li><li><a href="/help/charts/">Ask for charts and visual answers</a></li><li><a href="/help/read-aloud/">Have replies read aloud</a></li><li><a href="/help/use-your-phone/">Use Agent_b from your phone</a></li></ul><h2>Fix a problem</h2><ul><li><a href="/help/app-will-not-start/">Agent_b will not start</a></li><li><a href="/help/model-problems/">Fix model problems</a></li><li><a href="/help/phone-problems/">Fix phone problems</a></li><li><a href="/help/update-or-uninstall/">Update or uninstall Agent_b</a></li><li><a href="/help/privacy-and-diagnostics/">Privacy and diagnostics</a></li></ul></nav></details>
+    </div>
+    <article>
+      <p class="crumb"><a href="/help/">Help</a> / Models and accounts</p>
+      <h1>Connect your Google account</h1>
+      <p class="lead">Make your own Google sign-in, paste it into Agent_b, and use Gmail, Calendar or Drive from a chat.</p>
+      <p class="platforms">For Windows</p>
+      <nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="/help/connect-google/#what-you-need">What you need</a></li><li><a href="/help/connect-google/#1-make-a-project">1. Make a project</a></li><li><a href="/help/connect-google/#2-turn-on-the-services-you-want">2. Turn on the services you want</a></li><li><a href="/help/connect-google/#3-describe-your-sign-in">3. Describe your sign-in</a></li><li><a href="/help/connect-google/#4-add-yourself-as-a-test-user">4. Add yourself as a test user</a></li><li><a href="/help/connect-google/#5-make-the-client-id-and-secret">5. Make the Client ID and secret</a></li><li><a href="/help/connect-google/#6-add-it-to-agent-b">6. Add it to Agent_b</a></li><li><a href="/help/connect-google/#7-sign-in">7. Sign in</a></li><li><a href="/help/connect-google/#check-that-it-works">Check that it works</a></li><li><a href="/help/connect-google/#if-something-goes-wrong">If something goes wrong</a></li><li><a href="/help/connect-google/#disconnect">Disconnect</a></li></ul></nav>
+      <p>Agent_b does not come with a Google sign-in of its own. You make one in Google's console and only you hold it. It takes some clicking, but you do it once and there is no code to write.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul><li>Agent_b on Windows. Saved sign-ins are not available in the Linux build.</li><li>The Google account you want to connect.</li><li>Two things you will copy along the way: a <strong>Client ID</strong> and a <strong>Client secret</strong>.</li></ul>
+<p>With a work or school account, your organization's administrator may have to allow access first.</p>
+<h2 id="1-make-a-project">1. Make a project</h2>
+<p>A project is Google's name for a folder that holds your settings.</p>
+<ol><li>Open <a href="https://console.cloud.google.com/projectcreate">Google Cloud console</a> and sign in.</li><li>Type a <strong>Project name</strong>, such as <code>My Agent_b</code>.</li><li>Select <strong>Create</strong>, then make sure that project is the one selected at the top of the page.</li></ol>
+<h2 id="2-turn-on-the-services-you-want">2. Turn on the services you want</h2>
+<p>Open each service you want to use and select <strong>Enable</strong>.</p>
+<ul><li><a href="https://console.cloud.google.com/apis/enableflow;apiid=gmail.googleapis.com">Gmail</a></li><li><a href="https://console.cloud.google.com/apis/enableflow;apiid=calendar-json.googleapis.com">Google Calendar</a></li><li><a href="https://console.cloud.google.com/apis/enableflow;apiid=drive.googleapis.com">Google Drive</a></li></ul>
+<p>Check that your new project is still the selected one each time.</p>
+<h2 id="3-describe-your-sign-in">3. Describe your sign-in</h2>
+<ol><li>Open <a href="https://console.cloud.google.com/auth/overview">Google Auth platform</a> and select <strong>Get started</strong>.</li><li>Enter an <strong>App name</strong>, such as <code>My Agent_b</code>, choose your address as <strong>User support email</strong>, and select <strong>Next</strong>.</li><li>Under <strong>Audience</strong>, choose <strong>External</strong> and select <strong>Next</strong>.</li><li>Enter your email address as the contact and select <strong>Next</strong>.</li><li>Agree to Google's user data policy, then select <strong>Continue</strong> and <strong>Create</strong>.</li></ol>
+<p>"External" does not open your account to anyone. The next step lists who may sign in.</p>
+<h2 id="4-add-yourself-as-a-test-user">4. Add yourself as a test user</h2>
+<ol><li>Open <a href="https://console.cloud.google.com/auth/audience">Audience</a>.</li><li>Leave the publishing status on <strong>Testing</strong>.</li><li>Under <strong>Test users</strong>, select <strong>Add users</strong>, enter the Google address you want to connect, and select <strong>Save</strong>.</li></ol>
+<h2 id="5-make-the-client-id-and-secret">5. Make the Client ID and secret</h2>
+<ol><li>Open <a href="https://console.cloud.google.com/auth/clients">Clients</a> and select <strong>Create client</strong>.</li><li>For <strong>Application type</strong>, choose <strong>Desktop app</strong>.</li><li>Give it any name and select <strong>Create</strong>.</li><li>Copy the <strong>Client ID</strong> and the <strong>Client secret</strong> before you close the window.</li></ol>
+<blockquote><p>Google shows the full secret only once. If you lose it, make a new client and use that one.</p></blockquote>
+<p>Treat the secret like a password. Paste it into Agent_b's Settings only, never into a chat.</p>
+<h2 id="6-add-it-to-agent-b">6. Add it to Agent_b</h2>
+<ol><li>In Agent_b, open <strong>File → Settings → Credentials</strong> and select <strong>Add credential</strong>.</li><li>For <strong>Use</strong>, choose <strong>Account sign-in</strong>. For <strong>Provider</strong>, choose <strong>Google</strong>.</li><li>Enter a <strong>Name</strong> you will recognize, such as <code>gmail</code>.</li><li>Fill in <strong>Address</strong> and <strong>Scopes</strong> from the table below. Scopes are the permissions you are asking Google for.</li><li>Paste the <strong>Client ID</strong> and <strong>Client secret</strong>, then select <strong>Save</strong>.</li></ol>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">To read</th><th scope="col">Address</th><th scope="col">Scopes</th></tr></thead><tbody><tr><td>Gmail</td><td><code>https://gmail.googleapis.com</code></td><td><code>openid email https://www.googleapis.com/auth/gmail.readonly</code></td></tr><tr><td>Calendar</td><td><code>https://www.googleapis.com</code></td><td><code>openid email https://www.googleapis.com/auth/calendar.readonly</code></td></tr><tr><td>Drive</td><td><code>https://www.googleapis.com</code></td><td><code>openid email https://www.googleapis.com/auth/drive.readonly</code></td></tr><tr><td>Calendar and Drive</td><td><code>https://www.googleapis.com</code></td><td><code>openid email https://www.googleapis.com/auth/calendar.readonly https://www.googleapis.com/auth/drive.readonly</code></td></tr></tbody></table></div>
+<p>Keep the spaces between scopes. <code>openid email</code> lets Agent_b see which account signed in.</p>
+<p>Gmail has its own address, so it needs its own credential. Calendar and Drive share an address, so put them in one. You can use the same Client ID and secret for both.</p>
+<p>These scopes only read. To let Agent_b change your calendar, use <code>https://www.googleapis.com/auth/calendar</code> in place of the calendar one. For Drive, use <code>https://www.googleapis.com/auth/drive</code>.</p>
+<h2 id="7-sign-in">7. Sign in</h2>
+<ol><li>In the row you just saved, select <strong>Sign in with browser</strong>.</li><li>Choose the account you added as a test user.</li><li>Google may warn that the app is unverified. That is expected, because you made it. Check that it shows the app name you typed, then continue.</li><li>Allow the permissions you asked for.</li><li>When the page says you can close it, return to Agent_b. The <strong>State</strong> column should read <strong>Signed in</strong>.</li></ol>
+<h2 id="check-that-it-works">Check that it works</h2>
+<p>Start a chat and ask for something small:</p>
+<blockquote><p>Use my Google sign-in to list the next three events on my calendar.</p></blockquote>
+<p>Agent_b attaches the sign-in to the request. The model never sees your password, secret or access token.</p>
+<h2 id="if-something-goes-wrong">If something goes wrong</h2>
+<h3 id="it-worked-last-week-and-now-says-sign-in-needed">It worked last week and now says Sign-in needed</h3>
+<p>Google ends a sign-in after seven days while your project is in <strong>Testing</strong>. Select <strong>Sign in with browser</strong> again. Your saved Client ID and secret stay in place.</p>
+<h3 id="google-says-you-do-not-have-access">Google says you do not have access</h3>
+<p>Open <a href="https://console.cloud.google.com/auth/audience">Audience</a> and check that the exact address you are signing in with is under <strong>Test users</strong>.</p>
+<h3 id="the-browser-finished-but-agent-b-still-says-sign-in-needed">The browser finished but Agent_b still says Sign-in needed</h3>
+<p>Read the message under the credentials list. If it says the Google account response was unreadable, select <strong>Edit</strong> and check that Scopes starts with <code>openid email</code>.</p>
+<h3 id="a-request-is-refused-after-you-signed-in">A request is refused after you signed in</h3>
+<p>Check that you enabled that service in step 2, in the same project as your client. Then check that the credential's <strong>Address</strong> matches the table exactly.</p>
+<h3 id="an-address-is-already-used-by-another-credential">An address is already used by another credential</h3>
+<p>Each address can belong to one credential. Edit the existing one and add the new scope there, then sign in again.</p>
+<h2 id="disconnect">Disconnect</h2>
+<p>In <strong>Settings → Credentials</strong>, <strong>Sign out</strong> asks Google to cancel the sign-in and clears it from this PC. <strong>Switch account</strong> replaces it with another account. <strong>Remove</strong> deletes the credential.</p>
+      <section class="related"><h2>Related</h2><ul><li><a href="/help/keys-and-sign-ins/">Save keys and sign-ins</a></li><li><a href="/help/connectors/">Add a connector</a></li><li><a href="/help/permissions/">Answer approval cards and set permissions</a></li></ul></section>
+      <nav class="near" aria-label="More articles"><a href="/help/install-linux/"><span>Previous</span>Run Agent_b on Linux</a><a href="/help/connect-microsoft/"><span>Next</span>Connect a Microsoft account</a></nav>
+    </article>
+  </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

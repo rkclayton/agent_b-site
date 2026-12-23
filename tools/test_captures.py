@@ -1,5 +1,21 @@
 import captures as c
-import os, tempfile, pathlib, shutil, sys, json
+import ast, os, tempfile, pathlib, shutil, sys, json
+
+# The scheduled task runs while someone uses this PC. Nothing it starts may open a window.
+def visible(source):
+    out=[]
+    for n in ast.walk(ast.parse(source)):
+        if isinstance(n, ast.ImportFrom) and n.module=='subprocess': out.append(n.lineno)
+        if not (isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and isinstance(n.func.value, ast.Name)): continue
+        call=(n.func.value.id, n.func.attr)
+        if call in (('os','system'),('os','popen'),('os','startfile')): out.append(n.lineno)
+        if call[0]=='subprocess' and not any(k.arg=='creationflags' and 'CREATE_NO_WINDOW' in ast.unparse(k.value) for k in n.keywords): out.append(n.lineno)
+    return out
+assert visible("subprocess.run(['x'])") and not visible("subprocess.run(['x'], creationflags=subprocess.CREATE_NO_WINDOW)")
+for path in pathlib.Path('tools').rglob('*.py'):
+    assert not visible(path.read_text(encoding='utf8')), f'{path} can open a window'
+assert 'pythonw.exe' in pathlib.Path('tools/install-watch.ps1').read_text(encoding='utf8')
+print('Passed no visible windows')
 with tempfile.TemporaryDirectory() as tmp:
     root=pathlib.Path(tmp)
     c.STATE=root/'state'

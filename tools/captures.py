@@ -104,7 +104,8 @@ def prepare(items, directory, platform):
             test = Path(tmp) / 'check.png'
             img.save(test)
             text = subprocess.check_output(['powershell.exe', '-NoProfile', '-File',
-                str(ROOT / 'tools/ocr.ps1'), str(test)], timeout=45).decode('utf8')
+                str(ROOT / 'tools/ocr.ps1'), str(test)], timeout=45,
+                creationflags=subprocess.CREATE_NO_WINDOW).decode('utf8')
         if not text.strip() or PRIVATE.search(text):
             logging.warning('%s image held after local text check', platform)
             continue
@@ -224,7 +225,8 @@ def deploy(state):
                 raise RuntimeError('Site changed during staging')
             cmd = [shutil.which('npx.cmd'), '--offline', 'wrangler', 'pages', 'deploy',
                    'public', '--project-name', 'agentb-app', '--branch', 'main']
-            result = subprocess.run(cmd, cwd=tmp, capture_output=True, timeout=300)
+            result = subprocess.run(cmd, cwd=tmp, capture_output=True, timeout=300,
+                                    creationflags=subprocess.CREATE_NO_WINDOW)
             if result.returncode:
                 reason = 'Check Wrangler login' if re.search(b'token|auth|login', result.stdout + result.stderr, re.I) else 'Check Wrangler deployment'
                 raise RuntimeError(reason)

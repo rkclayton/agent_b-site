@@ -12,7 +12,7 @@ If Agent_b cannot start, a window called **Agent_b could not start** gives the r
 
 ## Try these in order
 
-1. **Open it normally.** If you used **Run as administrator**, close it and open Agent_b from Start. It refuses to run with administrator rights.
+1. **Open it normally.** If you used **Run as administrator**, close it and open Agent_b from Start. It refuses to run with administrator rights. See [Run a command as administrator](/help/run-as-administrator/).
 2. **Restart Windows** and open Agent_b again.
 3. **Run the installer again.** [Download it](/download/windows) and double-click it. Your chats and settings stay.
 

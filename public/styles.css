@@ -57,7 +57,8 @@ del,.red {color:#e4624f}
 .split p {font-size:18px}
 article+article {margin-top:28px;border-top:1px solid var(--line);padding-top:28px}
 .links {margin-top:20px}
-footer {padding:36px 0}
+footer {padding:36px 0;flex-wrap:wrap;gap:18px}
+footer small {width:100%;font-size:14px}
 .not-found main {width:min(90%,760px);margin:15vh auto}
 .not-found .primary {margin-top:24px}
 @media(max-width:940px) {

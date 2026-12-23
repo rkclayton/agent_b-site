@@ -17,7 +17,7 @@ SITE = 'https://agentb.app'
 GROUPS = [
     ('Get started', 'install-windows choose-a-model first-chat pair-a-phone install-linux'),
     ('Models and accounts', 'connect-google connect-microsoft keys-and-sign-ins connectors add-a-model'),
-    ('Everyday tasks', 'permissions files-and-folders organize-chats schedules notifications skills memory '
+    ('Everyday tasks', 'permissions run-as-administrator files-and-folders organize-chats schedules notifications skills memory '
                        'charts read-aloud use-your-phone'),
     ('Fix a problem', 'app-will-not-start model-problems phone-problems update-or-uninstall privacy-and-diagnostics'),
 ]

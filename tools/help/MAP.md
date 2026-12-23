@@ -44,6 +44,7 @@ Shots: `have` is in a delivered capture folder, `need` is requested in the plann
 | Article | Purpose | Shots |
 | --- | --- | --- |
 | permissions | Answer approval cards and choose what Agent_b asks about | have: chat-approval, settings-permissions, chat-skip |
+| run-as-administrator | Run one command with administrator rights | none |
 | files-and-folders | Attach files, choose a folder and export results | need: help-export |
 | organize-chats | Find, name, group and archive chats | need: help-chat-menu |
 | schedules | Run a task later or on a repeating schedule | need: help-schedules |

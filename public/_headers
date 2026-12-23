@@ -4,3 +4,9 @@
   X-Content-Type-Options: nosniff
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Cross-Origin-Opener-Policy: same-origin
+
+# The address of this page can carry a live pairing code. Run no script and send nothing.
+/pair
+  Content-Security-Policy: script-src 'none'; connect-src 'none'
+  Referrer-Policy: no-referrer
+  Cache-Control: no-store

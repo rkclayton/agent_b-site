@@ -131,12 +131,31 @@ def picture(row, kind, platform='Windows'):
     if not row:
         return ''
     name, desc, width, height = row
+    desc = re.sub(r'^\[?[\w-]+\]\s*', '', desc)
     url = '/assets/' + (name if name.startswith('windows-') and name.endswith('.png') else 'captures/' + name)
     w = 180 if kind == 'phone-shot' else 528
     h = round(w*height/width)
     label = html.escape(f'{platform} — {desc}')
     return (f'<a class="{kind}" href="{url}"><img src="{url}" width="{w}" '
             f'height="{h}" alt="{label}"></a>')
+
+
+def shown(folder):
+    pages = ('index.html', 'guide/index.html', 'coding/index.html', 'everyday/index.html', 'mobile/index.html')
+    return {name for page in pages
+            for name in re.findall(r'/assets/captures/([\w.-]+)', (folder / page).read_text(encoding='utf8'))}
+
+
+def merge(folder, galleries, platform, fresh):
+    """Use the new batch first. Keep an older picture only where the new batch has none for its place."""
+    names = {row[0] for row in fresh}
+    old = [row for row in galleries.get(platform, []) if row[0] not in names]
+    merged = {**galleries, platform: fresh + old}
+    render(folder, merged)
+    kept = shown(folder)
+    merged[platform] = fresh + [row for row in old if row[0] in kept]
+    render(folder, merged)
+    return merged
 
 
 def render(folder, galleries):
@@ -264,8 +283,7 @@ def run():
                 gallery = prepare(items, stage / 'assets/captures', platform)
                 updated = dict(state['gallery'])
                 if gallery:
-                    updated[platform] = gallery
-                    render(stage, updated)
+                    updated = merge(stage, updated, platform, gallery)
                     if tree(PUBLIC) != state['expected']:
                         raise RuntimeError('Public changes during processing')
                     if tree(stage) != state['expected']:

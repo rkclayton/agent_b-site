@@ -51,6 +51,7 @@
 .help article table {border-collapse:collapse;width:100%}
 .help article :is(th,td) {text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .help article th {font-weight:500}
+.help article td code {overflow-wrap:normal}
 .help article figure {margin:8px 0 24px}
 .help article figure a {display:block;width:fit-content;max-width:100%;cursor:zoom-in}
 .help article figure img {display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:5px}

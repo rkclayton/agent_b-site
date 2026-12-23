@@ -16,7 +16,7 @@ Start on the PC at **File → Settings → Devices** and read the **Connection**
 ## The code will not pair
 
 1. Select **Cancel**, then **Pair a phone** for a new code.
-2. Scan with the Agent_b phone app. The camera app only opens a web page.
+2. Scan with the Agent_b phone app. The normal camera app only opens a [page that tells you to use the app](/pair).
 
 ## The fingerprints do not match
 

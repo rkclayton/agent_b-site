@@ -49,5 +49,19 @@ with tempfile.TemporaryDirectory() as tmp:
     assert 'Network activity' not in guide and '<h2>Release notes' not in guide
     assert 'figcaption' not in guide
     assert 'class="phones"' not in (c.PUBLIC/'mobile/index.html').read_text(encoding='utf8')
+    # A later batch without a hero or guide picture keeps the ones on the page.
+    for n in 'abc':
+        (c.PUBLIC/'assets/captures'/f'windows-{n*20}.webp').write_bytes(b'x')
+    hero,new,old=('windows-'+n*20+'.webp' for n in 'abc')
+    before={**rows,'Windows':[[hero,'hero] Desktop chat',1920,1200],[old,'Coding chat',1920,1080]]}
+    c.render(c.PUBLIC,before)
+    (c.PUBLIC/'assets/captures'/new).write_bytes(b'x')
+    after=c.merge(c.PUBLIC,before,'Windows',[[new,'chat-coding] A finished coding chat',1920,1080]])
+    assert hero in (c.PUBLIC/'index.html').read_text(encoding='utf8')
+    coding=(c.PUBLIC/'coding/index.html').read_text(encoding='utf8')
+    assert new in coding and old not in coding and 'Windows — A finished coding chat' in coding
+    assert [r[0] for r in after['Windows']]==[new,hero]
+    assert not (c.PUBLIC/'assets/captures'/old).exists()
+    print('Passed keeping pictures a new batch does not replace')
     print('Passed Windows setup screenshot placement')
     print('Passed ingestion, sensitive path, escaping, retry, deduplication')

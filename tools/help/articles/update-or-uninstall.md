@@ -28,8 +28,9 @@ Download the new archive and start it as you did the first time. See [Run Agent_
 
 !shot uninstall
 
-1. Open Windows **Settings → Apps → Installed apps**.
-2. Find **Agent_b** and choose **Uninstall**.
-3. To erase everything, check **Also delete all my data**. This removes chats, memory, settings and credentials and cannot be undone.
+1. Close Agent_b.
+2. Open Windows **Settings → Apps → Installed apps**.
+3. Find **Agent_b** and choose **Uninstall**.
+4. To erase everything, check **Also delete all my data**. This removes chats, memory, settings and credentials and cannot be undone.
 
 Without that check, your data stays and a later install picks it up. Folders you chose for chats are never removed.

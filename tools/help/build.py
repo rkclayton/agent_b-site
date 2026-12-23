@@ -197,7 +197,7 @@ def check(files):
             if route in ids:
                 if anchor and anchor not in ids[route]:
                     problems.append(f'{name}: no section {url}')
-            elif route != '/download/windows' and not (PUBLIC / route.lstrip('/')).exists():
+            elif route not in ('/download/windows', '/pair') and not (PUBLIC / route.lstrip('/')).exists():
                 problems.append(f'{name}: missing {url}')
     for entry in json.loads(files['search.json']):
         route, _, anchor = entry['u'].partition('#')

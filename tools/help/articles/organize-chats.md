@@ -19,9 +19,9 @@ Point at a chat and select ⋮.
 - **Rename** gives it a name that stays.
 - **Pin** keeps it in a group of its own.
 - **Add to category…** puts it in a group you name, such as Home or Work.
-- **Open in Explorer** shows its folder.
+- **Open file location** shows its folder.
 - **Archive** hides it. **Unarchive** brings it back.
-- **Delete** removes it for good. Its schedules are deleted too.
+- **Delete** removes it for good. Its schedules are deleted too. Memory notes from it are kept.
 
 Categories change only the list. No files move. Deleting a category keeps its chats.
 

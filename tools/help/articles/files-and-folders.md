@@ -28,14 +28,14 @@ If a task needs files elsewhere, a card asks for access. Choose **Allow once**, 
 
 - Ask for the format you want: "Save this as an Excel file."
 - Files Agent_b delivers appear with the answer. Select one to open it.
-- To open the chat's folder, use **Open in Explorer** in the chat's ⋮ menu.
+- To open the chat's folder, use **Open file location** in the chat's ⋮ menu.
 - Visual answers have **PDF** and **CSV** buttons.
 
 !shot export
 
 ## Free up space
 
-**File → Settings → Storage** shows what chats, attachments, browser data and logs take up. You can empty each one there. Deleting chats cannot be undone.
+**File → Settings → Storage** shows what chats, attachments, browser data and logs take up. You can clear chats, attachments and browser data there. Deleting chats cannot be undone. For logs, set how many days to keep them.
 
 ## If a file is refused
 

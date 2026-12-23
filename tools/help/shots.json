@@ -16,10 +16,16 @@
   "coding": {
     "from": "pc",
     "file": "chat-coding-1920-2x.png",
-    "alt": "A finished chat on Windows with the chat list on the left and the steps and answer in the middle",
-    "width": 720,
-    "height": 405,
-    "taken": "2026-12-22"
+    "alt": "A finished answer in a chat, with a line that opens the steps, a code block and two files listed",
+    "width": 675,
+    "height": 251,
+    "taken": "2026-12-22",
+    "crop": [
+      1480,
+      68,
+      2830,
+      570
+    ]
   },
   "models": {
     "from": "pc",
@@ -82,8 +88,14 @@
     "file": "viz-chart-1920-2x.png",
     "alt": "A chat answer with a line chart of a week of bakery sales and a table under it",
     "width": 720,
-    "height": 405,
-    "taken": "2026-12-22"
+    "height": 484,
+    "taken": "2026-12-22",
+    "crop": [
+      1040,
+      68,
+      3290,
+      1580
+    ]
   },
   "android-drawer": {
     "from": "android",

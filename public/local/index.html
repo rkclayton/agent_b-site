@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Run AI locally on Windows with agent_b</title>
+  <meta name="description" content="Run a local llama.cpp model on Windows with Agent_b. Learn what stays on your PC, which features use the network and how to get started.">
+  <meta property="og:site_name" content="agent_b">
+  <meta property="og:title" content="Run AI locally on Windows with agent_b">
+  <meta property="og:description" content="Run a local llama.cpp model on Windows with Agent_b. Learn what stays on your PC, which features use the network and how to get started.">
+  <meta property="og:image" content="https://agentb.app/assets/windows-code.png">
+  <meta property="og:image:alt" content="agent_b on Windows showing a sample release checklist">
+  <meta property="og:image:width" content="1056">
+  <meta property="og:image:height" content="624">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/local/">
+  <link rel="canonical" href="https://agentb.app/local/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://agentb.app/local/#page",
+      "url": "https://agentb.app/local/",
+      "name": "Run AI locally on Windows with agent_b",
+      "description": "Run a local llama.cpp model on Windows with Agent_b. Learn what stays on your PC, which features use the network and how to get started.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentb.app/#website"
+      },
+      "about": {
+        "@id": "https://agentb.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="/local/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/" aria-current="page"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  </header>
+  <main id="main">
+    <section class="wrap hero local-intro">
+      <div>
+        <h1>Run a local AI model on Windows</h1>
+        <p>Agent_b can run a llama.cpp model on your Windows PC. Choose the local model option during <a href="/guide/#model">setup</a> to download a model and process prompts on your computer.</p>
+        <div class="actions"><a class="primary" href="/local/#start">Get started</a><a href="/local/#privacy">Privacy</a><a href="/local/#energy">Power use</a></div>
+      </div>
+      <svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#local"/></svg>
+    </section>
+    <section class="wrap split" id="privacy">
+      <div>
+        <h2>What stays on your PC?</h2>
+        <blockquote>“Which subscriptions am I still paying for?”</blockquote>
+        <p>A bank statement can answer that question. It can also reveal where you shop, who you pay and which clinics you visit.</p>
+      </div>
+      <div>
+        <article><h3>Decide who sees the details</h3><p>When you upload a statement to a cloud AI service, you share it with the company running that service. A local model can find recurring charges on your PC without giving that company a copy.</p></article>
+        <article><h3>What does a remote model receive?</h3><p>Agent_b saves chats on your computer. If you switch to a remote model, Agent_b sends the request to that model’s server. The request can include earlier messages, attachments and project context.</p></article>
+        <article><h3>Which features use the network?</h3><p>For sensitive work, keep helper models local and turn off online tools you don’t need. A web search sends the query to a search provider, even when your main model runs locally. Updates and optional diagnostics can also use the network.</p>
+          <div class="links"><a href="/reference/#network">Network activity</a><a href="/reference/#security">File and command permissions</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap split" id="energy">
+      <div>
+        <h2>Keep power use under your control.</h2>
+        <svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#energy"/></svg>
+      </div>
+      <div>
+        <article><h3>Use your PC instead of a data center</h3><p>When your PC generates an answer locally, a cloud provider’s data center doesn’t have to run the model for that request. The electricity for that work comes from your own outlet.</p></article>
+        <article><h3>Choose when to use power</h3><p>You decide which computer runs the model, how large a model to use and when recurring jobs run. If you have rooftop solar, for example, you can schedule a long report for the middle of the day.</p></article>
+        <article><h3>Know what you’re using</h3><p>A plug-in power meter can show how much electricity your PC uses during a task. Whether that results in fewer emissions than cloud processing depends on the equipment and how the electricity is generated.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2608.00008">Local model energy study</a><a href="https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai">IEA on electricity for AI</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap split" id="start">
+      <div>
+        <h2>Start with the PC you have.</h2>
+        <p>A compatible graphics processor (GPU) can speed up replies. You can also run a smaller model on your PC’s main processor (CPU).</p>
+        <p>Prefer to skip the model download? <a href="/guide/#model">Connect to a remote model API</a> without a local GPU. The server receives your prompts and runs the model.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Install agent_b</h3><p><a href="/download/windows">Download for Windows</a>, run the installer and open agent_b from Start.</p></li>
+        <li><h3>Choose a local model</h3><p>In Setup, pick the local model option. Start with a model that fits the available memory. You’ll need an internet connection for the download.</p></li>
+        <li><h3>Try a short task</h3><p>With the local model selected, paste a few notes into a chat and ask for a checklist. Try the same task with a smaller model if replies feel slow.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

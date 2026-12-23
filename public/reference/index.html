@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Windows permissions and network activity — agent_b</title>
+  <meta name="description" content="Check how agent_b handles file access, shell commands, approvals, model requests, scheduled tasks and diagnostics on Windows.">
+  <meta property="og:site_name" content="agent_b">
+  <meta property="og:title" content="Windows permissions and network activity — agent_b">
+  <meta property="og:description" content="Check how agent_b handles file access, shell commands, approvals, model requests, scheduled tasks and diagnostics on Windows.">
+  <meta property="og:image" content="https://agentb.app/assets/windows-code.png">
+  <meta property="og:image:alt" content="agent_b on Windows showing a sample release checklist">
+  <meta property="og:image:width" content="1056">
+  <meta property="og:image:height" content="624">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/reference/">
+  <link rel="canonical" href="https://agentb.app/reference/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://agentb.app/reference/#page",
+      "url": "https://agentb.app/reference/",
+      "name": "Windows permissions and network activity — agent_b",
+      "description": "Check how agent_b handles file access, shell commands, approvals, model requests, scheduled tasks and diagnostics on Windows.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentb.app/#website"
+      },
+      "about": {
+        "@id": "https://agentb.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="/reference/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  </header>
+  <main class="wrap guide" id="main">
+    <h1>Permissions and network activity</h1>
+    <div class="guide-layout">
+      <nav aria-label="Reference sections">
+        <a href="/reference/#security">Permissions</a>
+        <a href="/reference/#network">Network activity</a>
+      </nav>
+      <div>
+        <section id="security">
+          <h2>Permissions</h2>
+          <p>agent_b executes shell commands selected by a model. Use it only where that authority is acceptable.</p><p>Relative file tool paths start in the chat folder. Windows identity decides filesystem reach.</p><p>Agent permissions are enforced in harness code for every agent and every pinned revision;
+editable agent instructions and locked prompt blocks describe runtime facts but are not a security boundary.
+Effective approval is always the strictest of host policy, operator setting, and agent default,
+so an agent default can tighten approval but can never loosen it.</p>
+        </section>
+        <section id="network">
+          <h2>Network activity</h2>
+          <p>These requests depend on your connections and enabled features.</p>
+          <details><summary>A saved job runs</summary><p>The saved job text and its selected skill instructions go to the assigned model server.</p></details>
+<details><summary>A run delegates or uses image generation</summary><p>The selected helper connection gets the brief and its instructions, or the image connection gets the requested image prompt.</p></details>
+<details><summary>A run sends its next request</summary><p>It can include the stored system prompt, enabled tools, selected workspace instructions and notes, recorded chat history, attachments, and the reason a previous run stopped.</p></details>
+<details><summary>The update check is on</summary><p>A check runs at startup, hourly and on a stale window attach. It reads the configured release source. Update verifies the downloaded installer before launch.</p></details>
+<details><summary>Diagnostics or maintenance is due</summary><p>Local health and resource samples are recorded. Enabled anonymous diagnostics go to the configured receiver in bounded batches or during shutdown. Local log retention and temporary file cleanup run on their own schedules.</p></details>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

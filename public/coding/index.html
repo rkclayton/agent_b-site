@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>AI coding agent for Windows and the command line — agent_b</title>
+  <meta name="description" content="Use AGENTS.md instructions, track tasks, delegate reviews, edit files and run tests from a Windows app or CLI with a local or hosted model.">
+  <meta property="og:site_name" content="agent_b">
+  <meta property="og:title" content="AI coding agent for Windows and the command line — agent_b">
+  <meta property="og:description" content="Use AGENTS.md instructions, track tasks, delegate reviews, edit files and run tests from a Windows app or CLI with a local or hosted model.">
+  <meta property="og:image" content="https://agentb.app/assets/windows-code.png">
+  <meta property="og:image:alt" content="agent_b on Windows showing a sample release checklist">
+  <meta property="og:image:width" content="1056">
+  <meta property="og:image:height" content="624">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentb.app/coding/">
+  <link rel="canonical" href="https://agentb.app/coding/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://agentb.app/coding/#page",
+      "url": "https://agentb.app/coding/",
+      "name": "AI coding agent for Windows and the command line — agent_b",
+      "description": "Use AGENTS.md instructions, track tasks, delegate reviews, edit files and run tests from a Windows app or CLI with a local or hosted model.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentb.app/#website"
+      },
+      "about": {
+        "@id": "https://agentb.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="/coding/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/" aria-current="page"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  </header>
+  <main id="main">
+    <section class="wrap hero dev-hero" aria-labelledby="title">
+      <div>
+        <span class="status">Available for Windows</span>
+        <h1 id="title">AI coding agent for Windows</h1>
+        <p>Agent_b edits code and runs tests with local models or <a href="/guide/#model">OpenAI-compatible model APIs</a>. The Windows app and CLI use the same tools, permissions and project instructions.</p>
+        <div class="actions">
+          <a class="primary" href="/download/windows"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Download for Windows</a>
+          <a href="/releases/">Release notes</a>
+        </div>
+        <small>Free for <a href="/license.txt">noncommercial use</a> on Windows</small>
+      </div>
+      <nav class="dev-index" aria-label="Coding page sections">
+        <h2>Inside the harness</h2>
+        <a href="/coding/#project"><strong>Project context</strong><span>AGENTS.md, task lists and run journals</span></a>
+        <a href="/coding/#agents"><strong>Agents and models</strong><span>Parallel helpers, model choice and context limits</span></a>
+        <a href="/coding/#controls"><strong>Edits and permissions</strong><span>Stale edit checks, read-only reviews and tool approvals</span></a>
+        <a href="/coding/#automation"><strong>CLI and automation</strong><span>JSON events, scheduled skills, hooks and MCP</span></a>
+      </nav>
+    </section>
+    <section class="wrap spec" id="project">
+      <div>
+        <h2>Project context</h2>
+        <details>
+          <summary>Example <code>AGENTS.md</code></summary>
+          <pre><code>## Before handing off
+- Run pytest -q.
+- Update PROGRESS.md with:
+  - completed work
+  - failing tests
+  - next step</code></pre>
+          <p>This example uses a project file you choose. The chat checklist is separate.</p>
+        </details>
+      </div>
+      <dl>
+        <div><dt>Repository rules</dt><dd>At each applicable directory, the first file wins. <code>AGENT_B.md</code> takes priority over <code>AGENTS.md</code>, then <code>CLAUDE.md</code>.</dd></div>
+        <div><dt>Work tracking</dt><dd>Use <code>AGENTS.md</code> to specify where to record progress, which checks to run and what to leave for the next session.</dd></div>
+        <div><dt>Chat tasks</dt><dd>The agent can update an ordered checklist as it works. Each item is pending, in progress or done.</dd></div>
+        <div><dt>Run history</dt><dd>CLI runs write to <code>.agentb/</code> in the working folder. The desktop app reads the same journal format.</dd></div>
+        <div><dt>Folder memory</dt><dd>Save decisions for a project. The agent can recall the notes when needed without loading every note into every prompt.</dd></div>
+      </dl>
+    </section>
+    <section class="wrap spec" id="agents">
+      <div>
+        <h2>Agents and models</h2>
+        <svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#branch"/></svg>
+      </div>
+      <dl>
+        <div><dt>Model connections</dt><dd>Run llama.cpp locally or connect an OpenAI-compatible endpoint. Evaluate a model before assigning it work.</dd></div>
+        <div><dt>Agent profiles</dt><dd>Choose instructions, tools, skills and a default connection per agent. Chats keep their agent revision.</dd></div>
+        <div><dt>Parallel review</dt><dd>Split migration review and test coverage between helpers. Track each helper’s current step, speed and elapsed time.</dd></div>
+        <div><dt>Delegated edits</dt><dd>Review a writing helper’s proposed changes and decide whether to apply them.</dd></div>
+        <div><dt>Context budget</dt><dd>Inspect the effective prompt, enabled skills and tools. Set when earlier messages should be summarized.</dd></div>
+      </dl>
+    </section>
+    <section class="wrap spec" id="controls">
+      <div>
+        <h2>Edits and permissions</h2>
+        <div class="links"><a href="/reference/#security">Permissions reference</a></div>
+        <!-- approval preview --><a class="phone-shot" href="/assets/captures/android-4b28df689c00f3137cb4.webp"><img src="/assets/captures/android-4b28df689c00f3137cb4.webp" width="180" height="390" alt="Android — Fix the failing invoice test awaiting approval to run the test"></a><!-- end approval preview -->
+      </div>
+      <dl>
+        <div><dt>Concurrent edits</dt><dd>If a file changed after the model read it, the edit is refused until the model reads it again.</dd></div>
+        <div><dt>Worktree review</dt><dd>Read-only review also constrains helpers. They can inspect the working tree without rewriting Git state or running project hooks.</dd></div>
+        <div><dt>Approval rules</dt><dd>The strictest applicable host, user or agent setting wins. Repository instructions cannot grant permissions.</dd></div>
+        <div><dt>Repeated failures</dt><dd>The harness detects repeated tool results and can stop a loop or ask you how to proceed.</dd></div>
+      </dl>
+    </section>
+    <section class="wrap spec" id="automation">
+      <div>
+        <h2>CLI and automation</h2>
+        <pre class="command"><code>agentb --json "Test the CSV parser"</code></pre>
+        <p>Add the CLI to your PATH or run it by its full path.</p>
+      </div>
+      <dl>
+        <div><dt>Command line</dt><dd>Run a task in the current folder. Add <code>--json</code> to stream events into a script.</dd></div>
+        <div><dt>Unattended runs</dt><dd>With <code>--unattended</code>, a step that needs approval fails instead of waiting for input.</dd></div>
+        <div><dt>Scheduled skills</dt><dd>Bundle instructions and files in a skill. A scheduled job can remember the last revision it checked and report in its chat.</dd></div>
+        <div><dt>Hooks</dt><dd>Configure hooks on the machine. Project files can’t register them or use them to bypass tool approvals.</dd></div>
+        <div><dt>Web search</dt><dd>Look up a dependency’s migration guide and compare breaking changes with the calls in your code.</dd></div>
+        <div><dt>Connected services</dt><dd>Connect via MCP or give a skill access to specific API endpoints. For example, let it read build results without permission to restart jobs.</dd></div>
+        <div><dt>Phone access</dt><dd>Follow a run and respond to approvals from a paired phone. <a href="/mobile/">Mobile apps are in development.</a></dd></div>
+      </dl>
+    </section>
+    <section class="wrap split" id="release-check">
+      <div>
+        <h2>Run a release review.</h2>
+        <p>Try this in your project folder.</p>
+        <blockquote>“Trace the CSV export from the API to the writer. Ask a helper to check edge cases. Add a regression test, fix the failure and record the result in the project log.”</blockquote>
+        <div class="links"><a href="/coding/#project">Project instructions</a><a href="/local/">Local model setup</a></div>
+      </div>
+      <figure class="desktop-view">
+        <!-- release preview --><a class="desktop-image" href="/assets/captures/windows-1361c52da475cc87f5e4.webp"><img src="/assets/captures/windows-1361c52da475cc87f5e4.webp" width="528" height="297" alt="Windows — Coding chat"></a><!-- end release preview -->
+      </figure>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

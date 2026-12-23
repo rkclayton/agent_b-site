@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1014">
+  <title>Agent_b for Linux (experimental, headless)</title>
+  <meta name="description" content="Download Agent_b for Linux, verify the archive and connect from your PC.">
+  <link rel="canonical" href="https://agentb.app/linux/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=features2">
+</head>
+<body>
+  <a class="skip" href="/linux/#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">agent_b</a>
+    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
+    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  </header>
+  <main class="wrap guide" id="main">
+    <h1>Agent_b for Linux (experimental, headless)</h1>
+    <div class="guide-layout">
+      <nav aria-label="Linux setup">
+        <a href="/linux/#download">Download</a>
+        <a href="/linux/#install">Verify, extract and start</a>
+        <a href="/linux/#connect">Open from your PC</a>
+        <a href="/linux/#pair">Pair your phone</a>
+        <a href="/linux/#update">Stop and update</a>
+      </nav>
+      <div>
+        <section id="download">
+          <h2>Download</h2>
+          <p>Download the matching archive and checksum file together.</p>
+          <div class="actions">
+            <a class="primary" href="https://github.com/rkclayton/agent_b/releases/latest/download/agentb-linux-amd64.tar.gz">amd64 (x86_64)</a>
+            <a class="primary" href="https://github.com/rkclayton/agent_b/releases/latest/download/agentb-linux-arm64.tar.gz">arm64 (aarch64)</a>
+            <a href="https://github.com/rkclayton/agent_b/releases/latest/download/agentb-linux-SHA256SUMS">SHA256 checksums</a>
+          </div>
+        </section>
+        <section id="install">
+          <h2>Verify, extract and start</h2>
+          <p>On the Linux host, set <code>arch</code> to <code>amd64</code> or <code>arm64</code> and run:</p>
+          <pre><code>arch=amd64
+archive=agentb-linux-$arch.tar.gz
+grep "  $archive\$" agentb-linux-SHA256SUMS | sha256sum --check --strict - &amp;&amp;
+  tar -xzf "$archive" &amp;&amp; chmod +x agentb &amp;&amp; ./agentb</code></pre>
+        </section>
+        <section id="connect">
+          <h2>Open from your PC</h2>
+          <p>On your PC, keep this SSH session open:</p>
+          <pre><code>ssh -N -L 8790:127.0.0.1:8790 USER@HOST</code></pre>
+          <p>Open the browser URL printed by Agent_b on the Linux host, including its fragment. Keep that URL private. Add your model connection in Setup.</p>
+        </section>
+        <section id="pair">
+          <h2>Pair your phone</h2>
+          <p>Open <strong>Settings → Devices</strong> and scan the QR code from the phone app.</p>
+        </section>
+        <section id="update">
+          <h2>Stop and update</h2>
+          <p>Press Ctrl+C on the Linux host to stop. Download a new archive to update.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">agent_b</a>
+    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  </footer>
+</body>
+</html>

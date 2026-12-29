@@ -1,12 +1,4 @@
 /download/windows https://github.com/rkclayton/agent_b/releases/latest/download/Agent_b-setup.exe 302
 /download/windows-arm https://github.com/rkclayton/agent_b/releases/latest/download/Agent_b-setup-arm64.exe 302
 
-/admin https://vmi3543192.tail142842.ts.net/admin 308
-/admin/* https://vmi3543192.tail142842.ts.net/admin/:splat 308
-/admin/decide https://vmi3543192.tail142842.ts.net/admin/decide 308
-/admin/confirm https://vmi3543192.tail142842.ts.net/admin/confirm 308
-/admin/zip/* https://vmi3543192.tail142842.ts.net/admin/zip/:splat 308
-/admin/delete-feedback https://vmi3543192.tail142842.ts.net/admin/delete-feedback 308
-/admin/delete-account https://vmi3543192.tail142842.ts.net/admin/delete-account 308
-/admin/remove-device https://vmi3543192.tail142842.ts.net/admin/remove-device 308
 

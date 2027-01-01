@@ -40,29 +40,41 @@
   ]
 }
   </script>
+<link rel="stylesheet" href="/design.css">
 </head>
 <body>
   <a class="skip" href="/everyday/#main">Skip to content</a>
-  <header class="wrap">
-    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">Agent_b</a>
-    <nav aria-label="Main"><a href="/everyday/" aria-current="page"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
-    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  <header class="wrap mast">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="36" height="36" alt="">Agent_b</a>
+    <nav aria-label="Main">
+      <a aria-current="page" href="/everyday/">Everyday</a><a href="/coding/">Coding</a><a href="/mobile/">Mobile</a><a href="/guide/">Setup</a><a href="/help/">Help</a>
+    </nav>
+    <a class="get" href="/download/windows">Download <span aria-hidden="true">↓</span></a>
   </header>
   <main id="main">
     <section class="wrap hero" aria-labelledby="title">
       <div>
         <span class="status">Available for Windows</span>
-        <h1 id="title">What’s on your list?</h1>
-        <p>Use Agent_b to plan a weekend, research a purchase or make sense of a month of sales. Start with what you have, even if it’s just a few lines of notes.</p>
+        <h1 id="title">Make sense of <em>your numbers.</em></h1>
+        <p>Attach a spreadsheet and ask which products sold better. Turn the answer into a report you can share. <a href="/studio-sales.csv" download>Try the sample sales file</a>.</p>
         <div class="actions">
           <a class="primary" href="/download/windows"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Download for Windows</a>
           <a href="/releases/">Release notes</a>
         </div>
         <small>Free for <a href="/license.txt">noncommercial use</a> on Windows</small>
       </div>
-      <figure class="desktop-view">
-        <!-- daily preview --><a class="desktop-image" href="/assets/captures/windows-a66170c19b58cdb446af.webp"><img src="/assets/captures/windows-5efc9715bd21c1ddd8f1.webp" width="528" height="372" alt="Windows — A pie chart and day plan for a trip"></a><!-- end daily preview -->
-      </figure>
+      <figure data-capture="AB02" class="sheet">
+            <figcaption>Studio sales <small>Sample report</small></figcaption>
+            <table>
+              <thead><tr><th>Product</th><th>Dec 7</th><th>Dec 14</th><th>Change</th></tr></thead>
+              <tbody>
+                <tr><th>Mugs</th><td>$240</td><td>$360</td><td>+$120</td></tr>
+                <tr><th>Prints</th><td>$120</td><td>$120</td><td>$0</td></tr>
+                <tr><th>Totes</th><td>$120</td><td>$96</td><td>−$24</td></tr>
+              </tbody>
+              <tfoot><tr><th>Total</th><td>$480</td><td>$576</td><td>+$96</td></tr></tfoot>
+            </table>
+          </figure>
     </section>
     <section class="wrap split" id="decisions">
       <div><h2>From a question to a decision.</h2><svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#plan"/></svg></div>
@@ -79,6 +91,7 @@
       <div class="views"><!-- everyday views --><figure><a class="desktop-image" href="/assets/captures/windows-8918d41297cc2c44803d.webp"><img src="/assets/captures/windows-35aac98e21df5be21a55.webp" width="528" height="239" alt="Windows — Three bikes compared side by side"></a><figcaption>Compare products side by side.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-993c1835643dc34b4638.webp"><img src="/assets/captures/windows-0cdef49033351e32bd56.webp" width="528" height="417" alt="Windows — A renovation checklist with a cost bar chart"></a><figcaption>See what is done and what it costs.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-b12979ab6fc0a95bdcb3.webp"><img src="/assets/captures/windows-8e447bb0d997ec5e4c29.webp" width="528" height="274" alt="Windows — A diagram of a weekly export, drawn in the chat from its script"></a><figcaption>Draw how things connect.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-72153306681efdffe475.webp"><img src="/assets/captures/windows-a17c654f886b9a3c3768.webp" width="528" height="290" alt="Windows — Two notes and the pulse between them, on sliders"></a><figcaption>Explore an idea with sliders.</figcaption></figure><!-- end everyday views --></div>
       <div class="links"><a href="/help/charts/">How to ask for a visual</a></div>
     </section>
+    <details class="wrap daily-shot"><summary>See an everyday task in Agent_b</summary><div class="desktop-view"><!-- daily preview --><a class="desktop-image" href="/assets/captures/windows-a66170c19b58cdb446af.webp"><img loading="lazy" src="/assets/captures/windows-5efc9715bd21c1ddd8f1.webp" width="528" height="372" alt="Windows — A pie chart and day plan for a trip"></a><!-- end daily preview --></div></details>
     <section class="wrap split" id="alerts">
       <div>
         <h2>Get an alert when the work is done.</h2>

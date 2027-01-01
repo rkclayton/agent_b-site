@@ -40,33 +40,40 @@
   ]
 }
   </script>
+<link rel="stylesheet" href="/design.css">
 </head>
 <body>
   <a class="skip" href="/coding/#main">Skip to content</a>
-  <header class="wrap">
-    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">Agent_b</a>
-    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/" aria-current="page"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
-    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  <header class="wrap mast">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="36" height="36" alt="">Agent_b</a>
+    <nav aria-label="Main">
+      <a href="/everyday/">Everyday</a><a aria-current="page" href="/coding/">Coding</a><a href="/mobile/">Mobile</a><a href="/guide/">Setup</a><a href="/help/">Help</a>
+    </nav>
+    <a class="get" href="/download/windows">Download <span aria-hidden="true">↓</span></a>
   </header>
   <main id="main">
     <section class="wrap hero dev-hero" aria-labelledby="title">
       <div>
         <span class="status">Available for Windows</span>
-        <h1 id="title">AI coding agent for Windows</h1>
-        <p>Agent_b edits code and runs tests with local models or <a href="/guide/#model">OpenAI-compatible model APIs</a>. The Windows app and CLI use the same tools, permissions and project instructions.</p>
+        <h1 id="title">Go from a bug report to <em>a tested fix.</em></h1>
+        <p>Ask Agent_b to keep zero counts in your export and run the regression test. Use a local model or <a href="/guide/#model">OpenAI-compatible model APIs</a>. The Windows app and CLI use the same tools, permissions and project instructions.</p>
         <div class="actions">
           <a class="primary" href="/download/windows"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Download for Windows</a>
           <a href="/releases/">Release notes</a>
         </div>
         <small>Free for <a href="/license.txt">noncommercial use</a> on Windows</small>
       </div>
-      <nav class="dev-index" aria-label="Coding page sections">
-        <h2>Inside the harness</h2>
-        <a href="/coding/#project"><strong>Project context</strong><span>AGENTS.md, task lists and run journals</span></a>
-        <a href="/coding/#agents"><strong>Agents and models</strong><span>Parallel helpers, model choice and context limits</span></a>
-        <a href="/coding/#controls"><strong>Edits and permissions</strong><span>Stale edit checks, read-only reviews and tool approvals</span></a>
-        <a href="/coding/#automation"><strong>CLI and automation</strong><span>JSON events, scheduled skills, hooks and MCP</span></a>
-      </nav>
+      <figure data-capture="AB04" class="sheet">
+            <figcaption>Export check <small>Sample output</small></figcaption>
+            <pre><code>$ python -m unittest -v
+test_zero_is_a_count ... <ins>ok</ins>
+
+Ran 1 test
+<ins>OK</ins></code></pre>
+            <details><summary>Check the exported CSV</summary><pre>item,quantity
+Mug,2
+Print,0</pre></details>
+          </figure>
     </section>
     <section class="wrap spec" id="project">
       <div>

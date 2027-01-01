@@ -69,7 +69,7 @@ so an agent default can tighten approval but can never loosen it.</p>
           <details><summary>A saved job runs</summary><p>The saved job text and its selected skill instructions go to the assigned model server.</p></details>
 <details><summary>A run delegates or uses image generation</summary><p>The selected helper connection gets the brief and its instructions, or the image connection gets the requested image prompt.</p></details>
 <details><summary>A run sends its next request</summary><p>It can include the stored system prompt, enabled tools, selected workspace instructions and notes, recorded chat history, attachments, and the reason a previous run stopped.</p></details>
-<details><summary>The update check is on</summary><p>A check runs at startup, hourly and on a stale window attach. It reads the configured release source. Update verifies the downloaded installer before launch.</p></details>
+<details><summary>The update check is on</summary><p>A check runs at startup, hourly and on a stale window attach. It reads the configured release source. On macOS, Check now also works while automatic checks are off.</p></details>
 <details><summary>Diagnostics or maintenance is due</summary><p>Local health and resource samples are recorded. Enabled anonymous diagnostics go to the configured receiver in bounded batches or during shutdown. Local log retention and temporary file cleanup run on their own schedules.</p></details>
         </section>
       </div>

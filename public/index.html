@@ -4,16 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1014">
-  <title>Agent_b — Local-first AI agent for Windows</title>
-  <meta name="description" content="Run AI on Windows with local llama.cpp models. Edit code, run tests and review the results in the same chat.">
+  <title>Agent_b — Turn a question into finished work</title>
+  <meta name="description" content="Turn files into reports, fix code and run recurring tasks with Agent_b for Windows. Review the results in chat.">
   <meta property="og:site_name" content="Agent_b">
-  <meta property="og:title" content="Agent_b — Local-first AI agent for Windows">
-  <meta property="og:description" content="Run AI on Windows with local llama.cpp models. Edit code, run tests and review the results in the same chat.">
-  <meta property="og:image" content="https://agentb.app/assets/windows-code.png">
-  <meta property="og:image:alt" content="Agent_b on Windows showing a sample release checklist">
-  <meta property="og:image:width" content="1056">
-  <meta property="og:image:height" content="624">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Agent_b — Turn a question into finished work">
+  <meta property="og:description" content="Turn files into reports, fix code and run recurring tasks with Agent_b for Windows. Review the results in chat.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agentb.app/">
   <link rel="canonical" href="https://agentb.app/">
@@ -27,8 +22,8 @@
       "@type": "WebPage",
       "@id": "https://agentb.app/#page",
       "url": "https://agentb.app/",
-      "name": "Agent_b — Local-first AI agent for Windows",
-      "description": "Run AI on Windows with local llama.cpp models. Edit code, run tests and review the results in the same chat.",
+      "name": "Agent_b — Turn a question into finished work",
+      "description": "Turn files into reports, fix code and run recurring tasks with Agent_b for Windows. Review the results in chat.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://agentb.app/#website"
@@ -52,10 +47,9 @@
       "url": "https://agentb.app/",
       "operatingSystem": "Windows",
       "applicationCategory": "DeveloperApplication",
-      "description": "Run AI on Windows with local llama.cpp models. Edit code, run tests and review the results in the same chat.",
+      "description": "Turn files into reports, fix code and run recurring tasks with Agent_b for Windows. Review the results in chat.",
       "downloadUrl": "https://agentb.app/download/windows",
       "license": "https://agentb.app/license.txt",
-      "screenshot": "https://agentb.app/assets/windows-code.png",
       "offers": {
         "@type": "Offer",
         "name": "Windows download for noncommercial use",
@@ -67,94 +61,159 @@
   ]
 }
   </script>
+<link rel="stylesheet" href="/design.css">
 </head>
-<body>
+<body class="landing">
   <a class="skip" href="/#main">Skip to content</a>
-  <header class="wrap">
-    <a class="brand" href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">Agent_b</a>
-    <nav aria-label="Main"><a href="/everyday/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#everyday"/></svg>Everyday</a><a href="/coding/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#coding"/></svg>Coding</a><a href="/mobile/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg>Mobile</a><a href="/local/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#privacy"/></svg>Local AI</a><a href="/guide/"><svg class="glyph" width="19" height="19" aria-hidden="true"><use href="/assets/icons.svg#guide"/></svg>Guide</a></nav>
-    <a class="source" href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+  <header class="wrap mast">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="36" height="36" alt="">Agent_b</a>
+    <nav aria-label="Main">
+      <a href="/everyday/">Everyday</a><a href="/coding/">Coding</a><a href="/mobile/">Mobile</a><a href="/guide/">Setup</a><a href="/help/">Help</a>
+    </nav>
+    <a class="get" href="/download/windows">Download <span aria-hidden="true">↓</span></a>
   </header>
   <main id="main">
-    <section class="wrap hero desktop-hero" aria-labelledby="title">
-      <div>
-      <img class="workspace-art" src="/assets/workspace.svg" width="640" height="124" alt="">
-      <h1 id="title">Run AI on your Windows PC.</h1>
-      <p>Agent_b runs <a href="/local/">llama.cpp models locally</a> without a cloud AI account. Ask it to edit code, run tests and show the results in the same chat.</p>
-        <div class="actions">
-          <a class="primary" href="/download/windows"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Download for Windows</a>
-          <a href="/linux/">Linux</a>
-          <a href="/coding/#release-check">See a release review</a>
+    <div class="opening">
+      <section class="wrap lead" aria-labelledby="title">
+        <div>
+          <h1 id="title">Turn a question into <em>finished work.</em></h1>
+          <p>Ask Agent_b to turn a spreadsheet into a report, fix a bug in your code, or repeat a task every week. See what it did, right in the conversation.</p>
+          <div class="choices"><a class="primary" href="/download/windows"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Download for Windows</a><a href="#examples">See examples ↓</a></div>
+          <small>Free for <a href="/license.txt">noncommercial use</a> · <a href="#commercial">Business licensing</a></small>
         </div>
-        <small>Free for <a href="/license.txt">noncommercial use</a> · <a href="/#commercial">Ask about commercial licensing</a></small>
-      </div>
-      <figure id="capabilities" class="desktop-view">
-        <!-- desktop-code --><a class="desktop-image" href="/assets/captures/windows-dfaaccf1d51809b9b03c.webp"><img src="/assets/captures/windows-2dcc936490fd6ac93ffd.webp" width="528" height="358" alt="Windows — A chart of weekly deliveries, drawn from a file in the project"></a><!-- end desktop-code -->
-      </figure>
-    </section>
-    <section class="wrap visuals" id="visuals">
-      <h2>Ask a question. See the answer.</h2>
-      <p>Ask for a chart, a diagram or a small tool with sliders. It appears in the chat, and you can ask for changes.</p>
-      <div class="views"><!-- home views --><figure><a class="desktop-image" href="/assets/captures/windows-a8f2e060fda7ee2bbd89.webp"><img src="/assets/captures/windows-9df9a684e6a433630ddd.webp" width="528" height="350" alt="Windows — A paint calculator with sliders and a room drawing"></a><figcaption>Change the numbers and see the answer move.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-bde29b02b960ea84e0db.webp"><img src="/assets/captures/windows-d37e713a2313eeefb99b.webp" width="528" height="246" alt="Windows — A table of delivery routes in the chat, filtered to the late ones"></a><figcaption>Filter a table to find what needs attention.</figcaption></figure><!-- end home views --></div>
-      <div class="links"><a href="/everyday/#visuals">See more examples</a><a href="/help/charts/">How to ask for one</a></div>
-    </section>
-    <section class="wrap split" id="mobile">
-      <div><h2>Send a scan straight to your PC.</h2><svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#transfer"/></svg></div>
-      <div>
-        <h3>Snap a receipt and start the workflow</h3>
-        <p>Preview the iOS and Android companions in development. Scan a receipt with on-device OCR, send it to your paired Windows PC and start a saved workflow to log the expense.</p>
-        <p>When the network permits, photos and files travel directly between devices over UDP punch-through. The direct connection works without a VPN.</p>
-        <div class="links"><a href="/mobile/#workflows">See the receipt workflow</a><a href="/mobile/#connection">How the direct connection works</a></div>
-      </div>
-    </section>
-    <section class="wrap split" id="workflows">
-      <div><h2>Teach it a routine once.</h2><svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#branch"/></svg></div>
-      <div>
-        <article><h3>Start with a conversation</h3><p>Share a list of the apps you use. Ask Agent_b to search the web for this week’s updates, summarize what changed and link to the release notes.</p></article>
-        <article><h3>Save the method as a skill</h3><p>Keep the instructions, examples and supporting files together. A release review might run tests and flag changes. A studio report might compare sales and suggest what to restock.</p></article>
-        <article><h3>Run it again</h3><p>Set a schedule that remembers which items it has already seen. Open the saved chat to read the next report, see the steps or reset what the schedule remembers.</p></article>
-        <div class="links"><a href="/coding/#release-check">Walk through a release</a><a href="/everyday/#alerts">Set up mobile alerts</a></div>
-      </div>
-    </section>
-    <section class="wrap split" id="privacy">
-      <div><h2>Choose where AI runs and what tools can do.</h2><svg class="scene" viewBox="0 0 312 180" aria-hidden="true"><use href="/assets/scenes.svg#local"/></svg></div>
-      <div>
-        <article><h3>Model processing on your PC</h3><p>Choose a local llama.cpp model during setup to process prompts on your computer. Agent_b saves chats locally. Connected services, update checks and diagnostics can still use the network.</p></article>
-        <article><h3>With a remote model</h3><p>Use the OpenAI-compatible API endpoint of your provider or your team’s server. Requests to that server can include chat history, attachments and project context.</p></article>
-        <article><h3>Review tool approvals</h3><p>Host, user and agent approval settings work together. The strictest applicable setting governs the tool call.</p>
-          <div class="links"><a href="/local/">Get started with local AI</a><a href="/ollama/">Use Ollama</a><a href="/documents/">Ask about your files</a><a href="/reference/#security">Security model</a><a href="/reference/#network">Network activity</a></div>
+        <div class="showcase" id="capabilities">
+          <div class="switch" aria-label="Choose an example" role="group">
+            <a href="#sales" aria-controls="sales">Compare sales</a>
+            <a href="#export" aria-controls="export">Fix an export</a>
+          </div>
+          <figure id="sales" data-capture="AB01">
+            <figcaption>“What drove the increase in sales last week?”</figcaption>
+            <div class="sample">
+              <div class="file">studio-sales.csv <small>Illustrative example</small></div>
+              <div class="stats"><strong>$576</strong> <b>↗ 20%</b> <span>vs. $480 the week before</span></div>
+              <svg class="plot" viewBox="0 0 440 156" role="img" aria-label="Sales for December 7 and 14. Mugs rose from $240 to $360. Prints held at $120. Totes fell from $120 to $96.">
+                <path d="M0 12h440M0 52h440M0 92h440M0 132h440" stroke="#303941" stroke-dasharray="3 4"/>
+                <path d="M34 132V52h38v80M180 132V92h38v40M326 132V92h38v40" fill="#67757f"/>
+                <path d="M78 132V12h38v120M224 132V92h38v40M370 132V100h38v32" fill="currentColor"/>
+                <g fill="#c7d0d6" text-anchor="middle"><text x="75" y="152">Mugs</text><text x="221" y="152">Prints</text><text x="367" y="152">Totes</text></g>
+              </svg>
+              <div class="legend"><span>Dec 7</span><span>Dec 14</span></div>
+            </div>
+            <p>Mug sales rose by $120. A $24 drop in tote sales brought the overall gain to $96.</p>
+          </figure>
+          <figure id="export" data-capture="AB03">
+            <figcaption>“Keep zero quantities in the CSV. Skip missing ones and run the tests.”</figcaption>
+            <div class="sample">
+              <div class="file">orders.py <small>Illustrative example</small></div>
+              <pre><code>  for order in orders:
+<del>-     if order["quantity"]:</del>
+<ins>+     if order["quantity"] is not None:</ins>
+          writer.writerow(order)</code></pre>
+              <div class="result">✓ 1 test passed</div>
+            </div>
+            <p>The export keeps zero as a valid count. Only rows with a missing quantity are skipped.</p>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <div class="wrap">
+      <section id="examples" class="stories">
+        <h2>Try it with your own work.</h2>
+        <article id="visuals">
+          <div>
+            <span class="eyebrow">Everyday</span>
+            <h3>Send the report while the numbers are fresh.</h3>
+            <p>Drop in your sales file and ask what changed. Follow up with “Make a one-page report for my partner.” Check the figures, open the PDF and send it when you’re ready.</p>
+            <a class="more" href="/everyday/">Explore everyday tasks →</a>
+            <a class="more" download="studio-sales.csv" href="/studio-sales.csv">Try the sample CSV ↓</a>
+          </div>
+          <figure data-capture="AB02" class="sheet">
+            <figcaption>Studio sales <small>Sample report</small></figcaption>
+            <table>
+              <thead><tr><th>Product</th><th>Dec 7</th><th>Dec 14</th><th>Change</th></tr></thead>
+              <tbody>
+                <tr><th>Mugs</th><td>$240</td><td>$360</td><td>+$120</td></tr>
+                <tr><th>Prints</th><td>$120</td><td>$120</td><td>$0</td></tr>
+                <tr><th>Totes</th><td>$120</td><td>$96</td><td>−$24</td></tr>
+              </tbody>
+              <tfoot><tr><th>Total</th><td>$480</td><td>$576</td><td>+$96</td></tr></tfoot>
+            </table>
+          </figure>
         </article>
-      </div>
-    </section>
-    <section class="wrap split questions" id="questions">
-      <h2>Before you download</h2>
-      <div>
-        <details><summary>Do I need a cloud AI account?</summary><p>No. Choose <strong>Install on this computer</strong> during <a href="/guide/#model">Windows setup</a> to run a local model. The initial download needs internet access.</p></details>
-        <details><summary>Do I need a dedicated GPU?</summary><p>No. <a href="/guide/#model">Connect to a remote OpenAI-compatible API endpoint</a> and the server runs the model. To keep processing on your PC, <a href="/local/#start">run a smaller model</a> on your CPU. A GPU can speed up local replies.</p></details>
-        <details><summary>Can Agent_b search the web with a local model?</summary><p>Yes. With web search enabled, ask it to compare train schedules for a weekend trip and link to the timetables. The model runs on your PC, but the search provider receives the query.</p></details>
-        <details><summary>Can I use it from a terminal?</summary><p>Yes. The installer includes the <code>agentb</code> command. Add it to your PATH or run it by its full path. The <a href="/coding/#automation">CLI</a> uses the same tools and permissions as the Windows app.</p></details>
-      </div>
-    </section>
-    <section class="wrap business" id="commercial">
-      <h2>For organizations</h2>
-      <p>The public download is free under the <a href="/license.txt">PolyForm Noncommercial 1.0.0 license</a>. For commercial use, ask about licensing.</p>
-      <details>
-        <summary>Custom skills and API integrations</summary>
-        <p>We can build skills that call approved API endpoints in your existing systems. You choose which operations each connector can use.</p>
-        <ul>
-          <li><strong>Finance</strong> — Read invoices with OCR, match them to purchase orders and flag exceptions for review.</li>
-          <li><strong>IT operations</strong> — Group service desk tickets, check asset records and draft handoff notes.</li>
-          <li><strong>Network monitoring</strong> — Read alerts from your network management system (NMS) through its API. Group outages by site and flag devices that keep going offline.</li>
-          <li><strong>Business systems</strong> — Compare orders and inventory across sales and ERP systems, then prepare a discrepancy report.</li>
-        </ul>
-      </details>
-      <a href="mailto:inquiries@agentb.app">Commercial inquiries</a>
-    </section>
+        <article>
+          <div>
+            <span class="eyebrow">Coding</span>
+            <h3>Find the missing row. Verify the fix.</h3>
+            <p>Your inventory shows zero prints in stock. The export leaves the row out entirely. Point Agent_b at the project folder. Ask it to fix the condition and run the test. Open the test step to check the command and result.</p>
+            <a class="more" href="/coding/">Explore coding tools →</a>
+          </div>
+          <figure data-capture="AB04" class="sheet">
+            <figcaption>Export check <small>Sample output</small></figcaption>
+            <pre><code>$ python -m unittest -v
+test_zero_is_a_count ... <ins>ok</ins>
+
+Ran 1 test
+<ins>OK</ins></code></pre>
+            <details><summary>Check the exported CSV</summary><pre>item,quantity
+Mug,2
+Print,0</pre></details>
+          </figure>
+        </article>
+        <details class="real-examples">
+          <summary>See charts and tables in Agent_b</summary>
+          <div class="views"><!-- home views --><figure><a class="desktop-image" href="/assets/captures/windows-a8f2e060fda7ee2bbd89.webp"><img loading="lazy" src="/assets/captures/windows-9df9a684e6a433630ddd.webp" width="528" height="350" alt="Windows — A paint calculator with sliders and a room drawing"></a><figcaption>Change the numbers and see the answer move.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-bde29b02b960ea84e0db.webp"><img loading="lazy" src="/assets/captures/windows-d37e713a2313eeefb99b.webp" width="528" height="246" alt="Windows — A table of delivery routes in the chat, filtered to the late ones"></a><figcaption>Filter a table to find what needs attention.</figcaption></figure><!-- end home views --></div>
+          <div class="desktop-view"><!-- desktop-code --><a class="desktop-image" href="/assets/captures/windows-dfaaccf1d51809b9b03c.webp"><img loading="lazy" src="/assets/captures/windows-2dcc936490fd6ac93ffd.webp" width="528" height="358" alt="Windows — A chart of weekly deliveries, drawn from a file in the project"></a><!-- end desktop-code --></div>
+        </details>
+      </section>
+      <section class="repeat" id="workflows">
+        <div>
+          <span class="eyebrow">Skills &amp; schedules</span>
+          <h2>Next week, skip the setup.</h2>
+          <p>Save the steps that worked as a skill. Run it on another file, or schedule a recurring report. Come back to the saved chat to review the results.</p>
+        </div>
+        <ol aria-label="Example weekly routine" data-capture="AB05">
+          <li>Read the latest sales file</li><li>Compare it with last week</li><li>Prepare the weekly report</li>
+        </ol>
+      </section>
+      <section class="permission">
+        <div>
+          <span class="eyebrow">Permissions</span>
+          <h2>Decide what Agent_b can change.</h2>
+          <p>In Ask mode, you can see a proposed command before it runs. Here, a reminder is outside the current folder. Choose “Allow once” to make this change, or deny access.</p>
+          <a class="more" href="/coding/#controls">Explore permissions →</a>
+        </div>
+        <figure data-capture="AB06">
+          <a href="/assets/folder-approval.png"><img loading="lazy" width="862" height="914" src="/assets/folder-approval.png" alt="Agent_b asks for access to the Studio reports folder and shows the command to change a Friday reminder."></a>
+          <figcaption>Windows permission prompt · Demo folder</figcaption>
+        </figure>
+      </section>
+      <section class="answers" id="privacy">
+        <div>
+          <h2 id="questions">Before you download</h2>
+          <p>Install the Windows app, then choose a local model or connect a compatible provider.</p>
+          <a class="more" href="/guide/">Walk through setup →</a>
+        </div>
+        <div>
+          <details open><summary>Where does my work go?</summary><p>Agent_b saves chats on your PC. With a local model, prompts are processed there too. If you connect a remote model, requests can include chat history, attachments and project context. Web searches and connected tools can send data even with a local model. <a href="/local/#privacy">Review the details</a>.</p></details>
+          <details><summary>Can I review actions first?</summary><p>Set permissions for tools that act on your files or run commands. When approval is required, you can review the request before it runs. <a href="/coding/#controls">Explore permissions</a>.</p></details>
+          <details><summary>Do I need a graphics card?</summary><p>No. A smaller local model can run on your CPU. A GPU can speed up replies. You can also connect an OpenAI-compatible server to run the model remotely. <a href="/guide/#model">Choose a model</a>.</p></details>
+          <details id="mobile"><summary>Can I use my phone?</summary><p>The Android and iPhone companions are in development. <a href="/mobile/">Preview the phone workflows</a>, including sending a scan to a paired PC.</p></details>
+          <details id="commercial"><summary>Can I use Agent_b at work?</summary><p>The public download is free under the <a href="/license.txt">PolyForm Noncommercial license</a>. For commercial licensing, custom skills or integrations with your business systems, <a href="mailto:inquiries@agentb.app">contact Cutlass</a>.</p></details>
+        </div>
+      </section>
+      <section class="finish">
+        <h2>What’s first on your list?</h2>
+        <div class="choices"><a class="primary" href="/download/windows"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Download for Windows</a><a href="/releases/">Release notes</a></div>
+      </section>
+    </div>
   </main>
-  <footer class="wrap">
-    <a class="brand" href="/"><img src="/assets/mark.svg" width="28" height="28" alt="">Agent_b</a>
-    <nav aria-label="Footer"><a href="/guide/">Guide</a><a href="/help/">Help</a><a href="/releases/">Release notes</a><a href="/license.txt">License</a><a href="/download/windows">Download for Windows</a></nav>
+  <footer class="wrap foot">
+    <a class="brand" href="/"><img src="/assets/mark.svg" width="30" height="30" alt="">Agent_b</a>
+    <nav aria-label="Footer">
+      <a href="/documents/">Documents</a><a href="/reference/">Reference</a><a href="/linux/">Linux</a><a href="/windows-on-arm/">Windows on Arm</a><a href="/license.txt">License</a><a href="https://github.com/rkclayton/agent_b">GitHub ↗</a>
+    </nav>
     <small>© 2026 Cutlass LLC</small>
   </footer>
+  <script src="/examples.js"></script>
 </body>
 </html>

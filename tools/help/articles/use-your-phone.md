@@ -12,6 +12,12 @@ related: pair-a-phone, phone-problems, notifications, permissions
 
 The list shows what is running, what is waiting for you and what finished. Open a chat to read it or send a message.
 
+## Dictate a message
+
+On Android, tap the microphone beside the message box. While **Listening** appears under the chat name, check the words in the message box before sending.
+
+!shot android-dictation
+
 ## Answer an approval
 
 !shot iphone-approval
@@ -40,11 +46,17 @@ After a capture, choose where it goes:
 
 A running task can also ask your phone for a photo.
 
+## Find the right settings
+
+On iPhone, look under **This phone** for notifications and Pocket. The section named after the paired PC contains its agents, models, permissions and tools.
+
+!shot iphone-settings
+
 ## Reach folders on the PC
 
 The phone cannot open your folders until you allow it on the PC.
 
-1. On the PC, open **File → Settings → Devices** and select **Phone access**.
+1. On the PC, open **File → Settings → Account & devices** and select **Phone access**.
 2. Choose **Read** or **Read and write**.
 3. Beside **Folder**, select **Choose folder…**.
 

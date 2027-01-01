@@ -319,18 +319,20 @@
     "taken": "2026-12-23"
   },
   "chat-menu": {
-    "from": "pc",
-    "file": "help-chat-menu-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB15",
+    "batch": "2026-12-31-help-existing",
+    "file": "windows-chat-menu.png",
+    "alt": "Windows chat menu with Rename, Pin, Open file location, Archive and Delete.",
     "crop": [
       0,
-      110,
-      880,
-      870
+      95,
+      905,
+      600
     ],
-    "alt": "A chat’s menu with Rename, Pin, Add to category, Open file location, Archive and Delete",
-    "width": 440,
-    "height": 380,
-    "taken": "2026-12-23"
+    "width": 452,
+    "height": 252,
+    "taken": "2026-12-31-help-existing"
   },
   "skills": {
     "from": "reviewed",
@@ -498,5 +500,33 @@
     "width": 720,
     "height": 271,
     "taken": "2026-12-31-Windows-existing"
+  },
+  "iphone-settings": {
+    "from": "reviewed",
+    "request": "AB15",
+    "batch": "2026-12-31-help-existing",
+    "file": "iphone-settings.png",
+    "alt": "iPhone preview showing settings for the phone, paired PC and optional account.",
+    "phone": true,
+    "width": 414,
+    "height": 900,
+    "taken": "2026-12-31-help-existing"
+  },
+  "android-dictation": {
+    "from": "reviewed",
+    "request": "AB15",
+    "batch": "2026-12-31-help-existing",
+    "file": "android-dictation.png",
+    "alt": "Android preview with Listening under the chat name and dictated text in the message box.",
+    "phone": true,
+    "crop": [
+      0,
+      130,
+      1080,
+      2320
+    ],
+    "width": 444,
+    "height": 900,
+    "taken": "2026-12-31-help-existing"
   }
 }

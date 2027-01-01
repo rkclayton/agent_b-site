@@ -4,7 +4,7 @@ on: Windows, Android, iPhone
 keys: qr not scanning disconnected relay direct broker unreachable fingerprint transfer stuck offline
 related: pair-a-phone, use-your-phone, notifications
 
-Start on the PC at **File → Settings → Devices** and read the **Connection** line.
+Start on the PC at **File → Settings → Account & devices** and read the **Connection** line.
 
 | It says | What to do |
 | --- | --- |
@@ -24,7 +24,7 @@ Do not confirm. Cancel and pair again.
 
 ## Chat works but files do not move
 
-Files wait for a local or direct connection, and the **Connection** line says `relay`. Some networks do not allow a direct one. Try both devices on the same Wi-Fi. On the PC, check that **Local network** in **Settings → Devices** says **On**. If it says **Blocked by Windows**, select **Allow**.
+Files wait for a local or direct connection, and the **Connection** line says `relay`. Some networks do not allow a direct one. Try both devices on the same Wi-Fi. On the PC, check that **Local network** in **Settings → Account & devices** says **On**. If it says **Blocked by Windows**, select **Allow**.
 
 ## The phone cannot open a folder
 
@@ -36,4 +36,4 @@ Select **Send test** beside **Phone** in **Settings → Notifications**. See [Ge
 
 ## Still stuck
 
-Open **Pairing log** in **Settings → Devices** for the exact reason. As a last step, select **Unpair** and pair again.
+Open **Pairing log** in **Settings → Account & devices** for the exact reason. As a last step, select **Unpair** and pair again.

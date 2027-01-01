@@ -9,6 +9,8 @@ related: permissions, files-and-folders, organize-chats
 1. Select **File → New chat**, or the + above the chat list.
 2. Type what you want and press **Enter**. Use **Shift+Enter** for a new line.
 
+!shot new-chat
+
 Try one of these:
 
 > Make a packing checklist for a weekend at the lake.

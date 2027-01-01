@@ -158,3 +158,19 @@ body:not(.landing) .hero .sheet details pre { margin-bottom:0 }
 .exercise button { font:inherit; background:var(--well); border:1px solid #52636f; color:var(--ink); border-radius:5px; padding:9px 16px; cursor:pointer }
 .exercise button:hover { border-color:var(--green) }
 .exercise [role=status] { margin-left:10px; font-size:14px; color:var(--green) }
+
+.product-scene,.mobile-examples { padding-block:clamp(48px,6vw,86px); border-bottom:1px solid var(--line) }
+.product-scene { display:grid; grid-template-columns:minmax(0,43fr) minmax(0,57fr); align-items:center; gap:6% }
+.product-scene p { margin-top:18px }
+.screen-link { display:block; cursor:zoom-in; max-width:720px; margin-inline:auto }
+.screen-link img { display:block; width:100%; height:auto; border-radius:9px; border:1px solid var(--line) }
+.product-scene figcaption,.device-strip figcaption { color:var(--soft); font-size:14px; text-align:center; margin-top:12px }
+.device-pair,.device-strip { display:grid; gap:clamp(12px,2vw,28px); justify-content:center; grid-template-columns:repeat(2,minmax(0,225px)) }
+.device-strip { grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:34px }
+.mobile-examples h2 { max-width:none }
+.device-pair img,.device-strip img { aspect-ratio:9/19.6; object-fit:contain; object-position:top; background:#0c1014 }
+@media(max-width:880px){
+  .product-scene { grid-template-columns:1fr; gap:32px }
+  .device-strip { grid-template-columns:repeat(2,minmax(0,260px)); row-gap:32px }
+  .device-strip figcaption,.device-pair figcaption { font-size:13px }
+}

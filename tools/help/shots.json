@@ -28,18 +28,20 @@
     ]
   },
   "models": {
-    "from": "pc",
-    "file": "settings-models-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB14",
+    "batch": "2026-12-31-Windows-existing",
+    "file": "settings-agents.png",
+    "alt": "Agents and models settings with a default model, tools and skills for each agent.",
     "crop": [
-      960,
-      350,
-      3160,
-      1400
+      995,
+      442,
+      3130,
+      1460
     ],
-    "alt": "The Agents and models page in Settings, with a table of agents above a table of models",
     "width": 720,
     "height": 343,
-    "taken": "2026-12-23"
+    "taken": "2026-12-31-Windows-existing"
   },
   "permissions": {
     "from": "pc",
@@ -331,18 +333,20 @@
     "taken": "2026-12-23"
   },
   "skills": {
-    "from": "pc",
-    "file": "help-skills-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB14",
+    "batch": "2026-12-31-Windows-existing",
+    "file": "settings-skills.png",
+    "alt": "The Skills menu shows a switch for each skill available to the agent.",
     "crop": [
-      930,
-      600,
-      2730,
-      1850
+      2360,
+      1000,
+      3120,
+      2090
     ],
-    "alt": "An agent’s Skills menu with a switch for each of its 11 skills",
-    "width": 720,
-    "height": 500,
-    "taken": "2026-12-23"
+    "width": 760,
+    "height": 1090,
+    "taken": "2026-12-31-Windows-existing"
   },
   "start-failed": {
     "from": "pc",
@@ -373,5 +377,126 @@
     "width": 720,
     "height": 157,
     "taken": "2026-12-23"
+  },
+  "android-folders": {
+    "from": "reviewed",
+    "request": "AB12",
+    "batch": "2026-12-31-Android-existing",
+    "file": "chat-list-folders.png",
+    "alt": "Android preview showing a running chat and folders for Work, Projects and Home.",
+    "phone": true,
+    "crop": [
+      0,
+      130,
+      1080,
+      2320
+    ],
+    "width": 444,
+    "height": 900,
+    "taken": "2026-12-31-Android-existing"
+  },
+  "android-pocket": {
+    "from": "reviewed",
+    "request": "AB12",
+    "batch": "2026-12-31-Android-existing",
+    "file": "pocket.png",
+    "alt": "Android Pocket preview with Capture, Files, Scan, Clipboard and Tasks.",
+    "phone": true,
+    "crop": [
+      0,
+      130,
+      1080,
+      2320
+    ],
+    "width": 444,
+    "height": 900,
+    "taken": "2026-12-31-Android-existing"
+  },
+  "iphone-approval": {
+    "from": "reviewed",
+    "request": "AB13",
+    "batch": "2026-12-31-iPhone-existing",
+    "file": "approval.png",
+    "alt": "iPhone preview asking for permission to run the invoice test once, for the chat or for the folder.",
+    "phone": true,
+    "width": 414,
+    "height": 900,
+    "taken": "2026-12-31-iPhone-existing"
+  },
+  "iphone-chats": {
+    "from": "reviewed",
+    "request": "AB13",
+    "batch": "2026-12-31-iPhone-existing",
+    "file": "chat-list.png",
+    "alt": "iPhone preview showing a running sales summary and a test waiting for a decision.",
+    "phone": true,
+    "width": 414,
+    "height": 900,
+    "taken": "2026-12-31-iPhone-existing"
+  },
+  "iphone-trip": {
+    "from": "reviewed",
+    "request": "AB13",
+    "batch": "2026-12-31-iPhone-existing",
+    "file": "open-chat-answer.png",
+    "alt": "Example weekend budget in an iPhone chat. The table lists lodging, meals, gas and tickets.",
+    "phone": true,
+    "width": 414,
+    "height": 900,
+    "taken": "2026-12-31-iPhone-existing"
+  },
+  "iphone-devices": {
+    "from": "reviewed",
+    "request": "AB13",
+    "batch": "2026-12-31-iPhone-existing",
+    "file": "device-picker.png",
+    "alt": "Choosing a paired computer and agent in the iPhone preview.",
+    "phone": true,
+    "width": 414,
+    "height": 900,
+    "taken": "2026-12-31-iPhone-existing"
+  },
+  "iphone-pocket": {
+    "from": "reviewed",
+    "request": "AB13",
+    "batch": "2026-12-31-iPhone-existing",
+    "file": "pocket.png",
+    "alt": "Pocket in the iPhone preview with file transfer, capture, clipboard and task controls.",
+    "phone": true,
+    "width": 414,
+    "height": 900,
+    "taken": "2026-12-31-iPhone-existing"
+  },
+  "invoice-sent": {
+    "from": "reviewed",
+    "request": "AB14",
+    "batch": "2026-12-31-Windows-existing",
+    "file": "workflows-sent.png",
+    "alt": "Workflows shows the sample Birchline Supply invoice, its $111 total and when it was sent.",
+    "crop": [
+      865,
+      455,
+      2990,
+      1940
+    ],
+    "width": 720,
+    "height": 503,
+    "taken": "2026-12-31-Windows-existing"
+  },
+  "new-chat": {
+    "from": "reviewed",
+    "request": "AB14",
+    "batch": "2026-12-31-Windows-existing",
+    "file": "new-chat.png",
+    "alt": "An empty Windows chat with the message box and permission selector.",
+    "crop": [
+      1750,
+      1130,
+      3820,
+      1910
+    ],
+    "width": 720,
+    "height": 271,
+    "taken": "2026-12-31-Windows-existing"
   }
 }

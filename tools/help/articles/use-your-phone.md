@@ -4,21 +4,27 @@ on: Android, iPhone
 keys: mobile app receipt scan camera capture ocr photo remote access away
 related: pair-a-phone, phone-problems, notifications, permissions
 
-[Pair the phone](/help/pair-a-phone/) first. The computer must be on with Agent_b running. The pictures here are from the Android app.
+[Pair the phone](/help/pair-a-phone/) first. The computer must be on with Agent_b running. These examples show development versions of Android and iPhone. The screens may change before release.
 
 ## Follow your chats
 
-!shot android-chats
+!shot android-folders
 
 The list shows what is running, what is waiting for you and what finished. Open a chat to read it or send a message.
 
 ## Answer an approval
 
-!shot android-approval
+!shot iphone-approval
 
 Open the chat marked **Waiting for you**. Read the command, then choose. Your answer goes to the PC.
 
 You can also set a chat to ask or skip from the phone. See [permissions](/help/permissions/) before you use Skip.
+
+## Choose a computer
+
+Open the device picker at the top of the chat list to see which computer is connected. Select the computer and agent you want to use.
+
+!shot iphone-devices
 
 ## Send a scan or photo
 

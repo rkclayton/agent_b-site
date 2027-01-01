@@ -213,8 +213,18 @@ def take_shots():
     roots = {'pc': HERE.parents[2] / 'Agent_b', 'android': HERE.parents[2] / 'agent_b-android', 'iphone': Path('Z:/')}
     (OUT / 'img').mkdir(parents=True, exist_ok=True)
     for name, shot in shots.items():
-        base = roots[shot['from']] / 'captures' / 'website'
-        found = sorted(base.glob('*/' + shot['file'])) if base.is_dir() else []
+        if shot['from'] == 'reviewed':
+            # Published WebP files are committed. Only refresh the approved set on request.
+            import os
+            if not os.environ.get('AGENTB_APPROVED_SHOTS'):
+                continue
+            base = Path(os.environ['AGENTB_APPROVED_SHOTS']) / shot['request']
+            found = [base / shot['batch'] / shot['file']]
+            if not found[0].is_file():
+                raise FileNotFoundError(found[0])
+        else:
+            base = roots[shot['from']] / 'captures' / 'website'
+            found = sorted(base.glob('*/' + shot['file'])) if base.is_dir() else []
         if not found:
             print('no capture for', name)
             continue

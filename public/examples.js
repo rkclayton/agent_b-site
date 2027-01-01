@@ -26,3 +26,24 @@ for (const link of choices) {
 window.addEventListener('hashchange', syncLocation);
 showExample(location.hash);
 syncLocation();
+
+for (const exercise of document.querySelectorAll('.exercise')) {
+  const button = exercise.querySelector('button');
+  const prompt = exercise.querySelector('blockquote');
+  const status = exercise.querySelector('[role="status"]');
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(prompt.textContent);
+      status.textContent = 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(prompt);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Text selected. Copy it manually.';
+    }
+  });
+  exercise.addEventListener('toggle', () => { status.textContent = ''; });
+}

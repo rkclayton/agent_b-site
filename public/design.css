@@ -151,3 +151,10 @@ body:not(.landing) .hero .sheet details pre { margin-bottom:0 }
 .daily-shot { padding:24px 0; border-bottom:1px solid var(--line) }
 .daily-shot .desktop-view { max-width:680px; margin:24px auto 0 }
 @media(max-width:960px){.permission {grid-template-columns:1fr; gap:36px}}
+
+.landing .exercise { margin-top:22px; padding-bottom:0 }
+.landing .exercise summary { font-size:16px }
+.landing .exercise blockquote { margin:16px 0; padding:0 0 0 16px; border-left:2px solid var(--green); font:inherit; color:var(--ink) }
+.exercise button { font:inherit; background:var(--well); border:1px solid #52636f; color:var(--ink); border-radius:5px; padding:9px 16px; cursor:pointer }
+.exercise button:hover { border-color:var(--green) }
+.exercise [role=status] { margin-left:10px; font-size:14px; color:var(--green) }

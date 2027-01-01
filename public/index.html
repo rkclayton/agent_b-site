@@ -61,7 +61,7 @@
   ]
 }
   </script>
-<link rel="stylesheet" href="/design.css">
+<link rel="stylesheet" href="/design.css?v=examples2">
 </head>
 <body class="landing">
   <a class="skip" href="/#main">Skip to content</a>
@@ -126,6 +126,13 @@
             <p>Drop in your sales file and ask what changed. Follow up with “Make a one-page report for my partner.” Check the figures, open the PDF and send it when you’re ready.</p>
             <a class="more" href="/everyday/">Explore everyday tasks →</a>
             <a class="more" download="studio-sales.csv" href="/studio-sales.csv">Try the sample CSV ↓</a>
+            <details class="exercise">
+              <summary>Try the sales prompt</summary>
+              <p>Attach the sample CSV to a new chat in Agent_b.</p>
+              <blockquote>Compare sales for the two weeks in this file. Calculate revenue from units and unit price. What changed, and which product made the biggest difference? Show the numbers in a table.</blockquote>
+              <button type="button" hidden>Copy prompt</button>
+              <span role="status"></span>
+            </details>
           </div>
           <figure data-capture="AB02" class="sheet">
             <figcaption>Studio sales <small>Sample report</small></figcaption>
@@ -146,6 +153,14 @@
             <h3>Find the missing row. Verify the fix.</h3>
             <p>Your inventory shows zero prints in stock. The export leaves the row out entirely. Point Agent_b at the project folder. Ask it to fix the condition and run the test. Open the test step to check the command and result.</p>
             <a class="more" href="/coding/">Explore coding tools →</a>
+            <a class="more" download="export-example.zip" href="/export-example.zip">Get the sample project ↓</a>
+            <details class="exercise">
+              <summary>Try the coding prompt</summary>
+              <p>Unzip the sample into a new folder and open it in Agent_b. You’ll need Python 3. The included test is designed to fail at first.</p>
+              <blockquote>Run python -m unittest -v. Fix orders.py so the CSV keeps zero quantities and skips missing ones. Leave the test unchanged, run it again, and show me the difference.</blockquote>
+              <button type="button" hidden>Copy prompt</button>
+              <span role="status"></span>
+            </details>
           </div>
           <figure data-capture="AB04" class="sheet">
             <figcaption>Export check <small>Sample output</small></figcaption>
@@ -161,8 +176,8 @@ Print,0</pre></details>
         </article>
         <details class="real-examples">
           <summary>See charts and tables in Agent_b</summary>
-          <div class="views"><!-- home views --><figure><a class="desktop-image" href="/assets/captures/windows-a8f2e060fda7ee2bbd89.webp"><img loading="lazy" src="/assets/captures/windows-9df9a684e6a433630ddd.webp" width="528" height="350" alt="Windows — A paint calculator with sliders and a room drawing"></a><figcaption>Change the numbers and see the answer move.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-bde29b02b960ea84e0db.webp"><img loading="lazy" src="/assets/captures/windows-d37e713a2313eeefb99b.webp" width="528" height="246" alt="Windows — A table of delivery routes in the chat, filtered to the late ones"></a><figcaption>Filter a table to find what needs attention.</figcaption></figure><!-- end home views --></div>
-          <div class="desktop-view"><!-- desktop-code --><a class="desktop-image" href="/assets/captures/windows-dfaaccf1d51809b9b03c.webp"><img loading="lazy" src="/assets/captures/windows-2dcc936490fd6ac93ffd.webp" width="528" height="358" alt="Windows — A chart of weekly deliveries, drawn from a file in the project"></a><!-- end desktop-code --></div>
+          <div class="views"><!-- home views --><figure><a class="desktop-image" href="/assets/captures/windows-a8f2e060fda7ee2bbd89.webp"><img src="/assets/captures/windows-9df9a684e6a433630ddd.webp" width="528" height="350" alt="Windows — A paint calculator with sliders and a room drawing"></a><figcaption>Change the numbers and see the answer move.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-bde29b02b960ea84e0db.webp"><img src="/assets/captures/windows-d37e713a2313eeefb99b.webp" width="528" height="246" alt="Windows — A table of delivery routes in the chat, filtered to the late ones"></a><figcaption>Filter a table to find what needs attention.</figcaption></figure><!-- end home views --></div>
+          <div class="desktop-view"><!-- desktop-code --><a class="desktop-image" href="/assets/captures/windows-dfaaccf1d51809b9b03c.webp"><img src="/assets/captures/windows-2dcc936490fd6ac93ffd.webp" width="528" height="358" alt="Windows — A chart of weekly deliveries, drawn from a file in the project"></a><!-- end desktop-code --></div>
         </details>
       </section>
       <section class="repeat" id="workflows">
@@ -214,6 +229,6 @@ Print,0</pre></details>
     </nav>
     <small>© 2026 Cutlass LLC</small>
   </footer>
-  <script src="/examples.js"></script>
+  <script src="/examples.js?v=2"></script>
 </body>
 </html>

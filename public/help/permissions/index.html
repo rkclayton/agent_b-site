@@ -42,7 +42,7 @@
       <nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="/help/permissions/#answer-a-card">Answer a card</a></li><li><a href="/help/permissions/#change-one-chat">Change one chat</a></li><li><a href="/help/permissions/#change-what-it-asks-about">Change what it asks about</a></li><li><a href="/help/permissions/#take-back-an-approval">Take back an approval</a></li><li><a href="/help/permissions/#when-nobody-is-there-to-answer">When nobody is there to answer</a></li></ul></nav>
       <p>Agent_b can run commands and change files with your own access to the PC. Approval cards let you check first.</p>
 <h2 id="answer-a-card">Answer a card</h2>
-<figure><a href="/help/img/approval.webp"><img src="/help/img/approval.webp" width="720" height="136" loading="lazy" alt="An approval card asking for access to a folder, with Allow once, For this chat, Always: this folder and Deny"></a></figure>
+<figure><a href="/help/img/approval.webp"><img src="/help/img/approval.webp" width="570" height="189" loading="lazy" alt="The Windows app asks to write reminder.txt in the Studio Reports folder and offers Allow once or Deny."></a></figure>
 <p>Read what it wants to do. <strong>Details</strong> shows more.</p>
 <div class="table" tabindex="0"><table><thead><tr><th scope="col">Choice</th><th scope="col">What it means</th></tr></thead><tbody><tr><td>Allow once</td><td>This one time</td></tr><tr><td>For this chat</td><td>Similar requests in this chat</td></tr><tr><td>Always</td><td>The exact folder, command or credential named on the button</td></tr><tr><td>Deny</td><td>Not this time. It may ask again.</td></tr></tbody></table></div>
 <p>After Agent_b reads a web page or an outside file, cards say so and leave out <strong>Always</strong>. Look closely at those, because outside text can try to steer the model.</p>
@@ -52,7 +52,7 @@
 <ul><li><strong>Ask</strong> shows cards. This is the default.</li><li><strong>Skip</strong> answers permission cards for you in this chat. Use it only when you trust the task and the files involved. Questions still come to you.</li><li><strong>Contained</strong> appears if you turn on <strong>Contained mode</strong> in Settings. Commands then run through a separate Windows service account, with access to the chat's folder and folders you approve.</li></ul>
 <h2 id="change-what-it-asks-about">Change what it asks about</h2>
 <p>Open <strong>File → Settings → Permissions</strong>.</p>
-<figure><a href="/help/img/permissions.webp"><img src="/help/img/permissions.webp" width="720" height="228" loading="lazy" alt="The Permissions page in Settings, with Ask about set to Outside the chat&#x27;s folder"></a></figure>
+<figure><a href="/help/img/permissions.webp"><img src="/help/img/permissions.webp" width="720" height="316" loading="lazy" alt="Permission settings for chats, agents and tool requests."></a></figure>
 <p><strong>Ask about</strong> has three levels:</p>
 <ul><li><strong>Outside the chat's folder</strong> asks when work leaves the folder.</li><li><strong>File changes and commands</strong> asks before every edit and command.</li><li><strong>Every tool</strong> asks every time.</li></ul>
 <p>You can also turn <strong>Ask after reading web pages or files from outside</strong> on or off, and add folders Agent_b may always use. Folder access includes subfolders.</p>

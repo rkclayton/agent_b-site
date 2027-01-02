@@ -61,7 +61,7 @@
   ]
 }
   </script>
-<link rel="stylesheet" href="/design.css?v=phones1">
+<link rel="stylesheet" href="/design.css?v=windows115">
 </head>
 <body class="landing">
   <a class="skip" href="/#main">Skip to content</a>
@@ -87,31 +87,10 @@
             <a href="#export" aria-controls="export">Fix an export</a>
           </div>
           <figure id="sales" data-capture="AB01">
-            <figcaption>“What drove the increase in sales last week?”</figcaption>
-            <div class="sample">
-              <div class="file">studio-sales.csv <small>Illustrative example</small></div>
-              <div class="stats"><strong>$576</strong> <b>↗ 20%</b> <span>vs. $480 the week before</span></div>
-              <svg class="plot" viewBox="0 0 440 156" role="img" aria-label="Sales for December 7 and 14. Mugs rose from $240 to $360. Prints held at $120. Totes fell from $120 to $96.">
-                <path d="M0 12h440M0 52h440M0 92h440M0 132h440" stroke="#303941" stroke-dasharray="3 4"/>
-                <path d="M34 132V52h38v80M180 132V92h38v40M326 132V92h38v40" fill="#67757f"/>
-                <path d="M78 132V12h38v120M224 132V92h38v40M370 132V100h38v32" fill="currentColor"/>
-                <g fill="#c7d0d6" text-anchor="middle"><text x="75" y="152">Mugs</text><text x="221" y="152">Prints</text><text x="367" y="152">Totes</text></g>
-              </svg>
-              <div class="legend"><span>Dec 7</span><span>Dec 14</span></div>
-            </div>
-            <p>Mug sales rose by $120. A $24 drop in tote sales brought the overall gain to $96.</p>
+            <figcaption>Which product drove the increase?</figcaption><a class="screen-link" href="/help/img/sales-chat.webp" aria-label="Enlarge image. Agent_b compares weekly sales of $480 and $576. Mug sales increased by $120, offset by a $24 drop in tote sales."><img fetchpriority="high" width="550" height="366" src="/help/img/sales-chat.webp" alt="Agent_b compares weekly sales of $480 and $576. Mug sales increased by $120, offset by a $24 drop in tote sales."></a><p>Six more mugs sold. That added $120, enough to offset a $24 dip in tote sales. Revenue rose 20%.</p>
           </figure>
           <figure id="export" data-capture="AB03">
-            <figcaption>“Keep zero quantities in the CSV. Skip missing ones and run the tests.”</figcaption>
-            <div class="sample">
-              <div class="file">orders.py <small>Illustrative example</small></div>
-              <pre><code>  for order in orders:
-<del>-     if order["quantity"]:</del>
-<ins>+     if order["quantity"] is not None:</ins>
-          writer.writerow(order)</code></pre>
-              <div class="result">✓ 1 test passed</div>
-            </div>
-            <p>The export keeps zero as a valid count. Only rows with a missing quantity are skipped.</p>
+            <figcaption>Why did the export skip zero?</figcaption><a class="screen-link" href="/help/img/export-chat.webp" aria-label="Enlarge image. Agent_b identifies the missing zero in orders.py, explains the correction and reports a passing test."><img loading="lazy" width="562" height="367" src="/help/img/export-chat.webp" alt="Agent_b identifies the missing zero in orders.py, explains the correction and reports a passing test."></a><p>Agent_b changed the check in orders.py and ran the test. Zero stays in the CSV. Missing quantities stay out.</p>
           </figure>
         </div>
       </section>
@@ -134,17 +113,8 @@
               <span role="status"></span>
             </details>
           </div>
-          <figure data-capture="AB02" class="sheet">
-            <figcaption>Studio sales <small>Sample report</small></figcaption>
-            <table>
-              <thead><tr><th>Product</th><th>Dec 7</th><th>Dec 14</th><th>Change</th></tr></thead>
-              <tbody>
-                <tr><th>Mugs</th><td>$240</td><td>$360</td><td>+$120</td></tr>
-                <tr><th>Prints</th><td>$120</td><td>$120</td><td>$0</td></tr>
-                <tr><th>Totes</th><td>$120</td><td>$96</td><td>−$24</td></tr>
-              </tbody>
-              <tfoot><tr><th>Total</th><td>$480</td><td>$576</td><td>+$96</td></tr></tfoot>
-            </table>
+          <figure data-capture="AB02" class="demo-shot">
+            <a class="screen-link" href="/help/img/sales-file.webp" aria-label="Enlarge image. Agent_b attaches the one-page PDF to the sales conversation."><img loading="lazy" width="583" height="370" src="/help/img/sales-file.webp" alt="Agent_b attaches the one-page PDF to the sales conversation."></a><figcaption>Agent_b attached a one-page report. <a href="/help/img/sales-report.webp">View the report page ↗</a></figcaption>
           </figure>
         </article>
         <article>
@@ -162,21 +132,13 @@
               <span role="status"></span>
             </details>
           </div>
-          <figure data-capture="AB04" class="sheet">
-            <figcaption>Export check <small>Sample output</small></figcaption>
-            <pre><code>$ python -m unittest -v
-test_zero_is_a_count ... <ins>ok</ins>
-
-Ran 1 test
-<ins>OK</ins></code></pre>
-            <details><summary>Check the exported CSV</summary><pre>item,quantity
-Mug,2
-Print,0</pre></details>
+          <figure data-capture="AB04" class="demo-shot">
+            <a class="screen-link" href="/help/img/export-test.webp" aria-label="Enlarge image. The zero-count regression test passes. The summary confirms that the CSV includes Print,0 and excludes the missing quantity."><img loading="lazy" width="598" height="408" src="/help/img/export-test.webp" alt="The zero-count regression test passes. The summary confirms that the CSV includes Print,0 and excludes the missing quantity."></a><figcaption>The test checks that Print,0 stays in the file. <a href="/help/img/export-edit.webp">See the code change ↗</a></figcaption>
           </figure>
         </article>
         <details class="real-examples">
           <summary>See charts and tables in Agent_b</summary>
-          <div class="views"><!-- home views --><figure><a class="desktop-image" href="/assets/captures/windows-a8f2e060fda7ee2bbd89.webp"><img src="/assets/captures/windows-9df9a684e6a433630ddd.webp" width="528" height="350" alt="Windows — A paint calculator with sliders and a room drawing"></a><figcaption>Change the numbers and see the answer move.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-bde29b02b960ea84e0db.webp"><img src="/assets/captures/windows-d37e713a2313eeefb99b.webp" width="528" height="246" alt="Windows — A table of delivery routes in the chat, filtered to the late ones"></a><figcaption>Filter a table to find what needs attention.</figcaption></figure><!-- end home views --></div>
+          <div class="views"><!-- home views --><figure><a class="desktop-image" href="/assets/captures/windows-a8f2e060fda7ee2bbd89.webp"><img src="/assets/captures/windows-9df9a684e6a433630ddd.webp" width="528" height="350" alt="Windows — A paint calculator with sliders and a room drawing"></a><figcaption>Change the numbers and see the answer move.</figcaption></figure><figure><a class="desktop-image" href="/assets/captures/windows-8b4aada5febe0f2c34aa.webp"><img src="/assets/captures/windows-b281bbee113a576319fe.webp" width="528" height="233" alt="Windows — A table of delivery routes in the chat, filtered to the late ones"></a><figcaption>Filter a table to find what needs attention.</figcaption></figure><!-- end home views --></div>
           <div class="desktop-view"><!-- desktop-code --><a class="desktop-image" href="/assets/captures/windows-dfaaccf1d51809b9b03c.webp"><img src="/assets/captures/windows-2dcc936490fd6ac93ffd.webp" width="528" height="358" alt="Windows — A chart of weekly deliveries, drawn from a file in the project"></a><!-- end desktop-code --></div>
         </details>
       </section>
@@ -193,23 +155,20 @@ Print,0</pre></details>
         <div>
           <span class="eyebrow">Skills &amp; schedules</span>
           <h2>Next week, skip the setup.</h2>
-          <p>Save the steps that worked as a skill. Run it on another file, or schedule a recurring report. Come back to the saved chat to review the results.</p>
+          <p>Save the comparison as a skill. Next week, attach the new CSV and ask Agent_b to use it. You can also schedule a recurring report and review the results in chat.</p>
         </div>
-        <ol aria-label="Example weekly routine" data-capture="AB05">
-          <li>Read the latest sales file</li><li>Compare it with last week</li><li>Prepare the weekly report</li>
-        </ol>
+        <figure data-capture="AB05"><a class="screen-link" href="/help/img/weekly-sales.webp" aria-label="Enlarge image. The weekly-sales skill compares a fresh CSV. Sales rise from $576 to $660, with prints contributing $60 of the $84 increase."><img loading="lazy" width="597" height="511" src="/help/img/weekly-sales.webp" alt="The weekly-sales skill compares a fresh CSV. Sales rise from $576 to $660, with prints contributing $60 of the $84 increase."></a><figcaption>A new week, a different answer. Prints account for $60 of the $84 gain.</figcaption></figure>
       </section>
       <section class="permission">
         <div>
           <span class="eyebrow">Permissions</span>
           <h2>Decide what Agent_b can change.</h2>
-          <p>In Ask mode, you can see a proposed command before it runs. Here, a reminder is outside the current folder. Choose “Allow once” to make this change, or deny access.</p>
+          <p>In Ask mode, Agent_b pauses before writing outside the current folder. Check the filename, then decide whether to allow this one change or deny access.</p>
           <a class="more" href="/coding/#controls">Explore permissions →</a>
         </div>
         <figure data-capture="AB06">
-          <a href="/assets/folder-approval.png"><img loading="lazy" width="862" height="914" src="/assets/folder-approval.png" alt="Agent_b asks for access to the Studio reports folder and shows the command to change a Friday reminder."></a>
-          <figcaption>Windows permission prompt · Demo folder</figcaption>
-        </figure>
+            <a class="screen-link" href="/help/img/approval.webp" aria-label="Enlarge image. The Windows app asks to write reminder.txt in the Studio Reports folder and offers Allow once or Deny."><img loading="lazy" width="570" height="189" src="/help/img/approval.webp" alt="The Windows app asks to write reminder.txt in the Studio Reports folder and offers Allow once or Deny."></a><figcaption>Choose how long to allow access.</figcaption><a class="screen-link" href="/help/img/reminder-saved.webp" aria-label="Enlarge image. Agent_b confirms the Friday reminder was saved in the Reports folder."><img loading="lazy" width="590" height="168" src="/help/img/reminder-saved.webp" alt="Agent_b confirms the Friday reminder was saved in the Reports folder."></a><figcaption>After “Allow once”, the file is saved.</figcaption>
+          </figure>
       </section>
       <section class="product-scene pocket-preview" id="phone-preview">
         <div>

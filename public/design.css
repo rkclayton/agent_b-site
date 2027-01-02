@@ -174,3 +174,13 @@ body:not(.landing) .hero .sheet details pre { margin-bottom:0 }
   .device-strip { grid-template-columns:repeat(2,minmax(0,260px)); row-gap:32px }
   .device-strip figcaption,.device-pair figcaption { font-size:13px }
 }
+
+.showcase .screen-link { margin:18px 0 0 }
+.showcase .screen-link img,.demo-shot img,.repeat .screen-link img { background:#090c0f }
+.screen-link:hover img { border-color:#6e8c80 }
+.demo-shot figcaption,.repeat figcaption { margin-top:14px; color:var(--soft); font-size:15px; line-height:1.5 }
+.demo-shot figcaption a { color:var(--green); display:inline-block }
+.permission figure .screen-link img { width:100% }
+.permission figure .screen-link+figcaption { margin-bottom:20px }
+.landing .showcase figure { padding:clamp(16px,1.7vw,26px) }
+.landing .showcase p { font-size:16px; line-height:1.45 }

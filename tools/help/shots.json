@@ -44,32 +44,36 @@
     "taken": "2026-12-31-Windows-existing"
   },
   "permissions": {
-    "from": "pc",
-    "file": "settings-permissions-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "permissions-1920x1200-2x.png",
+    "alt": "Permission settings for chats, agents and tool requests.",
     "crop": [
-      960,
-      350,
-      3040,
-      1010
+      975,
+      460,
+      3140,
+      1410
     ],
-    "alt": "The Permissions page in Settings, with Ask about set to Outside the chat's folder",
     "width": 720,
-    "height": 228,
-    "taken": "2026-12-22"
+    "height": 316,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "approval": {
-    "from": "pc",
-    "file": "chat-approval-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB06",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "ask.png",
+    "alt": "The Windows app asks to write reminder.txt in the Studio Reports folder and offers Allow once or Deny.",
     "crop": [
-      1200,
-      1508,
-      3120,
-      1870
+      510,
+      966,
+      1650,
+      1345
     ],
-    "alt": "An approval card asking for access to a folder, with Allow once, For this chat, Always: this folder and Deny",
-    "width": 720,
-    "height": 136,
-    "taken": "2026-12-22"
+    "width": 570,
+    "height": 189,
+    "taken": "2027-01-01-Windows-v1.115.1"
   },
   "skip": {
     "from": "pc",
@@ -165,46 +169,52 @@
     "taken": "2026-12-22"
   },
   "connectors": {
-    "from": "pc",
-    "file": "help-connectors-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "connectors-1920x1200-2x.png",
+    "alt": "An empty connector form with fields for the name and API address.",
     "crop": [
-      930,
-      1150,
-      2130,
-      1900
+      975,
+      925,
+      3140,
+      1510
     ],
-    "alt": "The connector form filled in for Gmail, with GET as the only allowed method",
-    "width": 600,
-    "height": 375,
-    "taken": "2026-12-23"
+    "width": 720,
+    "height": 194,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "credential-key": {
-    "from": "pc",
-    "file": "help-credential-key-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "credential-key-1920x1200-2x.png",
+    "alt": "A new key form showing which websites can use the key.",
     "crop": [
-      930,
-      440,
-      2130,
-      1290
+      975,
+      460,
+      3140,
+      1420
     ],
-    "alt": "The form for a key from a website, with a name, an address and a hidden key",
-    "width": 600,
-    "height": 425,
-    "taken": "2026-12-23"
+    "width": 720,
+    "height": 319,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "diagnostics": {
-    "from": "pc",
-    "file": "help-diagnostics-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "about-1920x1200-2x.png",
+    "alt": "The About page includes anonymous diagnostics and the Export diagnostics button.",
     "crop": [
-      930,
-      980,
-      2430,
-      1260
+      975,
+      990,
+      3140,
+      1380
     ],
-    "alt": "The Diagnostics section in About, with Anonymous diagnostics turned off",
     "width": 720,
-    "height": 134,
-    "taken": "2026-12-23"
+    "height": 129,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "export": {
     "from": "pc",
@@ -221,18 +231,20 @@
     "taken": "2026-12-23"
   },
   "google-form": {
-    "from": "pc",
-    "file": "help-google-form-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "google-form-1920x1200-2x.png",
+    "alt": "The Google sign-in form with client ID and access choices.",
     "crop": [
-      930,
-      440,
-      2130,
-      1560
+      975,
+      460,
+      3140,
+      1660
     ],
-    "alt": "The Google sign-in form: Gmail is Read only, Calendar is Full and Drive is Off",
-    "width": 600,
-    "height": 560,
-    "taken": "2026-12-23"
+    "width": 720,
+    "height": 399,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "google-signed-in": {
     "from": "pc",
@@ -263,32 +275,36 @@
     "taken": "2026-12-23"
   },
   "microsoft-form": {
-    "from": "pc",
-    "file": "help-microsoft-form-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "microsoft-form-1920x1200-2x.png",
+    "alt": "The Microsoft sign-in form showing tenant and client ID fields.",
     "crop": [
-      930,
-      960,
-      2130,
-      1720
+      975,
+      460,
+      3140,
+      1570
     ],
-    "alt": "The Microsoft sign-in form with the suggested name and address",
-    "width": 600,
-    "height": 380,
-    "taken": "2026-12-23"
+    "width": 720,
+    "height": 369,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "notifications": {
-    "from": "pc",
-    "file": "help-notifications-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "notifications-1920x1200-2x.png",
+    "alt": "Notification controls for chat activity, a phone and webhook alerts.",
     "crop": [
-      930,
-      440,
-      2930,
-      1250
+      975,
+      475,
+      3140,
+      1690
     ],
-    "alt": "Notification settings for this PC, a phone and Discord, each with a Send test button",
     "width": 720,
-    "height": 291,
-    "taken": "2026-12-23"
+    "height": 404,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "pair-pc": {
     "from": "pc",
@@ -367,18 +383,20 @@
     "taken": "2026-12-23"
   },
   "voice": {
-    "from": "pc",
-    "file": "help-voice-1920-2x.png",
+    "from": "reviewed",
+    "request": "AB16",
+    "batch": "2027-01-01-Windows-v1.106.0",
+    "file": "voice-1920x1200-2x.png",
+    "alt": "Look and voice settings showing the read-aloud voice selector.",
     "crop": [
-      930,
-      440,
-      3170,
-      930
+      975,
+      468,
+      3140,
+      1140
     ],
-    "alt": "Look and voice settings, with the read-aloud voice set to Windows default",
     "width": 720,
-    "height": 157,
-    "taken": "2026-12-23"
+    "height": 223,
+    "taken": "2027-01-01-Windows-v1.106.0"
   },
   "android-folders": {
     "from": "reviewed",
@@ -528,5 +546,149 @@
     "width": 444,
     "height": 900,
     "taken": "2026-12-31-help-existing"
+  },
+  "sales-chat": {
+    "from": "reviewed",
+    "request": "AB01",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "sales-focus.png",
+    "alt": "Agent_b compares weekly sales of $480 and $576. Mug sales increased by $120, offset by a $24 drop in tote sales.",
+    "crop": [
+      490,
+      68,
+      1590,
+      800
+    ],
+    "width": 550,
+    "height": 366,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "sales-report": {
+    "from": "reviewed",
+    "request": "AB02",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "final-pdf.png",
+    "alt": "One-page studio sales report with units, prices and revenue for each product in both weeks.",
+    "crop": [
+      96,
+      110,
+      1130,
+      1390
+    ],
+    "width": 517,
+    "height": 640,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "sales-file": {
+    "from": "reviewed",
+    "request": "AB02",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "pdf-tight.png",
+    "alt": "Agent_b attaches the one-page PDF to the sales conversation.",
+    "crop": [
+      486,
+      670,
+      1652,
+      1410
+    ],
+    "width": 583,
+    "height": 370,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "export-chat": {
+    "from": "reviewed",
+    "request": "AB03",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "export-tight.png",
+    "alt": "Agent_b identifies the missing zero in orders.py, explains the correction and reports a passing test.",
+    "crop": [
+      490,
+      68,
+      1614,
+      803
+    ],
+    "width": 562,
+    "height": 367,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "export-test": {
+    "from": "reviewed",
+    "request": "AB04",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "test-result.png",
+    "alt": "The zero-count regression test passes. The summary confirms that the CSV includes Print,0 and excludes the missing quantity.",
+    "crop": [
+      500,
+      90,
+      1696,
+      906
+    ],
+    "width": 598,
+    "height": 408,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "export-edit": {
+    "from": "reviewed",
+    "request": "AB04",
+    "batch": "2027-01-01-Windows-v1.115.1-diff",
+    "file": "edit-proof.png",
+    "alt": "In the edit to orders.py, the quantity check changes to is not None.",
+    "crop": [
+      510,
+      105,
+      1710,
+      775
+    ],
+    "width": 600,
+    "height": 335,
+    "taken": "2027-01-01-Windows-v1.115.1-diff"
+  },
+  "weekly-sales": {
+    "from": "reviewed",
+    "request": "AB05",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "weekly-tight.png",
+    "alt": "The weekly-sales skill compares a fresh CSV. Sales rise from $576 to $660, with prints contributing $60 of the $84 increase.",
+    "crop": [
+      490,
+      68,
+      1684,
+      1090
+    ],
+    "width": 597,
+    "height": 511,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "reminder-saved": {
+    "from": "reviewed",
+    "request": "AB06",
+    "batch": "2027-01-01-Windows-v1.115.1",
+    "file": "approved.png",
+    "alt": "Agent_b confirms the Friday reminder was saved in the Reports folder.",
+    "crop": [
+      500,
+      68,
+      1680,
+      405
+    ],
+    "width": 590,
+    "height": 168,
+    "taken": "2027-01-01-Windows-v1.115.1"
+  },
+  "invoice-review": {
+    "from": "reviewed",
+    "request": "AB14",
+    "batch": "2027-01-01-Windows-retake",
+    "file": "workflows-review.png",
+    "alt": "A sample Birchline Supply 03 invoice is waiting for someone to check the missing total.",
+    "crop": [
+      865,
+      455,
+      2990,
+      1940
+    ],
+    "width": 720,
+    "height": 503,
+    "taken": "2027-01-01-Windows-retake"
   }
 }

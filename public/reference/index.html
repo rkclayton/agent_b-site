@@ -58,7 +58,12 @@
       <div>
         <section id="security">
           <h2>Permissions</h2>
-          <p>Agent_b executes shell commands selected by a model. Use it only where that authority is acceptable.</p><p>Relative file tool paths start in the chat folder. Windows identity decides filesystem reach.</p><p>Agent permissions are enforced in harness code for every agent and every pinned revision;
+          <p>Agent_b executes shell commands selected by a model. Use it only where that authority is acceptable.</p><p>Relative file tool paths start in the chat folder. In Ask mode, write_file and edit_file
+wait for folder approval before creating directories or creating, replacing or editing a file
+outside the chat folder. The check covers resolved paths, including linked directories.
+An allowed directory or applicable chat grant covers later writes. A skill change already
+approved on its own card needs one answer. Skip and Contained keep their existing behavior.
+The operating system still enforces filesystem permissions.</p><p>Agent permissions are enforced in harness code for every agent and every pinned revision;
 editable agent instructions and locked prompt blocks describe runtime facts but are not a security boundary.
 Effective approval is always the strictest of host policy, operator setting, and agent default,
 so an agent default can tighten approval but can never loosen it.</p>
